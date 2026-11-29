@@ -1,0 +1,132 @@
+{
+ "date": "2026-11-29",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F2 Xcel $7.63 vs $18.94: a two-number bill comparison from his own garage is the kind of post Premium users save and repost, and the question pulls replies from owners comparing their own rates. Verified last known 232, 268 to 500.",
+  "F1 preconditioning on the drive home: a timely how-to with his own charge time gives verified EV accounts (Not a Tesla App, Tesla Charging) a reason to quote it on the busiest travel day."
+ ],
+ "held": "Held from pack: AP6 Minnesota $7,000 battery rebate (soft, battery, out of state), AP7 Palisades SMR permit (policy, no dollar opener). Post-pack rescan since 2126922151727112397: zero new. Followers 507.",
+ "drafts": [
+  {
+   "id": "ready-precondition-drive-home",
+   "title": "Precondition before the Supercharger on the drive home (MAIN)",
+   "topic": "EV / charging how-to",
+   "angle": "Biggest return-travel day after Thanksgiving, and I-70 was shut at the tunnel Saturday night. Tesla's new manual preconditioning from the app is a how-to people save, with his own charge time to make it first-hand.",
+   "bullets": [
+    "I-70 closed both ways Georgetown to Eisenhower Tunnel Saturday evening after crashes; reopened 8:20 PM (Summit Daily).",
+    "Traction law was on Silverthorne to Silver Plume: AWD/4WD need good winter tires, 2WD need chains or devices.",
+    "Tesla 2026.44.3.1 adds manual battery preconditioning for fast charging. Start about 1 hour out; it holds temp 30 minutes (Not a Tesla App).",
+    "From the phone: Charging, then Precondition for Fast Charging (app 4.63.0)."
+   ],
+   "body": "{XX} minutes at the Supercharger instead of {XX}. That's what preconditioning did for me on a cold Colorado morning.\n\nNow you can start it from the app, about an hour out.\n\nI-70 was closed at the tunnel last night. Driving home today? ❄️",
+   "framework_body": "{XX} minutes at the Supercharger instead of {XX}. That's what preconditioning the battery did for me on a cold Colorado morning.\n\nTesla's new update lets you start it yourself from the app, about an hour before you pull in. It holds the battery warm for 30 minutes. Charging, then Precondition for Fast Charging.\n\nCold battery, slow charge. Warm battery, you're back on the road. {my own cold-stop story}\n\nI-70 was closed both ways at the tunnel last night after wrecks, and the traction law was on. If you're heading home today, check the road first and warm the battery before your stop.\n\nDriving home today? Where are you charging? ❄️\n\n{photo of the charge screen}",
+   "links": [
+    "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes",
+    "https://www.summitdaily.com/news/hoosier-pass-closed-due-to-safety-concerns/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "First-hand, local, timely how-to people save, with his own charge time.",
+   "pixel": "In the car at a charger: show the app's Precondition button and say how long the charge took.",
+   "premium_target": "Quote or reply to @NotATeslaApp or @TeslaCharging posts on the holiday update with his charge time.",
+   "status": "ready",
+   "checkedAt": "2026-11-29",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-xcel-tou-763-vs-1894",
+   "title": "$7.63 vs $18.94: same 60 kWh, two different hours on Xcel",
+   "topic": "EV / home charging cost",
+   "angle": "Two-number bill comparison from his own garage. Same EV fill, the only difference is the hour on Xcel Colorado time-of-use. Confirm his plan before posting.",
+   "bullets": [
+    "Xcel Colorado Time-of-Use (Oct to May): 31.56 cents/kWh weekdays 5 to 9 PM, 12.72 cents every other hour, before city fees (greencalculus, from Xcel's rate book as of Nov 15, 2026).",
+    "Math: 60 kWh at 12.72 cents = $7.63. Same 60 kWh at 31.56 cents = $18.94. Our math, not a quoted figure.",
+    "Opt-out flat rate shown as 15.62 cents (same page's summary; verify on your bill).",
+    "Gas today: Colorado $3.24, national $3.52 (AAA, Nov 29, per pack)."
+   ],
+   "body": "$7.63 or $18.94. Same 60 kWh in my Model Y. The only difference is the hour I plug in on Xcel's time-of-use plan.\n\nI set mine to start at {my charge start time}. Last month's home charging: {$XX}.\n\nDo you schedule yours or just plug in? 🔌",
+   "framework_body": "$7.63 or $18.94. Same 60 kWh going into my Model Y. The only thing different is what hour I plug in.\n\nXcel's time-of-use plan here in Colorado charges 31.56 cents a kWh from 5 to 9 PM on weekdays. Every other hour it's 12.72 cents. That's before city fees.\n\nI set the car to start charging at {my charge start time} and forget about it. My home charging last month was {$XX} for {XX} miles.\n\nGas is $3.24 here today. {my gas comparison for the same miles}\n\nPlugging in when you get home from work is the expensive way to do it.\n\nDo you schedule yours or just plug in? 🔌",
+   "links": [
+    "https://greencalculus.com/data/xcel-energy-colorado-electricity-rates/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, his own bill and car, and a reply question owners answer.",
+   "pixel": "Show the scheduled charging screen and say what one month of home charging cost.",
+   "premium_target": "Reply under a big verified EV account's home vs Supercharger cost post with the two numbers.",
+   "status": "ready",
+   "checkedAt": "2026-11-29",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-autel-357-charger",
+   "title": "$357 home charger this weekend vs the $635 Wall Connector",
+   "topic": "EV / home charger deal",
+   "angle": "Cyber Monday deal made his by leading with what he paid for his own charger and install. Keeps it about why home charging pays, not a promo.",
+   "bullets": [
+    "Autel AC Lite 40A shows $357.19, marked down from $598, on Autel's Black Friday page (free US shipping).",
+    "AC Lite 50A $399 (was $609), same page.",
+    "Sale said to run through Nov 30 (9to5Toys summary; not confirmed on Autel's page, check before posting).",
+    "Tesla Wall Connector is $635."
+   ],
+   "body": "$357 for a Level 2 home charger this weekend. I paid {$XX} for mine plus {$XX} for the install.\n\nHome charging is the whole reason an EV pays off for me.\n\nAbout to buy one? What's holding you back, the charger or the electrician?",
+   "framework_body": "$357 for a Level 2 home charger this weekend. Autel's 40 amp AC Lite is down from $598. Tesla's Wall Connector is $635.\n\nI paid {$XX} for mine and {$XX} for the electrician. {what the install involved at my house}\n\nHere's the thing nobody tells you. The charger is the cheap part. The install is where the money goes, and it depends on how far your panel is from the garage.\n\nHome charging is the whole reason an EV pays off for me. Plug in at night, wake up full.\n\nIf you're about to buy one, what's holding you back, the charger or the electrician?",
+   "links": [
+    "https://store.autelenergy.com/pages/black-friday"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Timely deal but leans promo; his own install cost makes it his.",
+   "pixel": "Stand by his own charger and say what it and the install cost.",
+   "premium_target": "Quote a verified EV creator's best home charger post with his install number.",
+   "status": "ready",
+   "checkedAt": "2026-11-29",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-ai-scam-28pct",
+   "title": "28% got hit by an AI shopping scam this year. Cyber Monday check",
+   "topic": "AI pocketbook / scams",
+   "angle": "Cyber Monday safety post led by the 28% and his own habit. Nov 25 covered fake stores ($394), so this one is about texts and his rule, not stores.",
+   "bullets": [
+    "Malwarebytes holiday report (Nov 17): 28% say they had an AI-related shopping scam in the past year; 77% worry about fake AI sites or reviews.",
+    "Amazon is the most impersonated retailer; USPS, FedEx and DHL the most impersonated delivery companies.",
+    "42% of Gen Z vs 9% of Boomers and older report being hit.",
+    "24% got a scam message that felt personal, using their name."
+   ],
+   "body": "28% of shoppers say an AI-made scam got them this year. Amazon and USPS fakes top the list.\n\nMy rule: {my one rule, like never tapping a text link, I open the app myself}.\n\nWhat's the best fake you've gotten this week? 👀",
+   "framework_body": "28% of shoppers say an AI-made scam got them this year. That's from Malwarebytes, and Cyber Monday is tomorrow.\n\nThe fakes are mostly Amazon and USPS, FedEx and DHL. And 1 in 4 people got one that used their name.\n\nHere's the one I got this week: {the scam text I got, numbers covered}.\n\nMy rule: {my one rule, like never tapping a text link, I open the app myself}.\n\nFunny part: Gen Z gets hit way more than us older folks. 42% vs 9%.\n\nWhat's the best fake you've gotten this week? 👀",
+   "links": [
+    "https://www.malwarebytes.com/press/2026/11/17/new-malwarebytes-research-reveals-more-than-1-in-4-shoppers-have-been-hit-by-an-ai-related-shopping-scam"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Useful and saveable; needs his own rule or screenshot to be first-hand.",
+   "pixel": "Show a real scam text he got (cover numbers) and say how he spotted it.",
+   "premium_target": "Reply to a verified tech-safety account's Cyber Monday warning with his rule.",
+   "status": "ready",
+   "checkedAt": "2026-11-29",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-rivian-1185-chargers",
+   "title": "1,185 Rivian chargers, and 161 of 165 sites take any EV (soft)",
+   "topic": "EV / charging networks",
+   "angle": "Network growth with a Western Slope opinion: more plugs on I-70 beats brand loyalty. Softer without a first-hand stop.",
+   "bullets": [
+    "Rivian Adventure Network: 1,185 chargers at 165 sites as of Oct 29, 2026 (Q3 deck), up 39% chargers and 26% sites in a year.",
+    "Record 112 stalls added in one quarter.",
+    "Independent counts: 161 of 165 sites open to any EV; NACS plugs at 97 locations.",
+    "Colorado sites rumored (Frisco, Fairplay) came from a LinkedIn post only. Unverified, left out."
+   ],
+   "body": "1,185 Rivian fast chargers now, and almost every site lets a Tesla plug in.\n\nI've {used one, or never seen one on the Western Slope}.\n\nMore plugs on I-70 beats brand loyalty every time. Which network do you actually use on trips?",
+   "framework_body": "1,185 Rivian fast chargers now, at 165 sites. 161 of those sites take any EV, and 97 have the Tesla plug.\n\nThey added a record 112 stalls in one quarter.\n\nI've {used one, or never seen one on the Western Slope}. On my drive back from Kentucky I used {which networks I used}.\n\nI don't care whose logo is on the charger. I care that it works when I pull in at {a town on my route}.\n\nMore plugs on I-70 beats brand loyalty every time.\n\nWhich network do you actually use on trips?",
+   "links": [
+    "https://chargerfeed.com/article/rivian-adventure-network-1185-chargers-165-sites-q3-2026-november-2026"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Network stat with a local opinion; weaker without a first-hand stop.",
+   "pixel": "At any non-Tesla charger: say which networks he actually uses on trips and why.",
+   "premium_target": "Quote @Rivian or a verified Rivian owner creator's charging post.",
+   "status": "ready",
+   "checkedAt": "2026-11-29",
+   "window": "Brian picks"
+  }
+ ]
+}
