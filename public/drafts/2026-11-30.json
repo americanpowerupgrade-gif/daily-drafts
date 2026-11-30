@@ -1,0 +1,132 @@
+{
+ "date": "2026-11-30",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 cents per mile vs $3.22 gas: falling gas makes EV skeptics loud, which pulls replies and quote debate from both sides, and his own per-mile number is the save-worthy part. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 and F3 checklists with his photo (winter I-70 list, 2-minute charity check): lists get saved and reposted by Premium readers, and both lean on first-hand detail the AI filter can't fake."
+ ],
+ "held": "Held from pack: AP4 FSD v15 (he doesn't have it yet; already posted Nov 24/26 and RT'd Camp4 last night), AP7 Doosan SMR $525M (policy, weak). Post-pack rescan since 2127276820420874617: 1 new reply (@jontwigge, AI hacking security patches, off-lane). Followers 508.",
+ "drafts": [
+  {
+   "id": "ready-gas-322-cents-per-mile",
+   "title": "$3.22 gas in Colorado vs my cents per mile (MAIN)",
+   "topic": "EV / pocketbook",
+   "angle": "Oil is headed for about a 20% drop in November and Colorado gas is down to about $3.22. Cheap gas makes EV skeptics loud, so his own home-charging cents per mile is the answer people save and argue with.",
+   "bullets": [
+    "Oil on track for about a 20% drop in November, first monthly fall since June (CNBC, Nov 30).",
+    "Colorado regular about $3.22 (AAA state average, Nov 30; verify on AAA before posting). AAA national average $3.51.",
+    "Our math: $3.22 at 28 mpg is about 11.5 cents a mile in a gas crossover.",
+    "His side: home charging cost per mile from his Xcel bill or Tesla app. Blank."
+   ],
+   "body": "$3.22 gas in Colorado. Cheapest I've seen in a while.\n\nThat's still about 11.5 cents a mile in a 28 mpg SUV.\n\nMy Model Y on home charging: {XX cents} a mile.\n\nCheap gas is nice. Gas I never buy is nicer.\n\nDoes $3 gas change your mind on an EV?",
+   "framework_body": "$3.22 gas in Colorado this morning. Cheapest I've seen in a while.\n\nOil is down about 20% this month, so the pump is finally following. Good news for everybody driving.\n\nBut run the math. At $3.22 and 28 mpg, a gas SUV is still about 11.5 cents a mile.\n\nMy Model Y on home charging runs {XX cents} a mile. {what my last Xcel bill or Tesla app showed}\n\nCheap gas is nice. Gas I never buy is nicer.\n\nDoes $3 gas change your mind on an EV, or does it just make it easier to wait? ⛽⚡\n\n{photo of the gas sign or my charge screen}",
+   "links": [
+    "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+    "https://gasprices.aaa.com/colorado/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, his own per-mile number, and a question that pulls both sides.",
+   "pixel": "At a gas station sign, say the price, then show the Tesla app's charging cost for last month.",
+   "premium_target": "Reply under a verified gas-price or energy reporter's 'gas is falling' post with his cents-per-mile line.",
+   "status": "ready",
+   "checkedAt": "2026-11-30",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-midweek-storm-i70-checklist",
+   "title": "Storm Wednesday: my EV checklist before I-70",
+   "topic": "EV / winter driving",
+   "angle": "A midweek storm brings mountain snow Wednesday into Thursday. His own three-item checklist before crossing I-70 is local, first-hand and save-worthy. Keep it to his list, not the preconditioning software news he covered Nov 28/29.",
+   "bullets": [
+    "Warm and windy Mon/Tue, then snow ramps up Wednesday in the mountains and pushes east by Thursday morning (KRDO, Nov 30).",
+    "Monday morning: no full I-70 closures, icy spots and slush Vail Pass to Silverthorne; check COtrip before going.",
+    "Last Saturday I-70 closed Georgetown to the tunnel, reopened 8:20 PM (Summit Daily)."
+   ],
+   "body": "Snow's coming to the mountains Wednesday.\n\nBefore I cross I-70 in the Model Y I do 3 things:\n\nCharge to {XX}% the night before.\nCheck my tires, {my tire setup}.\nThrow {my winter kit item} in the frunk.\n\nWhat's on your list? ❄️",
+   "framework_body": "Snow's coming to the mountains Wednesday, and I-70 already shut down at the tunnel last Saturday night.\n\nBefore I cross the passes in the Model Y I do 3 things:\n\n1. Charge to {XX}% the night before. Cold takes a bite out of range, {how much I usually lose}.\n2. Check my tires. {my tire setup}\n3. Throw {my winter kit item} in the frunk.\n\nThen I check COtrip before I leave Rifle. {my own close call or slow day on Vail Pass}\n\nNothing fancy. Just don't want to be the guy sitting at 9% in a closure.\n\nWhat's on your winter list? ❄️\n\n{photo of my frunk kit}",
+   "links": [
+    "https://krdo.com/weather/2026/11/30/tracking-warm-temps-gusty-winds-before-midweek-storm/",
+    "https://www.cotrip.org"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Local, first-hand, a list people save before a storm.",
+   "pixel": "Open the frunk, show the winter kit, and say his charge target before a mountain drive.",
+   "premium_target": "Reply to a verified Colorado weather or CDOT-watching account's storm post with his list.",
+   "status": "ready",
+   "checkedAt": "2026-11-30",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-giving-tuesday-ai-charity-check",
+   "title": "Giving Tuesday: I let AI check the charity first",
+   "topic": "AI pocketbook / scams",
+   "angle": "Giving Tuesday is Dec 1 and charity scams spike. A two-minute check, AI first and then the IRS list, is useful to 55+ readers and gets saved.",
+   "bullets": [
+    "Giving Tuesday is Tuesday, Dec 1.",
+    "Secret Service 2026 holiday advisory: research a charity yourself before donating to an unsolicited request, and confirm the money reaches it.",
+    "Red flags: urgency, sound-alike names, asks for gift cards, crypto or wire transfers. Pay by card or check.",
+    "The AI step is our suggestion, not from the sources: paste the text into an AI, ask if it is real and for the official site, then check the IRS list yourself."
+   ],
+   "body": "$0 to check a charity before you give. Takes 2 minutes.\n\nI pasted {the text I got} into {my AI app} and asked if it was real.\n\nThen I looked it up myself on the IRS site.\n\nGiving Tuesday is tomorrow. Scammers know it too.\n\nDo you give to texts or only groups you know?",
+   "framework_body": "$0 to check a charity before you give. Takes about 2 minutes.\n\nGot {the text or email I got} asking for money this week. Sounded real.\n\nSo I pasted it into {my AI app} and asked one thing: is this a real charity, and what's its official website?\n\nThen I didn't just trust the AI. I looked the name up myself on the IRS charity search.\n\n{what I found}\n\nThe Secret Service says the same thing: research it yourself, and watch for rush-rush language, sound-alike names, and anyone asking for gift cards, crypto or a wire. Card or check only.\n\nGiving Tuesday is tomorrow. Scammers know it too.\n\nDo you give to texts, or only to groups you already know?",
+   "links": [
+    "https://www.secretservice.gov/sites/default/files/reports/2026-11/USSS-Public-Advisory-Tips-to-Avoid-Holiday-Scams-2026-FINAL.pdf",
+    "https://apps.irs.gov/app/eos/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Timely, helpful, and built on his own test.",
+   "pixel": "Hold up the phone with a donation text (blur the number) and say what he asks the AI first.",
+   "premium_target": "Quote a verified consumer-protection or scam-watch account's Giving Tuesday warning with his 2-minute check.",
+   "status": "ready",
+   "checkedAt": "2026-11-30",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-pacific-power-121",
+   "title": "+$121 a month: one California utility's 2027 ask",
+   "topic": "Solar / utility bills",
+   "angle": "Pacific Power asked California regulators for a 57% increase starting Jan 1, 2027. Big dollar hook, but it's someone else's bill, so his own Xcel rate and his solar make it his. Keep it to the bill, no wildfire politics.",
+   "bullets": [
+    "Pacific Power asked California regulators for a 57% increase effective Jan 1, 2027. Not approved; the company says a separate 14% cut on Jan 1 would partly offset it (CiVL, Nov 28).",
+    "About 46,000 customers in Siskiyou, Modoc, Shasta and Del Norte counties.",
+    "Average residential rate 25.2 to 39.6 cents per kWh; at 850 kWh a month, +$121.15.",
+    "Reasons given: wildfire prevention and higher insurance costs."
+   ],
+   "body": "$121 a month more. That's what one California utility wants from a family using 850 kWh, starting in 2027.\n\nMy Xcel rate right now is {XX cents per kWh}.\n\nThat's a big reason I put solar on my roof.\n\nHow much did your rate go up this year?",
+   "framework_body": "$121 a month more. That's what Pacific Power is asking California regulators for, for a family using 850 kWh, starting Jan 1, 2027.\n\nThat's 25.2 cents a kWh going to 39.6. Not approved yet, and they say a separate cut would soften part of it. Still.\n\nMy Xcel rate here in Colorado is {XX cents per kWh}. {what my Enphase app says I made last month}\n\nRates are going to do what rates do. The part I control is what my own roof makes.\n\nHow much did your rate go up this year? 💡",
+   "links": [
+    "https://civl.com/partners/pacific-power-asks-to-raise-electric-bills-57-in-northern-california-ecbe9557"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Strong dollar hook, but it lands only with his own rate in it.",
+   "pixel": "Hold up his bill's per-kWh line (account number covered) and compare it to 39.6 cents.",
+   "premium_target": "Quote a verified energy or California news account covering the filing.",
+   "status": "ready",
+   "checkedAt": "2026-11-30",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-led-lights-27-cents",
+   "title": "$0.27 vs $10: LED lights on a solar house (soft)",
+   "topic": "Solar / household savings",
+   "angle": "Trees and lights went up this weekend. DOE's $0.27 vs $10 comparison is a light, human, seasonal post; his own display and Enphase number make the solar tie land.",
+   "bullets": [
+    "DOE: LED holiday strands use about 70% less energy than incandescent.",
+    "DOE example: a 6-foot tree lit 12 hours a day for 40 days costs about $0.27 with LEDs vs about $10 with incandescent.",
+    "His side: his own display and what his Enphase app shows. Blanks only."
+   ],
+   "body": "$0.27 to light a 6-foot tree all season with LEDs. About $10 with the old bulbs.\n\nMy lights went up {when}. My panels {what my Enphase app shows}.\n\nHardest part was {the human moment}.\n\nAll LED yet, or still running the old strands? 🎄\n\n{photo of my lights}",
+   "framework_body": "$0.27 to light a 6-foot tree all season with LEDs. About $10 with the old bulbs.\n\nThat's the Department of Energy's number: 12 hours a day for 40 days.\n\nMy lights went up {when}. {how many strands, inside or out}\n\nOn a solar house it's even less of a thought. My panels {what my Enphase app shows}.\n\nHonestly the hardest part was {the human moment, untangling or the ladder}.\n\nAre you all LED yet, or still running the old strands? 🎄\n\n{photo of my lights}",
+   "links": [
+    "https://www.energy.gov/articles/how-do-holiday-lights-work"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Human and seasonal; needs his own photo and number to land.",
+   "pixel": "Evening shot of his lights, one line on what they cost to run.",
+   "premium_target": "Reply to a verified home or DIY account's holiday lights post with the $0.27 line.",
+   "status": "ready",
+   "checkedAt": "2026-11-30",
+   "window": "Brian picks"
+  }
+ ]
+}
