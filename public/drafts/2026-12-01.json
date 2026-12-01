@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-01",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 camera cleaning: a real owner hassle with his own $120 number. Tesla owners reply with their own quotes and save the Outstanding Work tip, which pulls verified replies. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 Xcel January riders: a local dollar figure every Colorado Xcel customer feels, answered with his own solar share and cents per mile. Bill posts get quoted by Premium energy accounts and invite 'mine went up too' replies."
+ ],
+ "held": "Held from pack: AP4 AI voice-clone family safe word (Brian dropped that angle Oct 27), AP7 Natrium EPC rebid (policy, weak). Post-pack rescan since 2127659661386256850: zero new. Followers 507.",
+ "drafts": [
+  {
+   "id": "ready-camera-cleaning-120",
+   "title": "$120 and a 4-hour round trip to clean my Tesla's camera (MAIN)",
+   "topic": "EV / Tesla life",
+   "angle": "His own gripe from last night: the Model Y (v14.3.13) wants a camera cleaning again after a June service, quoted $120 plus a 4-hour round trip. Turn it into a useful owner tip: check Outstanding Work in the app first, because a car-flagged cleaning can show up free.",
+   "bullets": [
+    "Brian's own quote: $120 and a 4-hour round trip, second time since a June service (his Nov 30 reply).",
+    "When the car detects poor forward-camera visibility, Tesla can add Windshield Camera Area Precision Cleaning to Service > Outstanding Work as a free appointment, sometimes a mobile visit (Not a Tesla App).",
+    "Normally a paid item, about $60 to $85 depending on model (same source).",
+    "Electrek (Sept 22, 2026): FSD v14.3.9 had a bug that falsely flagged dirty cameras.",
+    "Verify what his own app shows before posting; it may differ by alert type."
+   ],
+   "body": "$120 and a 4-hour round trip to get my Model Y's camera cleaned. Again.\n\nBefore you pay, check Service > Outstanding Work in the Tesla app. When the car flags it, Tesla can list it free.\n\nMine shows {what my app says}.\n\nHas your Tesla asked for this?",
+   "framework_body": "$120 and a 4-hour round trip. That's what Tesla wants to clean the camera behind my windshield. Again. Already did this in June.\n\nHere's what I learned. Before you book it, open the app and go to Service, then Outstanding Work. When the car itself flags the camera, Tesla can list the cleaning there as a free appointment, sometimes even a mobile visit.\n\nMine shows {what my app says}. {did they make it free or not}\n\nAlso worth knowing: one FSD build last fall threw false dirty-camera alerts. I'm on {my software version}.\n\nNot a deal breaker. Just a hassle nobody tells you about. 🙄\n\nHas your Tesla asked for this? What did they quote you?\n\n{photo of the windshield camera or the service screen}",
+   "links": [
+    "https://www.notateslaapp.com/news/3327/tesla-now-offers-free-precision-camera-cleaning-via-new-vehicle-alert",
+    "https://electrek.co/2026/09/22/tesla-fsd-v14-3-9-false-camera-service-alerts/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, his real hassle, and owners reply with their own quotes.",
+   "pixel": "From the driver's seat, point at the windshield camera housing, then show the Outstanding Work screen and say what it costs.",
+   "premium_target": "Reply under a verified Tesla-owner or Tesla-news account's FSD camera alert post with the $120 line and the Outstanding Work tip.",
+   "status": "ready",
+   "checkedAt": "2026-12-01",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-xcel-january-522",
+   "title": "$5.22 more a month on Xcel in January. My solar and EV math",
+   "topic": "Solar / pocketbook",
+   "angle": "Xcel's proposed 2027 transmission rider adds about $5.22 to a typical Colorado bill, and four January riders together are about 7%. Every Xcel customer feels it; his solar share and home-charging cents per mile are the answer.",
+   "bullets": [
+    "Proposed 2027 transmission rider: average CO residential bill $107.66 to $112.89 a month, +$5.22 or 4.85% (Xcel legal notice, filed for Jan 1, 2027).",
+    "PUC staff estimate four January riders together add about 7%, before the Q1 Electric Commodity Adjustment filed mid-December (The Badger, Nov 20).",
+    "Not approved yet; commissioners asked staff to bring it back before Jan 1, no vote.",
+    "His side: share of his bill the Enphase solar covers, and home-charging cost per mile. Blanks."
+   ],
+   "body": "$5.22 a month. That's what Xcel's new transmission charge could add to a typical Colorado bill in January. All four riders together, about 7%.\n\nMy solar covers {how much of my bill}. My Model Y runs {XX cents} a mile.\n\nHow much did your bill go up this year?",
+   "framework_body": "$5.22 a month. That's what Xcel's new transmission charge could add to the average Colorado home bill starting in January. $107.66 to $112.89.\n\nAnd that's just one. PUC staff say four riders together add about 7%, before the fuel adjustment even gets filed in December. Not approved yet, but it's on the table.\n\nThis is why I went solar. My panels cover {how much of my bill} most months, and my Model Y runs about {XX cents} a mile charging at home.\n\nThey can raise the rate. They can't raise what I don't buy from them.\n\nHow much did your power bill go up this year?\n\n{screenshot of my Xcel bill or Enphase app}",
+   "links": [
+    "https://denver.thebadger.news/articles/2026-11-20-xcel-2027-transmission-rider-residential-bills",
+    "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Regulatory%20Filings/CO%20Recent%20Filings/26AL-0435E_AL_2042_E_TCA-Legal-Notice.pdf"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Local dollar figure every Xcel customer feels, plus his own numbers and an easy reply question.",
+   "pixel": "Hold up the Enphase app's monthly production next to the Xcel bill total and say the difference.",
+   "premium_target": "Quote a verified Colorado reporter or energy account posting on Xcel rates with one line on what solar plus an EV does to that 7%.",
+   "status": "ready",
+   "checkedAt": "2026-12-01",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-heat-pump-4500-dec31",
+   "title": "$4,500 back on a heat pump in Colorado, if the invoice beats Dec 31",
+   "topic": "Home energy / pocketbook",
+   "angle": "Xcel's cold-climate heat pump rebate can pay about $4,500 on a 3-ton system for a gas-heated home, with a reported Dec 31 invoice deadline. A deadline plus a dollar figure gets saved; his own heating setup makes it his.",
+   "bullets": [
+    "Xcel Colorado cold-climate heat pump rebate: $1,500 per heating ton for Xcel gas-heated homes, $750 per ton electric-only (Electrify Colorado; Xcel rebate summary).",
+    "A typical 3-ton system: about $4,500 (gas-heated home math).",
+    "Invoices reportedly must be dated by Dec 31, 2026 for the 2026 program (unicolorado). Verify on Xcel's own page before posting.",
+    "Federal heat pump tax credit is gone; Colorado's state credit still passes through the contractor (Electrify Colorado)."
+   ],
+   "body": "$4,500 back on a heat pump in Colorado, if the invoice is dated by Dec 31. That's Xcel's cold-climate rebate on a 3-ton system in a gas-heated home.\n\nThe federal credit is already gone.\n\nMe, I'm {where I am on heating}.\n\nWould you switch off gas for $4,500?",
+   "framework_body": "$4,500 back on a heat pump here in Colorado. But the invoice has to be dated by Dec 31.\n\nXcel pays $1,500 per ton on a cold-climate heat pump if your home heats with their gas. A normal 3-ton system gets you to about $4,500. Electric-only homes get half that.\n\nThe federal credit is already gone, so this is what's left, plus the state credit your contractor runs through.\n\nMe, I'm {where I am on heating, gas furnace or heat pump}. {would $4,500 move me}\n\nOne month left. Would you switch off gas for $4,500? 🔥\n\n{photo of my furnace or outdoor unit}",
+   "links": [
+    "https://electrify-colorado.com/guides/colorado-heat-pump-rebates-2026",
+    "https://unicolorado.com/rebates/xcel-hvac-rebates/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Strong dollar hook and a deadline, but only first-hand if he adds his own furnace or quote.",
+   "pixel": "Stand by the furnace or outdoor unit and say what he heats with and whether $4,500 would move him.",
+   "premium_target": "Reply to a verified HVAC or home-energy creator's heat pump post with the Colorado rebate and the Dec 31 deadline.",
+   "status": "ready",
+   "checkedAt": "2026-12-01",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-home-battery-15255",
+   "title": "$15,255 for a home battery at today's median quote (soft)",
+   "topic": "Solar / battery (soft)",
+   "angle": "EnergySage's median battery quote is $1,130 per kWh, up 9% in a year, so a 13.5 kWh battery is about $15,255. Most solar shoppers want one, fewer quotes include it. Lead with the price question, not outages (he posted the $45k outage trap Nov 29).",
+   "bullets": [
+    "EnergySage H1 2026 marketplace: median quoted home battery price $1,130 per kWh, up 5% in six months and 9% in a year (via CurrentCells / pv magazine, Oct 24).",
+    "Our math: 13.5 kWh at $1,130 is about $15,255 before incentives.",
+    "76% of EnergySage solar shoppers want storage; only 31% of solar quotes include a battery (down from 39%).",
+    "Marketplace quotes, not a national install count."
+   ],
+   "body": "$15,255. That's a 13.5 kWh home battery at EnergySage's median quote of $1,130 per kWh.\n\n76% of solar shoppers want one. Only 31% of quotes include it.\n\nMy system is {with or without a battery}.\n\nWhat price gets you to yes?",
+   "framework_body": "$15,255. That's what a 13.5 kWh home battery runs at EnergySage's median quote right now, $1,130 per kWh. And that's up 9% from a year ago.\n\nHere's the gap. 76% of people shopping solar say they want a battery. Only 31% of the quotes actually include one.\n\nMy Enphase system is {with or without a battery}. {why I did or didn't add one}\n\nPanels pay me back. A battery at that price is a harder sell for me.\n\nWhat price gets you to yes on a home battery? 🔋",
+   "links": [
+    "https://currentcells.com/article/energysage-home-battery-prices-affordability-gap-2026",
+    "https://www.energysage.com/news/home-energy-market-h1-2026-highlights/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Clean dollar opener and a price-point question; soft because batteries are a soft lane.",
+   "pixel": "Optional. Show the Enphase app and say what a battery would need to cost for him.",
+   "premium_target": "Quote a verified solar installer or energy analyst account's battery price post with his yes-price.",
+   "status": "ready",
+   "checkedAt": "2026-12-01",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-holiday-update-wishlist",
+   "title": "Holiday Update is close. The one feature I want for I-70 (soft)",
+   "topic": "EV / Tesla life (soft)",
+   "angle": "Tesla's Holiday Update is weeks out and the rumored list is out there. A wish-list post pulls owner replies; tie his pick to winter I-70 driving or his Grok use. Rumor only, and leave FSD v15 out.",
+   "bullets": [
+    "Not a Tesla App's 2026 Holiday Update preview lists likely items: Automations outside China, Grok on Intel Model 3/Y, a prefer-major-roads nav option, custom Grok wake words.",
+    "CarPlay and Grok texting are possible but unconfirmed.",
+    "Expectations, not release notes. Post as a wish list only; hold if real notes drop.",
+    "FSD v15 stays out (held Nov 30)."
+   ],
+   "body": "Tesla's Holiday Update is close. The rumored list: Automations, a prefer-major-roads nav option, custom Grok wake words.\n\nFor I-70 in winter, I want {my pick and why}.\n\nWhich one would you use first?",
+   "framework_body": "Tesla's Holiday Update is close. Nothing's official yet, but the rumored list looks good.\n\nAutomations. A prefer-major-roads option in nav. Custom wake words for Grok. Maybe Grok on the older Intel cars.\n\nFor me, driving I-70 all winter, the one I want is {my pick}. {why, like keeping me off a closed pass or a back road in snow}\n\nAnd if they let me rename Grok, I'm calling it {my wake word}. 😄\n\nWhich one would you use first?",
+   "links": [
+    "https://www.notateslaapp.com/news/5072/teslas-2026-holiday-update-what-to-expect-this-christmas"
+   ],
+   "ocr": "OK",
+   "ocr_why": "No dollar opener and it's rumor, but Tesla owners love wish-list replies and his I-70 angle is first-hand.",
+   "pixel": "Not needed. If he posts, a shot of his current software screen works.",
+   "premium_target": "Reply under a verified Tesla-news account's Holiday Update post with his pick.",
+   "status": "ready",
+   "checkedAt": "2026-12-01",
+   "window": "Brian picks"
+  }
+ ]
+}
