@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-02",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 Vail mountain charging: first-hand trip with a real place and real cents per kWh is the same shape as the IONNA Fruita winner. Built for replies from other mountain drivers and saves from people planning ski trips. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F3 Xcel $50 credit: a save-worthy money tip on his own utility. Saves and reposts from verified Colorado EV accounts help close the verified-follower gap."
+ ],
+ "held": "Held from pack: AP4 FSD parking upgrade (hold until the release actually ships; FSD already live Dec 1), AP7 British Gas $844 plug-in solar (overlaps Nov 24 plug-in solar, foreign), AP8 Blue Energy BWRX-300 NRC docketing (policy, weak). Rescan since 2127998310581674085: zero new. Followers 504.",
+ "drafts": [
+  {
+   "id": "ready-vail-no-supercharger",
+   "title": "No Supercharger in Vail: where my Model Y charges Friday (MAIN)",
+   "topic": "EV / road trip",
+   "angle": "His own Vail overnight Friday with snow coming. Follow-on to his live Dec 1 storm-prep post: where to plug in, not how to prep.",
+   "bullets": [
+    "Vail has no Tesla Supercharger. Closest are in Silverthorne: 246-V Rainbow Dr (12 stalls) and 101 Ruby Ranch Rd (8 V3 stalls), per TeslaMagz. Check the Tesla app for live stalls.",
+    "Town of Vail runs 4 single-port DC fast chargers in the Lionshead parking structure, $0.25 to $0.35/kWh (town page, rates effective Mar 1, 2025).",
+    "Town also has 13 dual-port Level 2 stations: $0.20/kWh off-peak, $0.30/kWh 4 to 9 pm.",
+    "Snow due on the I-70 corridor (FOX31 / NWS Boulder); his own Dec 1 post says snow Wednesday and Saturday."
+   ],
+   "body": "No Supercharger in Vail. Closest ones are in Silverthorne, 12 stalls and 8 stalls. Vail's own fast chargers in Lionshead run {$XX per kWh}. Snow's coming, so I'm leaving {my start} at {XX}% and topping off at {my stop}. Where do you charge in the mountains? ⚡❄️",
+   "framework_body": "No Supercharger in Vail. I checked before my Friday trip.\n\nClosest Tesla stations are over Vail Pass in Silverthorne: one with 12 stalls on Rainbow Dr and one with 8 V3 stalls on Ruby Ranch Rd.\n\nVail does have its own chargers. 4 DC fast chargers in the Lionshead parking structure at $0.25 to $0.35 per kWh, and 13 Level 2 stations around town at $0.20 off-peak, $0.30 from 4 to 9 pm.\n\nSnow's in the forecast, so I'm leaving {my start} at {XX}% and topping off at {my stop}. Cold battery plus a mountain pass eats range, so I'm not cutting it close.\n\nI'll post what I actually paid. {photo of the charger screen}\n\nWhere do you charge when you head to the mountains? ⚡❄️",
+   "links": [
+    "https://www.lovevail.org/programs/mobility/electric-vehicles",
+    "https://teslamagz.com/superchargers/united-states/colorado/silverthorne/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "First-hand trip, local place names, real cents per kWh, ends on a question. Same shape as the IONNA Fruita winner.",
+   "pixel": "Friday at the Vail or Silverthorne charger: show the screen price and battery %, say one line on how the drive went.",
+   "premium_target": "Reply under a verified Colorado ski or I-70 road-conditions account with his real charge stop and price.",
+   "status": "ready",
+   "checkedAt": "2026-12-02",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-gj-gas-gap-358",
+   "title": "$3.58 in Grand Junction vs $2.96 in Denver",
+   "topic": "Gas vs charging",
+   "angle": "Same state, 62 cents apart. Why the Western Slope pays more, and what his garage costs instead.",
+   "bullets": [
+    "AAA Colorado average regular Dec 2: $3.18. National: $3.50.",
+    "KJCT8 (Dec 1): Grand Junction averages $3.58 vs Denver $2.96. Statewide down more than $1 from a month ago.",
+    "AAA's Skyler McKinley: Grand Junction has one fuel terminal and no refinery, so fuel is trucked in, and fewer stations means less competition.",
+    "New angle: leads on the GJ vs Denver gap, not the state average (Nov 30 gas item was never posted)."
+   ],
+   "body": "$3.58 a gallon in Grand Junction. $2.96 in Denver. Same state, 62 cents apart, because the Western Slope has no refinery and one fuel terminal. Meanwhile charging my Model Y at home costs about {my cost per mile}. Does the Western Slope gas gap bug you too?",
+   "framework_body": "$3.58 a gallon in Grand Junction. $2.96 in Denver.\n\nSame state, 62 cents apart. AAA says it's because the Western Slope has no refinery and just one fuel terminal, so gas gets trucked in, and fewer stations means less competition.\n\nColorado's average is $3.18 today, national is $3.50, and prices are down over a dollar from a month ago. Good news, but we're still paying the Western Slope markup.\n\nMy Model Y charges at home for about {my cost per mile}, with {my solar share} coming off my own roof.\n\nNot telling anyone what to drive. Just showing the math. 🤷\n\nDoes the Western Slope gas gap bug you too?",
+   "links": [
+    "https://www.kjct8.com/news/local-news/colorado-gas-prices-fall-but-grand-junction-pays-more-than-denver",
+    "https://gasprices.aaa.com/todays-state-averages/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, local, one plain reason, his own number, question.",
+   "pixel": "Phone shot of a Grand Junction gas sign, then his Tesla app charging cost. Ten seconds.",
+   "premium_target": "Quote the KJCT8 story post if they shared it, one line: 'Western Slope tax nobody voted for.'",
+   "status": "ready",
+   "checkedAt": "2026-12-02",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-xcel-optimize-charge-50",
+   "title": "$50 a year from Xcel for charging in their window",
+   "topic": "EV / utility money",
+   "angle": "Money tip for Colorado EV owners on his own utility: Optimize Your Charge pays $50/yr. Minnesota just got a richer version.",
+   "bullets": [
+    "Xcel Colorado Optimize Your Charge: $50 annual bill credit if at least 80% of at-home charging lands in the program window (check Xcel's page for current hours). Paid each October.",
+    "Eligible: Xcel Colorado electric customers with a qualifying Tesla, certain Toyota/Lexus EVs, or a ChargePoint Home Flex.",
+    "New Dec 1: Xcel Minnesota launched Charging Perks: $50 to sign up plus $25 or $75 a year depending on location. Minnesota only.",
+    "Xcel offers up to $500 L2 charger/wiring rebates when enrolled in a qualifying EV program (up to $1,200 income-qualified)."
+   ],
+   "body": "$50 a year from Xcel just for letting my Tesla charge when they want it to. Colorado's Optimize Your Charge pays it if 80% of home charging lands in their window. I'm {on it or not yet}. Minnesota just got a new version with a $50 sign-up. Anyone here using it?",
+   "framework_body": "$50 a year from Xcel for charging my car when the grid is quiet.\n\nIt's called Optimize Your Charge. If at least 80% of your home charging lands in Xcel's window, you get a $50 bill credit every October. Works with a qualifying Tesla, some Toyota and Lexus EVs, or a ChargePoint Home Flex.\n\nI'm {on it or not yet}. {what my credit looked like}\n\nXcel Minnesota just launched a new version, Charging Perks, with $50 to sign up plus $25 or $75 a year. Colorado doesn't get that one yet.\n\nStill need a home charger? Xcel has wiring and charger rebates up to $500 when you're in a qualifying EV program, more if you're income-qualified.\n\nSmall money, but it's free money for something I already do. 💡\n\nAnyone here using it?",
+   "links": [
+    "https://co.my.xcelenergy.com/s/residential/ev-charging/incentives/optimize-charge",
+    "https://newsroom.xcelenergy.com/news/xcel-energy-launches-program-to-reward-electric-vehicle-owners-for-off-peak-charging"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Save-worthy money tip for his exact utility, first-person blank, question.",
+   "pixel": "Show the Xcel bill credit line or the enrollment screen (cover the account number).",
+   "premium_target": "Reply to @XcelEnergyCO if they post it; ask whether Colorado gets the Minnesota sign-up bonus.",
+   "status": "ready",
+   "checkedAt": "2026-12-02",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-ai-scams-893m",
+   "title": "$893M lost to AI scams, mostly fake investment pitches",
+   "topic": "AI pocketbook",
+   "angle": "AI for normal people: deepfake investing ads. Not the voice-clone or family safe-word angle (dropped Oct 27).",
+   "bullets": [
+    "ConsumerAffairs (Dec 1), citing the FBI: 22,000+ complaints mentioned AI in 2025, reported losses over $893 million.",
+    "Investment scams were $632 million of that.",
+    "Tactics: fake video endorsements, polished messages with no typos. Advice: verify through a number or app you already trust; never share a one-time code.",
+    "BBB (Nov 30): AI makes fake store sites and delivery texts harder to spot; gift cards and P2P payments are red flags."
+   ],
+   "body": "$893 million. That's what people told the FBI they lost in 2025 to scams that mentioned AI. $632 million of it was fake investment pitches, some with a famous face on video. My rule: {my rule before I send money}. Has a deepfake ad ever hit your feed?",
+   "framework_body": "$893 million.\n\nThat's what people told the FBI they lost in 2025 to scams that mentioned AI. Over 22,000 complaints. $632 million of it was fake investment pitches.\n\nThe new ones don't look like scams. Fake video of a famous face pushing a stock or crypto deal. Polished messages with no typos.\n\nMy rule: {my rule before I send money}.\n\nThe basics still work. Call back on a number or app you already trust. Never read a one-time code to anyone. Gift cards and payment apps are a red flag.\n\nShare this with the folks in your family who get these. 🛑\n\nHas a deepfake ad ever hit your feed?",
+   "links": [
+    "https://www.consumeraffairs.com/news/ai-is-making-financial-scams-harder-to-spot-120126.html",
+    "https://13wham.com/news/local/holiday-shoppers-urged-to-watch-for-ai-powered-scams-fake-delivery-alerts-cyber-monday-shopping-christmas-better-business-bureau-scammers"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Strong number and a share-to-family vibe; keep his rule personal.",
+   "pixel": "Talk to camera: one fake ad he's seen and what tipped him off.",
+   "premium_target": "Quote a verified consumer-protection or scam-warning account's AI fraud post with his own rule in one line.",
+   "status": "ready",
+   "checkedAt": "2026-12-02",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-ea-800kw-nacs",
+   "title": "Electrify America 800 kW chargers with NACS plugs (soft)",
+   "topic": "Chargers",
+   "angle": "Charger speed race: faster plugs vs plugs that work.",
+   "bullets": [
+    "Electrify America (10th anniversary): new chargers up to 800 kW peak, with CCS and NACS connectors, field pilots in 2027.",
+    "Network now 6,200+ chargers at 1,200+ sites in US and Canada; adds about 700 chargers and 140 hubs a year.",
+    "Already upgrading existing chargers with NACS connectors.",
+    "First East Coast flagship: 20-bay indoor hub in Brooklyn, early 2027."
+   ],
+   "body": "800 kW. That's what Electrify America says its next chargers will hit, with Tesla-style plugs built in, testing in 2027. My Model Y tops out around {my best kW} on a good day. Faster chargers or more chargers that actually work, which matters more to you?",
+   "framework_body": "800 kW.\n\nThat's the peak Electrify America says its next chargers will hit, with Tesla-style NACS plugs built in next to CCS. Field pilots start in 2027.\n\nThey're at 6,200+ chargers on 1,200+ sites now, adding about 700 chargers a year, and already putting NACS cables on existing stations.\n\nMy Model Y tops out around {my best kW} on a good day, so 800 kW doesn't do much for my car. What helps me is a charger that works the first time.\n\n{my last Electrify America experience}\n\nFaster chargers or more chargers that actually work, which matters more to you?",
+   "links": [
+    "https://www.electrive.com/2026/12/01/electrify-america-plans-800-kw-chargers-and-new-20-bay-flagship-charging-hub/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Big number opener and a reply fight, but news-ish. Keep it short.",
+   "pixel": "At the nearest Electrify America, plug in and show the kW on the screen; one line on whether it worked first try.",
+   "premium_target": "Quote @ElectrifyAm's announcement post if live, one line on reliability.",
+   "status": "ready",
+   "checkedAt": "2026-12-02",
+   "window": "Brian picks"
+  }
+ ]
+}
