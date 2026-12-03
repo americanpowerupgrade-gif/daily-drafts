@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-03",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 IONNA Autocharge first-hand: a direct sequel to his Fruita $0.10 post, his best of the month. Real cents per kWh, his photo, brand tag. That's the kind of post Premium readers save and repost. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 Supercharger vote question: everyone has a spot they'd pick, so replies come easy. Answering verified repliers in the thread helps close the verified-follower gap."
+ ],
+ "held": "Held from pack: AP6 2026.44.3.2 Charger Network View (only with his own screen photo, ~1% rollout), AP7 Ocean Atomics $75M floating reactor (policy, weak). Rescan since 2128370840681287732: zero new. Followers 503.",
+ "drafts": [
+  {
+   "id": "ready-ionna-autocharge-tesla",
+   "title": "IONNA Autocharge for Tesla: plug in and it starts, 230 sites (MAIN)",
+   "topic": "EV / charging",
+   "angle": "Sequel to his IONNA Fruita $0.10/kWh post, his best of the month. Now the same network starts his Model Y on its own. First-hand follow-up, not a news retell.",
+   "bullets": [
+    "IONNA says Autocharge works for Tesla at all 230 of its US locations through the Presto app (Tesla North, Nov 25; Electrek, Nov 18).",
+    "One-time setup: Presto app, Account, Verify your Tesla, scan the VIN label on the driver's door frame, start one session by hand and tap Enable. After that, plugging in starts the session.",
+    "Some Teslas built before 2021 may need a hardware upgrade to charge at IONNA.",
+    "AAA public charging average Dec 3: Colorado $0.393/kWh, US $0.420/kWh (all public levels).",
+    "His own Nov 20 post: first Presto session at IONNA Fruita, $0.10/kWh. He RT'd @DavidMoss's Presto Plug and Charge video Dec 2 but hasn't posted his own Autocharge take."
+   ],
+   "body": "$0.10 a kWh my first time at IONNA in Fruita. Now it gets easier: set up Autocharge once with your VIN and my Model Y just plugs in and starts at all 230 IONNA sites. Colorado's public average is $0.39. {photo of my Autocharge screen} Anyone tried it yet? ⚡",
+   "framework_body": "$0.10 a kWh. That's what I paid my first time at IONNA in Fruita.\n\nNow they made it easier. IONNA turned on Autocharge for Teslas at all 230 of its US sites. You set it up once in the Presto app: verify your Tesla, scan the VIN sticker on the driver's door frame, start one session by hand and tap Enable.\n\nAfter that you just plug in and it starts. No app, no card, same as a Supercharger.\n\nFor comparison, AAA has Colorado's public charging average at $0.39 a kWh today and the US at $0.42.\n\nMy setup took {how long it took} and my first auto session was {$XX per kWh} at {which IONNA}. {photo of my Autocharge screen}\n\nHeads up: some Teslas built before 2021 may need a hardware upgrade to charge there.\n\nAnyone else tried Autocharge yet? ⚡",
+   "links": [
+    "https://teslanorth.com/2026/11/25/tesla-ionna-autocharge-presto/",
+    "https://help.prestocharging.com/en/articles/18435324-how-do-i-set-up-autocharge-at-ionna",
+    "https://gasprices.aaa.com/ev-charging-prices/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Same shape as his Fruita winner: real cents per kWh, brand, his car, his photo, a question.",
+   "pixel": "At the IONNA stall: plug in, show the session starting with no taps, say what he paid {XX} per kWh.",
+   "premium_target": "Quote or reply under @ionnaofficial or @prestocharging with his own Autocharge result.",
+   "status": "ready",
+   "checkedAt": "2026-12-03",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-supercharger-vote-app",
+   "title": "Supercharger voting is live in the Tesla app: where would you put one?",
+   "topic": "EV / charging",
+   "angle": "Held Nov 24 because it wasn't live. It is now. Easy reply question: name the spot on the Western Slope or I-70 that needs one.",
+   "bullets": [
+    "Live in Tesla app 4.63.0 and later: Charging, Badges, Vote for Supercharger (Not a Tesla App, Dec 3; @TeslaCharging, Dec 3).",
+    "Up to 5 votes every 3 months, one per location. You can also suggest a new spot.",
+    "Tesla's Max de Zegher: about 2,000 votes a day, and Tesla opens a voted Supercharger every 11 days.",
+    "Standing fact: closest Superchargers to Vail are Edwards and the Copper Mountain-area site in Frisco."
+   ],
+   "body": "Tesla says it opens a voter-picked Supercharger every 11 days. Voting is in the app now, 5 votes every 3 months. Mine go to {the spot I'd pick} because {my reason}. Where would you put the next one? ⚡",
+   "framework_body": "Tesla says it opens a voter-picked Supercharger every 11 days.\n\nThe voting is finally in the app. Update to 4.63 or later, go to Charging, then Badges, then Vote for Supercharger. You get 5 votes every 3 months, one per spot, and you can suggest a new location.\n\nTesla says they're getting about 2,000 votes a day.\n\nOut here on the Western Slope there are gaps you notice fast. My first vote goes to {the spot I'd pick} because {my reason}. {screenshot of my vote}\n\nWhere would you put the next one? ⚡",
+   "links": [
+    "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+    "https://teslanorth.com/2026/12/02/tesla-app-supercharger-voting/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Real number, his own pick, and an easy question owners love to answer.",
+   "pixel": "Screen-record the vote in the app, say which spot he picked and why in one line.",
+   "premium_target": "Quote the @TeslaCharging Dec 3 in-app voting post with his pick.",
+   "status": "ready",
+   "checkedAt": "2026-12-03",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-bolt-ends-uncharted",
+   "title": "$28,995 Chevy Bolt reportedly ends Jan 15: what's the cheap EV now?",
+   "topic": "EV / new models",
+   "angle": "New-car prices, not used-price tracking. What a family can buy new for under about $35K after January, with a Colorado-winter take.",
+   "bullets": [
+    "GM reportedly ends 2027 Chevy Bolt production Jan 15, 2027 after weak sales. Starts at $28,995, up to 262 miles EPA (Electrek, Dec 2; GM Authority).",
+    "Subaru's 2027 Uncharted starts at $34,995 for the front-wheel-drive Premium, in limited numbers. AWD Sport $39,795, GT $43,795 (The Cool Down citing Electrek, Dec 2).",
+    "First Subaru without standard AWD in about 30 years.",
+    "Colorado 2027 EV credit already covered Nov 28: leave it out or one short reply line only."
+   ],
+   "body": "$28,995 Chevy Bolt is reportedly done Jan 15. Next cheapest might be Subaru's $34,995 Uncharted, and that's front-wheel drive in limited numbers. AWD is $39,795. For a Colorado winter I'd {my pick}. What's your under $35K EV? 🚗",
+   "framework_body": "$28,995. That's the Chevy Bolt, and it's reportedly done January 15.\n\nGM is ending production after weak sales, per Electrek and GM Authority. 262 miles of range for under $30K, gone.\n\nSo what's the cheap new EV now? Subaru's 2027 Uncharted starts at $34,995. Catch: that's front-wheel drive, in limited numbers. First Subaru without standard AWD in about 30 years. The AWD Sport is $39,795.\n\nFor a Colorado winter, I'd {my pick and why}.\n\nThe affordable EV keeps getting harder to find. {my one-line take}\n\nWhat's your pick for a new EV under $35K? 🚗",
+   "links": [
+    "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
+    "https://gmauthority.com/blog/2026/12/heres-when-2027-chevy-bolt-production-will-end/",
+    "https://www.thecooldown.com/green-tech/subaru-uncharted-ev-awd-price-premium/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Dollar opener and a clear question; his own winter pick makes it Strong.",
+   "pixel": "Optional: 15 seconds on what he'd buy new under $35K for a Colorado winter and why.",
+   "premium_target": "Reply under a verified EV reporter's Bolt post with his one-line take.",
+   "status": "ready",
+   "checkedAt": "2026-12-03",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-gemini-tasks-free",
+   "title": "$0 for Gemini Tasks: watches prices and unsubscribes for you",
+   "topic": "AI / pocketbook",
+   "angle": "AI for normal people, free on his Pixel. He already posted about trying Dots in ChatGPT, so this is the Google side. Lead with Gemini, Dots only as his comparison.",
+   "bullets": [
+    "Google is rolling out Gemini Tasks free in 190 countries and territories; not in Europe at launch (9to5Google, Dec 2).",
+    "Google's examples: summarize or archive newsletters, unsubscribe from lists, alert you when flight and hotel prices drop, build research files.",
+    "Up to 15 Tasks running at once, in a Scheduled tab you can pause.",
+    "Dots is already live (his Dec 2 post), so don't rehash it."
+   ],
+   "body": "$0 for Google's new Gemini Tasks. It can watch flight and hotel prices, clear out newsletters and unsubscribe for me. Up to 15 running at once. I'm already trying Dots in ChatGPT, so {which one I'd keep}. First job you'd hand it? 🤖",
+   "framework_body": "$0. That's what Google's new Gemini Tasks costs.\n\nIt rolled out free in 190 countries. You give it a standing job and it keeps working: watch flight and hotel prices and ping you when they drop, summarize or clear out newsletters, unsubscribe you from lists. Up to 15 jobs running at once, and you can pause any of them.\n\nI'm already giving Dots a run in ChatGPT, so now I've got both on my Pixel. First Task I set: {my first task}. {screenshot, email addresses covered}\n\nSo far {which one I'd keep and why}.\n\nWhat's the first boring job you'd hand it? 🤖",
+   "links": [
+    "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Useful and plain, but a news hook; his own first task or result makes it Strong.",
+   "pixel": "Show a Task he set on the Pixel (cover any email addresses) and say what it saved him.",
+   "premium_target": "Reply under a verified Google or AI-tools creator's Gemini Tasks post with the first task he gave it.",
+   "status": "ready",
+   "checkedAt": "2026-12-03",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-walmart-dcfc-029",
+   "title": "Walmart fast chargers: $0.29 off-peak, 1,316 stalls (soft)",
+   "topic": "EV / charging",
+   "angle": "Road-trip cost check for regular families: Walmart is quietly becoming a real charging network.",
+   "bullets": [
+    "Walmart ended November with 158 fast-charging sites and 1,316 stalls; 26 new sites in November (EVChargingStations.com, Dec 2).",
+    "All 400 kW chargers with both CCS1 and NACS plugs.",
+    "Average on-peak $0.47/kWh, off-peak $0.29/kWh; Walmart+ members get 10% off.",
+    "10.7% of Americans live within 10 miles of a Walmart charger.",
+    "Not checked: whether one is open near Grand Junction or Rifle. Brian fills that in."
+   ],
+   "body": "$0.29 a kWh off-peak at Walmart fast chargers, per the latest count. 1,316 stalls now, Tesla plug and CCS on every one. Closest one to me is {where it is or none yet}. Would you charge while you shop? 🛒⚡",
+   "framework_body": "$0.29 a kWh. That's the average off-peak price at Walmart's new fast chargers.\n\nThey ended November with 158 sites and 1,316 stalls, 26 new sites just last month. Every one is 400 kW with both a Tesla plug and CCS, so any EV can use it. On-peak runs about $0.47, and Walmart+ members get 10% off.\n\nAbout 1 in 10 Americans now lives within 10 miles of one.\n\nClosest one to me: {where it is or none yet}. {my one-line take on charging while I shop}\n\nWould you charge at Walmart while you shop? 🛒⚡",
+   "links": [
+    "https://evchargingstations.com/chargingnews/walmart-ev-charging-december-2026/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Real numbers and a question; stronger if he has charged at one.",
+   "pixel": "If one is nearby: plug in, show the price on screen, walk into the store.",
+   "premium_target": "Reply under a verified EV road-trip creator's Walmart charging post.",
+   "status": "ready",
+   "checkedAt": "2026-12-03",
+   "window": "Brian picks"
+  }
+ ]
+}
