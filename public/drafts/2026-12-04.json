@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-04",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 mobile Diner at Superchargers: Sawyer's post pulled about 146K views and 357 bookmarks overnight, so the topic is hot. Brian's edge is naming a real I-70 or Western Slope stop. Easy replies, and quoting a big Tesla account puts him in front of verified readers. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 R2 vs Model Y: a brand-vs-brand question from a real Model Y owner pulls replies from both the Tesla and Rivian crowds, and he already talks with R2 creators. Answering verified repliers in the thread helps close the verified gap."
+ ],
+ "held": "Held from pack: AP6 Cybercab $29,990 + $299/mo (soft, overlaps Dec 2 watch), AP7 BAAJA data centers pay own grid costs (policy hold). Rescan since 2128733757012402569: zero new. Followers 502.",
+ "drafts": [
+  {
+   "id": "ready-tesla-mobile-diner",
+   "title": "Tesla's mobile Diner is coming to some Superchargers (MAIN)",
+   "topic": "EV / charging",
+   "angle": "Charging-stop life, not a shareholder-meeting retell. Which stop on I-70 or the Western Slope needs food the most? His own stop is the edge.",
+   "bullets": [
+    "At Tesla's Dec 3 annual meeting in Austin, Tesla showed a Robovan-styled mobile Diner trailer, pulled and powered (PowerShare) by a Cybertruck (Drive Tesla, Dec 3).",
+    "Max de Zegher, Tesla's senior director of charging: \"We plan on deploying it at some Superchargers. Delicious food while you charge.\" No sites or dates yet.",
+    "The Hollywood Tesla Diner is a 24-hour restaurant with an 80-stall Supercharger; in its first year it became Tesla's busiest Supercharger (Drive Tesla).",
+    "@SawyerMerritt's post on it pulled about 146K views and 357 bookmarks overnight."
+   ],
+   "body": "80 stalls and a 24-hour diner made Hollywood Tesla's busiest Supercharger. Now Tesla says a mobile Diner trailer is headed to some Superchargers. My usual charging lunch is {what I grab at my local stop}. Which I-70 stop needs it first? 🍔⚡",
+   "framework_body": "80 stalls and a diner that never closes. That's what made Hollywood Tesla's busiest Supercharger in its first year.\n\nNow Tesla says the Diner is going mobile. At the shareholder meeting they rolled out a trailer that looks like a Robovan, pulled by a Cybertruck and running off its power. Their charging boss says it's headed to \"some Superchargers.\" No list, no dates.\n\nHere's my reality. At {my local Supercharger} lunch is {what I grab, gas station hot dog or nothing}. On a long I-70 day that 20 minutes is the only break I get, and most stops out here have {what's actually nearby}.\n\nIf they're picking spots, I've got a vote: {the stop I'd pick and why}.\n\nWhich charging stop near you needs real food first? 🍔⚡",
+   "links": [
+    "https://driveteslacanada.ca/news/tesla-mobile-diner-robovan-trailer-superchargers/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Real number, his own stop, a question every road-tripper can answer.",
+   "pixel": "At his usual Supercharger, pan to what's (or isn't) nearby to eat and name the stop he'd pick.",
+   "premium_target": "Quote @SawyerMerritt's Diner post (x.com/SawyerMerritt/status/2128567544084607150) or reply under @MdeZegher (2128560664704700527) with the stop he'd pick.",
+   "status": "ready",
+   "checkedAt": "2026-12-04",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-rivian-r2-edmunds",
+   "title": "Edmunds' top EV SUV for 2027 is the Rivian R2, not the Model Y",
+   "topic": "EV / new models",
+   "angle": "Model Y owner reacts to the R2 winning. His own take, with Edmunds' fair 'rivals charge faster' line so it's not a pile-on either way.",
+   "bullets": [
+    "Edmunds named the 2027 Rivian R2 its Top Rated Electric SUV (Dec 2), 8.5 out of 10, first of 16 small electric SUVs (EVXL, Dec 3).",
+    "Edmunds' own editor: \"Rivals offer faster charging and more electric range.\" R2 is 335 miles EPA, 210 kW peak charging.",
+    "R2 Performance Launch Package $57,990; R2 Standard at $44,990 arrives in 2027 (Rivian).",
+    "Model 3 took Top Rated Electric Car again (its fifth), 8.4 out of 10, from $36,990 (Edmunds)."
+   ],
+   "body": "$57,990 Rivian R2 just beat every small EV SUV in Edmunds' 2027 ratings, Model Y included. Even Edmunds says rivals charge faster. After {how long I've had my Model Y}, I'd {keep mine or switch}. R2 or Model Y? 🚙",
+   "framework_body": "$57,990. That's the Rivian R2 that just beat every small electric SUV in Edmunds' 2027 ratings. Model Y included.\n\nFair is fair: Edmunds' own editor says rivals charge faster and go farther. R2 is 335 miles and tops out at 210 kW. The cheaper $44,990 version doesn't show up until 2027. And Model 3 still won best electric car for the fifth time.\n\nI've had my Model Y {how long}. What I'd miss: {the thing I'd miss}. What the R2 has that I want: {the thing I'd want}.\n\nMy verdict: {keep mine or switch}.\n\nR2 or Model Y? Tell me what you'd drive home. 🚙",
+   "links": [
+    "https://evxl.co/2026/12/03/edmunds-top-rated-2027-rivian-r2-tesla-model-3/",
+    "https://www.edmunds.com/car-news/tesla-model-3-top-rated-electric-car-2027.html"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Brand vs brand plus his own car pulls replies from both camps.",
+   "pixel": "Standing by his Model Y: one thing he'd never give up and one thing the R2 does better.",
+   "premium_target": "Reply under Rivian's award post or a big R2 creator (@DomDoesMedia, who he already talks with) with his one-line take.",
+   "status": "ready",
+   "checkedAt": "2026-12-04",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-hw3-fsd-discount",
+   "title": "HW3 owners get a discount, not the self-driving",
+   "topic": "EV / owner cost",
+   "angle": "Owner-cost question for roughly 4 million HW3 cars. Plain and fair. Not a re-argue of his Dec 1 'FSD worth it' post; this is the HW3 money question.",
+   "bullets": [
+    "At the Dec 3 meeting, Musk said yes when asked if HW3 owners who bought FSD can transfer it to a newer car with a discount (Electrek, Dec 3).",
+    "No amount, no timeline, no eligibility rules yet; only works if you buy another Tesla.",
+    "Electrek counts roughly 4 million HW3 owners; Tesla admitted in April HW3 won't run unsupervised FSD.",
+    "Musk said Tesla has 1.7 million paying FSD customers; v15 expected to go wide with the Holiday Update this month (Not a Tesla App, Dec 3)."
+   ],
+   "body": "About 4 million HW3 Teslas, and the answer for people who paid for FSD is a discount on a new car. No amount, no date yet. Mine is {HW3 or HW4}, so for me it's {my take}. HW3 owners, would a discount get you to trade? 🚗",
+   "framework_body": "About 4 million Teslas have HW3. Tesla already said those cars won't run unsupervised self-driving.\n\nSo what do people who paid for FSD get? At the shareholder meeting the answer was a discount if you buy a newer Tesla and move FSD over. That's it for now. No dollar amount. No date. No rules on who qualifies.\n\nMy car is {HW3 or HW4}. {What I paid for FSD or what I pay a month}. For me that means {my take}.\n\nA discount only helps if you were already buying. If you weren't, it's {my one-line verdict}.\n\nHW3 owners, would a discount get you to trade, or do you want something else? 🚗",
+   "links": [
+    "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+    "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Real number and a sharp question; becomes Strong with his own hardware and what he pays.",
+   "pixel": "Show Software screen with his hardware version (no VIN), then say what he'd want Tesla to offer.",
+   "premium_target": "Reply under a verified Tesla reporter's HW3 clip from the meeting with his one-line take.",
+   "status": "ready",
+   "checkedAt": "2026-12-04",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-chatgpt-tax-checkup",
+   "title": "$0 to have ChatGPT check whether you'll owe taxes",
+   "topic": "AI / pocketbook",
+   "angle": "AI for normal people: a free year-end tax check before the W-2 shows up. Safety line built in (no account numbers, it doesn't file).",
+   "bullets": [
+    "ChatGPT's new Tax Checkup (US; Free, Go, Plus and Pro with Finances turned on) estimates whether you'll owe or get a refund for tax year 2026 (OpenAI Help Center, updated Dec 3).",
+    "It compares estimated tax with withholding or estimated payments and lists deductions and credits to review before year-end.",
+    "It does not prepare or file a return or make payments, and OpenAI says it isn't a licensed tax pro and can make mistakes.",
+    "You can start without connecting a bank account; type amounts in or upload a pay stub, then refine when the W-2 arrives."
+   ],
+   "body": "$0 to ask ChatGPT if I'll owe or get a refund for 2026. The new Tax Checkup estimates it and flags deductions to look at before Dec 31. It won't file anything. I'd try it with {what I'd type in, no account numbers}. Would you let AI near your taxes? 🧾",
+   "framework_body": "$0. That's what it costs to ask ChatGPT if you'll owe in April.\n\nIt's called Tax Checkup. You give it round numbers or a pay stub, and it guesses refund or bill for 2026, then lists deductions and credits to look at before Dec 31. You don't have to link a bank.\n\nWhat it won't do: file, pay, or replace a real tax person. OpenAI says plainly it can make mistakes.\n\nI tried it with {what I typed in, no account numbers}. It told me to check {the one thing it flagged}. Worth knowing in December instead of April.\n\nWould you let AI near your taxes? 🧾",
+   "links": [
+    "https://help.openai.com/en/articles/20001222-finances-in-chatgpt"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Useful and timely; his own first result (no personal numbers) makes it first-hand.",
+   "pixel": "Talk to camera: 'I don't link my bank. I typed in round numbers and here's what it told me to check.'",
+   "premium_target": "Reply under a verified AI-tools creator's Tax Checkup post with the one thing it flagged for him.",
+   "status": "ready",
+   "checkedAt": "2026-12-04",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-eia-west-heating-248",
+   "title": "$248: what a Western home heating with electricity pays this December",
+   "topic": "Solar / bills",
+   "angle": "His solar bill vs the government's average. Solar as the EV owner's next step, with his own number.",
+   "bullets": [
+    "EIA Winter Fuels Outlook: homes heating with electricity spend about $253 in December nationwide, $248 in the West.",
+    "West winter total (Nov to Mar) about $1,151, up 9% from last winter; US about $1,196, up 4%.",
+    "Western residential electric price about 20.1 cents per kWh in December (EIA).",
+    "Brian's angle: Enphase IQ8+ solar since 2023 plus a Model Y charging in the garage. His December bill is the fill-in."
+   ],
+   "body": "$248 is EIA's December estimate for a Western home that heats with electricity. Up 9% this winter. With solar on the roof and a Model Y in the garage, my December bill was {my Xcel number}. What's your heating bill running? 💡",
+   "framework_body": "$248. That's what the government figures a Western home heating with electricity pays this December.\n\nThe whole winter, November through March, runs about $1,151 out here. That's up 9% from last winter. Power is about 20 cents a kWh.\n\nMy house: Enphase solar on the roof since 2023, and my Model Y charges in the garage. Short days mean the panels make less, {what the app showed this week}. My December bill came in at {my Xcel number}.\n\nThat's the gap solar buys you. {my one-line verdict}\n\nWhat's your heating bill running this winter? 💡",
+   "links": [
+    "https://www.eia.gov/outlooks/steo/report/perspectives/2026/10-winterfuels/article.php"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Strong if he adds his own bill. Dollar opener, his house, a question everyone can answer.",
+   "pixel": "Hold up the Enphase app on a winter day and say what the panels made versus what the house used.",
+   "premium_target": "Reply under a verified energy-bill or solar creator's winter-bill post with his own December number.",
+   "status": "ready",
+   "checkedAt": "2026-12-04",
+   "window": "Brian picks"
+  }
+ ]
+}
