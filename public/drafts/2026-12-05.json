@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-05",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 waitlist line cutters: an etiquette fight with a clear yes/no pulls replies from Tesla owners and non-Tesla drivers alike, and verified EV accounts love to weigh in. Best reply-starter today. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 Glenwood $4.24: a hyper-local dollar figure from his own corner of Colorado plus his real charge cost is the same recipe as his IONNA Fruita $0.10/kWh winner, and it invites Western Slope neighbors into the replies."
+ ],
+ "held": "Held from pack: AP4 Carwow Model 3 343 mi range test (soft, UK test), AP7 possible Rifle natural gas plant (policy, soft hold). Also held: HW3 defective chip update, FSD v15.0.2, weekend storm. Rescan since 2129080212306776569 at 6:28 AM MST: zero new. Followers 506.",
+ "drafts": [
+  {
+   "id": "ready-supercharger-line-cutter-warning",
+   "title": "Skip the Supercharger waitlist and Tesla now warns you (MAIN)",
+   "topic": "EV / charging",
+   "angle": "Charging etiquette with teeth. Everybody has an opinion on line cutters, and holiday travel is still going. New warning, not the Nov 23 launch retell.",
+   "bullets": [
+    "Tesla's in-car \"Waitlist Required\" alert, posted by @DennisCW_ on Nov 28: \"You charged without joining the waitlist, 1 were ahead of you. Repeated violations may result in restricted access to busy Supercharger sites.\" (Not a Tesla App, Nov 29; The Auto Wire, Dec 3)",
+    "The virtual waitlist went live at 300 US Supercharger sites on Nov 19. When your turn comes you get 3 minutes to plug in. Miss twice and you're bumped.",
+    "Tesla hasn't said how many skips count as \"repeated\" or what \"restricted access\" means. The charger still doesn't stop a line cutter from charging.",
+    "Tesla says Thanksgiving week was the busiest its network has ever handled."
+   ],
+   "body": "3 minutes. That's how long Tesla's waitlist gives you to plug in when it's your turn. Now skip the line and the car warns you: repeat it and you could lose access to busy sites. At {my usual Supercharger} I've {seen or not seen} line cutting. Fair rule or too much? ⚡",
+   "framework_body": "3 minutes. That's how long Tesla's new waitlist gives you to plug in once it's your turn.\n\nNow there's teeth on it. Pull into a stall without joining the line and the car tells you so: \"Repeated violations may result in restricted access to busy Supercharger sites.\"\n\nTesla hasn't said how many strikes that is, or what restricted means. And the charger still lets you charge.\n\nOut here at {my usual Supercharger}, {how busy it really gets and whether I've seen anybody cut}. On a holiday weekend on I-70, {what I've seen at the busy stops}.\n\nMy take: {fair rule or overkill, one line}.\n\nWould you want Tesla to actually cut off a line cutter, or is a warning enough? ⚡",
+   "links": [
+    "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+    "https://theautowire.com/2026/12/03/tesla-put-a-waitlist-on-300-u-s-superchargers-now-line-cutters-get-warned-repeated-violations-may-result-in-restricted-access/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "A real rule, a number, his own stop, and a yes/no question that splits owners.",
+   "pixel": "At a busy stall, show the waitlist screen (or say his stop is never busy enough for it) and give a one-line verdict on line cutters.",
+   "premium_target": "Quote @DennisCW_'s alert post (x.com/DennisCW_/status/2126679252913225931) or reply under @TeslaCharging's next waitlist post with his take.",
+   "status": "ready",
+   "checkedAt": "2026-12-05",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-glenwood-gas-424",
+   "title": "Glenwood Springs has Colorado's priciest gas: $4.24",
+   "topic": "EV / gas vs charging",
+   "angle": "Western Slope gas pain vs what he pays to charge. His home turf, same recipe as the IONNA Fruita winner.",
+   "bullets": [
+    "AAA via Stacker (Dec 4): Colorado regular $3.20, down 9 cents in a week but up 64 cents from a year ago.",
+    "Most expensive metros in the state: Glenwood Springs $4.24, Vail $3.95, Durango $3.71, Grand Junction $3.51. Denver $3.00.",
+    "Colorado diesel is $5.17.",
+    "Rifle Supercharger was $0.52/kWh advertised peak on our Nov 27 check. Recheck in the app before posting."
+   ],
+   "body": "$4.24. Glenwood Springs has the most expensive gas in Colorado right now. Denver is $3.00. I {charge at home or at the Rifle Supercharger} for about {my cost per charge}. Western Slope folks, what are you paying this week? ⛽",
+   "framework_body": "$4.24. That's regular in Glenwood Springs right now, the highest in Colorado. Denver's at $3.00.\n\nSo folks just down I-70 from me pay $1.24 a gallon more than the Front Range. Vail's $3.95, Grand Junction $3.51. Diesel statewide is $5.17.\n\nMe? I {charge at home off the solar or at the Rifle Supercharger}. A charge runs me about {my cost per charge}, which gets me {how far}. A tank at $4.24 would be {what a fill-up would cost me}.\n\n{one-line verdict on the gap}\n\nWestern Slope folks, what are you paying at the pump this week? ⛽",
+   "links": [
+    "https://stacker.com/stories/colorado/how-gas-prices-have-changed-colorado-last-week"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Local dollar figure up top, his own number, a neighbor-to-neighbor question.",
+   "pixel": "Snap the Glenwood or Rifle gas sign, then his charge screen with the cost. One line: fill-up vs charge.",
+   "premium_target": "Reply under a Colorado weather or traffic account's weekend storm post (CBS Colorado, COtrip) with the gas vs charging line.",
+   "status": "ready",
+   "checkedAt": "2026-12-05",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-ioniq5-7350-cheaper",
+   "title": "The $7,500 credit is gone, but the IONIQ 5 got $7,350 cheaper anyway",
+   "topic": "EV / new models",
+   "angle": "New-EV sticker prices fell almost as much as the credit was worth. New prices only, no used or lease ladder.",
+   "bullets": [
+    "Electrek / Rerev (Dec 4): base IONIQ 5 went from $42,600 (Sept 2025) to $35,250 (2027 model), down $7,350 or 17.3%. 245 miles EPA; 318-mile version $37,750.",
+    "Kia EV6 Light RWD: $42,900 to $37,900. Genesis GV60: $52,525 to $46,250.",
+    "Honda Prologue: $47,400 to $39,900, now discontinued.",
+    "Q3 2026 US EV sales about 263,000, up 6.1%, per Cox Automotive (via Electrek)."
+   ],
+   "body": "$7,350. That's how much cheaper a new IONIQ 5 is now than when the $7,500 credit was still around. Base price $35,250. When I bought my {my EV}, I {what I paid or what the credit did for me}. Did prices finally catch up, or still too high? 🚗",
+   "framework_body": "$7,350. That's how much a new Hyundai IONIQ 5 dropped since the $7,500 federal credit went away. Base is $35,250 now, 245 miles.\n\nIt's not just Hyundai. Kia's EV6 is down $5,000. Genesis GV60 down about $6,300.\n\nSo the credit's gone, but a lot of the price went with it.\n\nWhen I got my {my EV}, {what I paid and what the credit did for me}. Today I'd {what I'd do at these prices}.\n\nFor a family still driving gas, is $35K the number that finally gets you to switch? Or still too high? 🚗",
+   "links": [
+    "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "OK to Strong. Dollar figure first and a question everyone answers; keep it to new prices only.",
+   "pixel": "In the driveway with his Model Y, say what he paid vs what a new IONIQ 5 costs today and whether that would have changed his pick.",
+   "premium_target": "Quote @electrekco's post on the price-drop list with one line on whether $35K gets a gas family to switch.",
+   "status": "ready",
+   "checkedAt": "2026-12-05",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-xcel-arroyo2-765k",
+   "title": "Colorado's biggest solar farm just switched on: $765K a year to Pueblo County",
+   "topic": "Solar / grid",
+   "angle": "Big solar next to his own small roof. County check and local jobs, not climate.",
+   "bullets": [
+    "Xcel Energy (Dec 3): Arroyo 2 Solar, 335 MW in Pueblo County, is now the largest operating solar farm in Colorado and 27th largest in the US.",
+    "About $765,000 a year in property taxes, about $27 million over its life, for schools and public services.",
+    "About 500 local construction jobs. Xcel says on time and on budget.",
+    "His own November Enphase total can go in the blank if he wants it."
+   ],
+   "body": "$765,000 a year in property taxes. That's what Colorado's new biggest solar farm pays Pueblo County, and 500 people built it. My roof made {my November kWh} last month. Would you want a farm like this in your county? ☀️",
+   "framework_body": "$765,000 a year. That's the property tax check Colorado's new biggest solar farm sends Pueblo County. About $27 million over its life, for schools and roads.\n\nIt's called Arroyo 2. 335 megawatts, switched on this week. About 500 people built it, on time and on budget per Xcel.\n\nMy setup is a lot smaller. Enphase on the roof since 2023. In November it made {my November kWh}, even with the short days.\n\nBig farm or little roof, {my one-line take on why both matter for the bill}.\n\nWould you want a farm like this in your county? ☀️",
+   "links": [
+    "https://newsroom.xcelenergy.com/news/xcel-energy-begins-operating-largest-solar-farm-in-colorado"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Real dollar figure and a local question. Grid-scale, so keep the take about the county check.",
+   "pixel": "Stand by his panels or show the Enphase app's November total and say whether he'd want a farm like that near Rifle.",
+   "premium_target": "Quote @XcelEnergyCO's Arroyo 2 post with the county-tax line.",
+   "status": "ready",
+   "checkedAt": "2026-12-05",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-chrome-auto-browse-ai-plus",
+   "title": "Chrome's AI can fill out a 10-page form for you, now on the cheaper Google plan",
+   "topic": "AI pocketbook",
+   "angle": "AI for paperwork, for normal people. A chore he can test himself.",
+   "bullets": [
+    "Chrome \"auto browse\" lets Gemini do multi-step web tasks, like filling out a multi-page form (Android Authority, Dec 4).",
+    "It was only on Google AI Pro and Ultra; now it's on the cheaper AI Plus tier, US and India only.",
+    "Google VP Jacob Bank says he used it on a 10+ page school lottery signup form.",
+    "Safety line: check what it fills in before you hit submit."
+   ],
+   "body": "10 pages. That's the school signup form a Google exec had Chrome's AI fill out for him. Now it works on the cheaper Google AI plan. The form I'd hand it first: {the paperwork I hate most}. Would you let AI fill out your forms? 🤖",
+   "framework_body": "10 pages. That's the school signup form a Google exec had Chrome's AI fill out for him.\n\nThe feature's called auto browse. You tell Gemini what you want done on a website and it clicks through the pages for you. It used to need Google's pricier plans. Now it's on the cheaper AI Plus tier here in the US.\n\nThe first thing I'd hand it: {the paperwork I hate most}. {what happened if I tried it}.\n\nOne rule I'd keep: read what it typed before you hit submit. Never let it near {what I'd never let it fill in}.\n\nWould you let AI fill out your forms? 🤖",
+   "links": [
+    "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Number up top and a relatable chore. Stronger if he tries it on a real form and says how it went.",
+   "pixel": "On his MacBook, show Chrome auto browse on a harmless form (no personal info on screen) and give a one-line verdict.",
+   "premium_target": "Reply under @jebank's announcement with the form he'd try first.",
+   "status": "ready",
+   "checkedAt": "2026-12-05",
+   "window": "Brian picks"
+  }
+ ]
+}
