@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-06",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F2 his own 24-to-39 panel plan: a first-person decision plus brand tags (@Enphase, @teslaenergy, @IncFranklinwh) gives verified brand and solar accounts a reason to reply or quote, and owners love sharing their number. Best shot at verified replies and saves. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F1 GJT solar parking: hometown place, a big local number, and his own photo is the same recipe as the IONNA Fruita $0.10/kWh winner. Western Slope EV owners reply and repost local finds."
+ ],
+ "held": "Held from pack: AP6 New England offshore wind winter test (distant, soft policy), AP7 plug-in solar CA/NH/VA Jan 1 (overlaps the Nov 24 plug-in solar item). Also held: FSD v15 (wait until it's on his car). Rescan since 2129463082611245403 at 6:33 AM MST: zero new. Followers 510.",
+ "drafts": [
+  {
+   "id": "ready-gjt-solar-parking-ev",
+   "title": "Grand Junction airport parks you under a 668 kW solar roof (MAIN)",
+   "topic": "Solar / EV charging",
+   "angle": "Hometown solar plus EV charging you can actually use. Local, first-hand, and a little surprising for a mid-size Western Slope airport. Same recipe as the IONNA Fruita winner.",
+   "bullets": [
+    "Grand Junction Regional Airport opened new covered parking Sept 1, 2026: 100 standard spaces plus 8 accessible (The Business Times).",
+    "7 of those spaces have EV chargers (6 standard, 1 accessible).",
+    "The roof is a 668 kW solar array expected to offset the passenger terminal's electricity.",
+    "On time and under its $7.4M budget; about $1.75M expected back from the federal solar tax credit, so roughly $5.6M net (KEKB). Airport says it's user-fee funded, not taxpayer funded.",
+    "Charger type and price aren't in either story. Check on site before posting."
+   ],
+   "body": "668 kW of solar over the parking lot at Grand Junction's airport. 7 EV chargers under it, and the panels are supposed to cover the whole terminal. I {parked there or saw it} and {my one-line take}. Would you pay a little more to park your EV under solar while you fly? ✈️",
+   "framework_body": "668 kW. That's the solar roof over the new covered parking at Grand Junction's airport.\n\n108 covered spaces, and 7 of them have EV chargers. The panels are supposed to cover the whole terminal's electricity.\n\nIt came in under its $7.4M budget, and about $1.75M comes back from the solar tax credit. Airport says parking fees paid for it, not taxpayers.\n\nI {parked there or drove by} and {what the chargers are, what they cost, and whether they were open}. {my photo of the panels and chargers}\n\nMy take: {one line, smart move or not}.\n\nWould you pay a little more to park your EV under solar while you fly? ✈️",
+   "links": [
+    "https://thebusinesstimes.com/covered-parking-with-solar-power-and-ev-charging-now-open-at-airport/",
+    "https://kekbfm.com/colorado-grand-junction-airport-parking-expansion/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Local place, a real number, his own visit, and a question travelers can answer.",
+   "pixel": "Walk under the solar roof at GJT, show the chargers and the panels overhead, and say whether he'd leave his Model Y there for a trip.",
+   "premium_target": "Reply under a verified Colorado EV or solar creator's next local charging post with the GJT photo, or quote a verified airport/travel account if one posts about EV parking.",
+   "status": "ready",
+   "checkedAt": "2026-12-06",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-24-to-39-panels-battery",
+   "title": "24 panels now. 39 plus 30 kWh of battery if the price is right",
+   "topic": "Home solar / battery",
+   "angle": "His own next-step decision, already said in a Dec 5 reply that got little reach. Turn it into a root post so his whole audience sees it and brands have a reason to answer.",
+   "bullets": [
+    "His Dec 5 reply to @abundanceinst (x.com/UpgradeAmerican/status/2129280204032127074): expand from 24 to 39 panels and add at least 30 kWh of battery if solar and batteries get cheaper.",
+    "His system today: Enphase IQ8+ microinverters, installed 2023.",
+    "November Enphase report: 791.4 kWh produced, 286 kWh exported. Recheck the app before using numbers.",
+    "Don't repeat the Dec 1 $15,255 battery quote as new."
+   ],
+   "body": "24 panels on my roof today. I'd go to 39 and add 30 kWh of battery if the price made sense. My number is {price that gets me to yes}. Last month my panels made {my November kWh}. @Enphase @teslaenergy @IncFranklinwh, what's it take? What's your number? ☀️",
+   "framework_body": "24 panels on my roof today. Enphase IQ8+, went up in 2023.\n\nI'd go to 39 panels and add at least 30 kWh of battery tomorrow if the price made sense.\n\nLast month my panels made {my November kWh} and I sent {my exported kWh} back to Xcel. {what my bill looked like}.\n\nThe number that gets me to yes is {my price for 15 more panels plus battery}. Right now quotes I've seen are {what I've been quoted, or skip}.\n\n@Enphase @teslaenergy @IncFranklinwh, what's it take to get there?\n\nIf you've already got solar, what's your number to add more? ☀️",
+   "links": [
+    "https://x.com/UpgradeAmerican/status/2129280204032127074"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "First-person decision, real numbers, brand tags, and a question owners love to answer.",
+   "pixel": "Stand in front of the house, or show the Enphase app on his phone, and say the one price that would make him expand.",
+   "premium_target": "Quote his own Dec 5 reply, or reply under @Enphase's or @teslaenergy's next battery post with the 24-to-39 plan.",
+   "status": "ready",
+   "checkedAt": "2026-12-06",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-usps-no-link-texts",
+   "title": "USPS won't text you a link you didn't ask for",
+   "topic": "AI pocketbook / scams",
+   "angle": "AI and scams for normal people. Peak package season, and everybody's waiting on a delivery. Package texts only, no voice cloning or safe-word angle.",
+   "bullets": [
+    "US Postal Inspection Service: USPS won't text or email you unless you first asked for tracking with a tracking number, and that text won't contain a link.",
+    "Didn't start the tracking and the text has a link? Don't tap it. Track on USPS.com instead.",
+    "Report USPS smishing to spam@uspis.gov; FTC says forward scam texts to 7726 and report at ReportFraud.ftc.gov.",
+    "Already tapped it, even without hitting submit? Call your bank.",
+    "Georgia's attorney general issued a holiday scam alert Dec 2."
+   ],
+   "body": "$0. That's what it costs to check a package text before you tap it. USPS won't text you a link unless you asked for tracking first. I got {the fake text I got, or none yet} this week. Now I screenshot it and ask {my AI app}. Have you gotten one yet? 📦",
+   "framework_body": "$0. That's what it costs to check a package text before you tap it.\n\nThe Postal Inspection Service says it plain: USPS won't text you unless you asked for tracking first, and even then there's no link in it.\n\nSo if a text says your package is stuck and wants you to tap something, it's fake. Track it on USPS.com.\n\nThis week I got {the fake text I got, or none yet}. What I do now: screenshot it and ask {my AI app} if it's a scam, then still check the carrier's own app.\n\nGot one? Forward it to 7726. Already tapped it? Call your bank.\n\nHave you gotten one of these yet this month? 📦",
+   "links": [
+    "https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams",
+    "https://law.georgia.gov/press-releases/2026-12-02/carr-shoppers-should-stay-alert-holiday-scams"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Useful, timely, one simple rule people save and send to their parents.",
+   "pixel": "Hold up his Pixel with a scam text (his own number covered) and say the one rule: no link unless you asked.",
+   "premium_target": "Reply under a verified consumer-safety or tech creator's holiday scam post with the USPS no-link rule.",
+   "status": "ready",
+   "checkedAt": "2026-12-06",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-oakland-300-tesla-semis",
+   "title": "300 Tesla Semis headed to the Port of Oakland",
+   "topic": "EV / trucks",
+   "angle": "Big trucks going electric is the EV story that touches everyone's grocery and shipping bill. Soft EV item, keep it short.",
+   "bullets": [
+    "Port of Oakland confirmed a 300-unit Tesla Semi order at the opening of WattEV's eighth heavy-truck charging depot (Electrek, Dec 5).",
+    "The depot charges 25 trucks at once at 240 kW, or 7 trucks at 1.2 MW. About 8.5 MW total.",
+    "WattEV says charging stops under 30 minutes, close to a diesel fill-up.",
+    "PG&E hooked it up faster with its Flex Connect program instead of waiting years for grid upgrades.",
+    "First Semis expected before end of 2026, the rest in 2027."
+   ],
+   "body": "300. That's how many Tesla Semis the Port of Oakland just ordered. The new truck stop there charges 7 rigs at once at 1.2 MW. My Model Y tops out around {my max Supercharger kW}. Would you rather follow a diesel rig or an electric one up {my local grade}? 🚛",
+   "framework_body": "300. That's how many Tesla Semis the Port of Oakland just ordered.\n\nThe new truck stop there can charge 7 big rigs at once at 1.2 MW each. They say it's under 30 minutes a stop, about like fueling a diesel.\n\nFor scale, my Model Y tops out around {my max Supercharger kW}.\n\nAnd PG&E got it hooked up fast instead of making them wait years on the grid.\n\nWhy I care: {one line on shipping costs, diesel fumes, or the trucks I follow on I-70}.\n\nWould you rather follow a diesel rig or an electric one up {my local grade}? 🚛",
+   "links": [
+    "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Big number and a fun comparison to his own car, but it's news, not his life.",
+   "pixel": "Optional only: a 10-second clip if he ever sees a Semi on I-70.",
+   "premium_target": "Quote a verified Tesla news account's Semi post (for example @SawyerMerritt if he posts it) with the 1.2 MW vs my Model Y line.",
+   "status": "ready",
+   "checkedAt": "2026-12-06",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-radiant-microreactor-startup",
+   "title": "(Policy) A reactor that fits on a truck just got cleared to start up",
+   "topic": "SMRs / nuclear",
+   "angle": "Small nuclear in plain English. The one reactor story today, with a yes/no for his town.",
+   "bullets": [
+    "Radiant got DOE startup authorization for its Kaleidos microreactor at Idaho National Laboratory's DOME test facility (Radiant release, Dec 4).",
+    "Kaleidos is built to be transportable and plug-in ready.",
+    "Next: load fuel, then a five-phase test from zero up to 1 MW thermal and a continuous run of at least 150 hours at full power with no operator stepping in.",
+    "Radiant says it'd be the first fully fueled, commercial-scale microreactor tested at DOME.",
+    "Idaho Stack: Idaho small-reactor projects are paid by developers and federal support, not power bills, so far."
+   ],
+   "body": "150 hours. That's how long a reactor small enough to haul on a truck has to run on its own at full power in Idaho. It just got the OK to start. I'd want one powering {what I'd want it powering near me}. Small nuclear for your town: yes or no? ⚛️",
+   "framework_body": "150 hours. That's how long a reactor small enough to haul on a truck has to run by itself at full power out in Idaho.\n\nRadiant's Kaleidos just got the Energy Department's OK to start up at the Idaho National Lab. Next they load fuel and ramp it up in steps.\n\nThe pitch: truck it in, plug it in, power a base or a small town.\n\nWho pays for it right now? Developers and federal money, not your power bill.\n\nI'd want one {what I'd want it powering near me, or why I'm not sold yet}.\n\nSmall nuclear for your town: yes or no? ⚛️",
+   "links": [
+    "https://www.radiantnuclear.com/news/radiant-receives-doe-authorization-for-startup",
+    "https://www.idahostack.com/articles/idaho-small-reactors-who-pays.html"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Clear yes/no and a concrete number, but it's policy, not his life.",
+   "pixel": "None needed.",
+   "premium_target": "Quote Radiant's own announcement post or a verified nuclear-energy creator's post with the 150-hour line.",
+   "status": "ready",
+   "checkedAt": "2026-12-06",
+   "window": "Brian picks"
+  }
+ ]
+}
