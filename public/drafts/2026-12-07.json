@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-07",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 cold charging: winter just hit the Western Slope, and his own minutes-at-a-temperature number next to BYD's 12 minutes is the kind of owner data EV accounts save and repost. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 FSD 14.3.13 vs Ford BlueCruise: Tesla vs legacy rivalry with his own car in it pulls replies from both camps and gives a clean quote into verified FSD creators' v15 threads."
+ ],
+ "held": "Held from pack: AP4 Enphase/TXU $35/mo battery credit (same item in Crew Chief's CoS pack today, and battery is soft-pedaled), AP7 Gradient window heat pump (no price, no first-hand use), AP8 Ontario 38 SMRs (policy, overseas). Rescan since 2129810232885088760 at 6:32 AM MST: 1 new, the Tesla/SpaceX merger-off post 2129926432289964489 (not in the five). Followers 516.",
+ "drafts": [
+  {
+   "id": "ready-byd-cold-charge-vs-my-stop",
+   "title": "12 minutes at minus 22°F: BYD's cold charge vs my winter Supercharger stop (MAIN)",
+   "topic": "EV / winter charging",
+   "angle": "Winter just hit the Western Slope. Big cold-charging number from China, answered with his own real winter stop and whether he preconditioned. US lesson: precondition before a fast charge.",
+   "bullets": [
+    "BYD cold-soaked 4 cars at about minus 22°F (minus 30°C) in Mohe, China, then plugged into 1.5 MW Flash Chargers (InsideEVs, Dec 7).",
+    "Three hit 97% in about 12 minutes; the Denza N9 did it in 10 min 33 sec. BYD's warm-weather claim is 9 minutes.",
+    "BYD says 2,000 of a planned 20,000 Flash Chargers are installed in China. None in the US.",
+    "Tesla 2026.44.3.2 (Dec 2) has manual battery preconditioning, including from the app (Not a Tesla App). Rifle Supercharger: 12 stalls, up to 250 kW."
+   ],
+   "body": "12 minutes to 97% at minus 22°F. That's BYD's cold test in China. My Model Y on a {cold morning temp} morning at {my Supercharger stop} took {my minutes} to hit {my percent}. I {did or didn't} precondition first. What's your worst winter charging stop? 🥶",
+   "framework_body": "12 minutes to 97%. At minus 22°F.\n\nThat's what BYD just showed in northern China. Four cars cold-soaked overnight, then plugged into 1.5 MW chargers. The Denza did it in 10 and a half minutes.\n\nNot coming to the US anytime soon. They've got 2,000 of those chargers in China and zero here.\n\nMy real winter number: {cold morning temp} at {my Supercharger stop}, {my minutes} to get to {my percent}. I {did or didn't} precondition first, and it {made a difference or didn't}.\n\nTip that actually helps: hit precondition in the app before you pull in. {my one-line take}\n\nWhat's your worst winter charging stop? 🥶",
+   "links": [
+    "https://insideevs.com/news/817950/byd-flash-charger-freezing-cold-real-world-test/",
+    "https://www.notateslaapp.com/software-updates/version/2026.44.3.2/release-notes"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Hard number opener, his own winter stop, and a question every cold-state EV owner can answer.",
+   "pixel": "At the next cold stop, film the charge screen showing kW and the outside temp, and say how long it took.",
+   "premium_target": "Quote InsideEVs' or a verified EV news account's BYD cold-test post with his own winter minutes.",
+   "status": "ready",
+   "checkedAt": "2026-12-07",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-fsd-14313-vs-bluecruise",
+   "title": "Still on FSD 14.3.13. Ford's coming for FSD on a $30,000 truck",
+   "topic": "EV / self-driving",
+   "angle": "His own wait for v15 (he said it in a reply last night) plus the first real FSD rival on a cheap pickup. Turns a reply into a root post.",
+   "bullets": [
+    "He replied Dec 6 he's still on FSD 14.3.13, waiting on v15 (x.com/UpgradeAmerican/status/2129801383415255407).",
+    "Ford's second-gen BlueCruise debuts on the roughly $30,000 Fathom electric pickup: on-ramp to off-ramp, merges and splits, hands-free, driver supervised (InsideEVs, Dec 6).",
+    "Ford says point-to-point (home to destination, lights, four-way stops) comes in the next few years, and it needs cameras the Fathom won't have at launch.",
+    "Don't repeat the Fathom $28,350 price; Crew Chief covered it Dec 5."
+   ],
+   "body": "Still on FSD 14.3.13 and waiting on v15. Meanwhile Ford says its $30,000 Fathom pickup gets a new BlueCruise that runs on-ramp to off-ramp, with door to door later. {my one-line take on FSD vs BlueCruise}. Would you trust Ford's version on I-70? 🤔",
+   "framework_body": "Still on FSD 14.3.13. Still waiting on v15.\n\nMeanwhile Ford says its roughly $30,000 Fathom electric pickup gets a new BlueCruise. Hands-free from on-ramp to off-ramp, handles merges and splits. Door to door is \"the next few years.\"\n\nMy Model Y already {what FSD does for me on my drives}. Last winter it {my Glenwood Canyon moment}.\n\nMy take: {one line, is Ford catching up or still a step behind}.\n\nWould you trust Ford's version on I-70 in January? 🤔",
+   "links": [
+    "https://insideevs.com/news/817923/tesla-fsd-rivals-ford-bluecruise/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "First-person Tesla life, a dollar figure, a brand rivalry, and a question that pulls both camps.",
+   "pixel": "From the driver's seat (parked), show the software screen with 14.3.13 and say what he wants most from v15.",
+   "premium_target": "Quote a verified FSD creator's v15 post (e.g. @wholemars, who he replied to last night) with the Ford line.",
+   "status": "ready",
+   "checkedAt": "2026-12-07",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-csu-solar-38-month",
+   "title": "About $38 a month more: Colorado Springs changes rooftop solar April 1, 2027",
+   "topic": "Solar / net metering",
+   "angle": "Colorado solar rules changing. Install before the deadline and keep the old deal to 2032. US lesson: know your utility's net metering before you buy.",
+   "bullets": [
+    "Colorado Springs Utilities: new solar customers after April 1, 2027 pick a time-of-day rate with a $1-a-day grid access charge, or a demand rate (CSU).",
+    "Customers with agreements before April 1, 2027 keep current rates until April 1, 2032. System-size cap goes from 120% to 200%.",
+    "Estimated to raise average solar bills about $38 a month (CPR, Sept 25).",
+    "Solar United Neighbors runs a Pikes Peak Solar Co-op for group bids before the deadline.",
+    "Brian is on Xcel, not CSU. Don't claim his rate changes."
+   ],
+   "body": "About $38 more a month. That's the estimate for new rooftop solar in Colorado Springs after April 1, 2027. Get in before then and you keep the old rate until 2032. Mine is on Xcel and {what net metering does for my bill}. Has your utility changed the solar rules on you? ☀️",
+   "framework_body": "About $38 more a month.\n\nThat's the estimate for new rooftop solar customers in Colorado Springs after April 1, 2027. New folks get a $1-a-day grid charge on a time-of-day rate, or a demand rate.\n\nGet your agreement in before April 1 and you keep today's rules until 2032. They're also letting systems go up to 200% of your use, up from 120%.\n\nI'm on Xcel, not Springs Utilities. My panels {what net metering did on my last bill}.\n\nIf you're in the Springs and on the fence: {my one-line advice}.\n\nHas your utility changed the solar rules on you? ☀️",
+   "links": [
+    "https://www.csu.org/solar-energy-program/net-metering-changes",
+    "https://www.cpr.org/2026/09/25/solar-colorado-springs-electric-bill-net-metering/",
+    "https://www.solarunitedneighbors.org/co-ops/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, Colorado, a real deadline, and a question solar owners love to answer.",
+   "pixel": "Show his Xcel bill's net metering line (cover the account number) and say what solar saved him last month.",
+   "premium_target": "Reply under a verified Colorado energy reporter's post or @SolarUnitedNbrs' co-op post.",
+   "status": "ready",
+   "checkedAt": "2026-12-07",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-model-y-l-63990",
+   "title": "$63,990 now for the six-seat Model Y L, and Cybertruck holds went to $1,000",
+   "topic": "EV / new models",
+   "angle": "New-model price move, not used prices. Simple family question: is a third row worth it?",
+   "bullets": [
+    "Tesla raised the US Model Y L Launch Series by $2,000, from $61,990 to $63,990 (Not a Tesla App, Dec 5).",
+    "The non-refundable Cybertruck order fee went from $250 to $1,000.",
+    "Cyberbeast stayed $114,990 (its late-Nov $5,000 bump was covered Nov 26)."
+   ],
+   "body": "$63,990 now for the six-seat Model Y L. Tesla just added $2,000. And holding a Cybertruck spot went from $250 to $1,000. My Model Y {how many seats I actually use}. Is a third row worth $2,000 more to you? 🚙",
+   "framework_body": "$63,990. That's the six-seat Model Y L now. Tesla added $2,000 over the weekend.\n\nAnd if you want to hold a Cybertruck spot, the order fee went from $250 to $1,000. Non-refundable.\n\nMy Model Y {how many seats I actually use, and how often}.\n\nFor a family that {who really needs a third row}, $63,990 is {my one-line verdict}.\n\nIs a third row worth $2,000 more to you? 🚙",
+   "links": [
+    "https://www.notateslaapp.com/news/5137/tesla-raises-model-y-l-price-cybertruck-order-fee"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Clean dollar opener and a family question, but it's Tesla news, so his own seat-use line has to carry it.",
+   "pixel": "Optional: fold the back seats in his Model Y and say what he'd do with a third row.",
+   "premium_target": "Quote a verified Tesla news account (e.g. @SawyerMerritt) if they post the price change.",
+   "status": "ready",
+   "checkedAt": "2026-12-07",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-ai-agent-5411-reply-dots",
+   "title": "$54.11 back and $500 a year: an AI agent read his email (reply under my Dots post, soft)",
+   "topic": "AI pocketbook",
+   "angle": "AI for normal people, with the catch. Works best as a reply in his own Dots thread from last night, not a new root post.",
+   "bullets": [
+    "NPR (free via GPB, Dec 4): a retired Houston dad let Meta's Muse agent read his inbox. It spotted a shirt he'd bought that went on sale and wrote the ask; he got a $54.11 refund.",
+    "The agent also made calls to cancel one subscription and talk another down, about $500 a year saved.",
+    "Catch: the more you hand it (email, bank accounts), the better it works. That's the privacy trade.",
+    "His Dots post is live (2129772895417020701). Reply under it."
+   ],
+   "body": "$54.11 back on a shirt he already bought, and about $500 a year off subscriptions. One retired dad let an AI agent read his email (NPR). The catch is you hand it your inbox. I'd let it see {what I'd share} but never {what I'd never share}. Where's your line? 🤖",
+   "framework_body": "$54.11 back on a shirt he'd already bought.\n\nA retired dad in Houston let an AI agent read his email. It noticed the shirt went on sale and wrote the refund ask for him. Then it made calls, canceled one subscription and talked another one down. About $500 a year.\n\nThe catch: it works better the more you give it. Email, bank accounts, all of it.\n\nI'd let it see {what I'd share}. I'd never give it {what I'd never share}.\n\nWhere's your line with AI and your money? 🤖",
+   "links": [
+    "https://www.gpb.org/news/2026/12/04/ai-agents-can-save-you-money-what-you-have-give"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Real dollar figures and a privacy question, but it's someone else's story, so it lands best as a reply to his own Dots post.",
+   "pixel": "Hold the Pixel and say the one thing he'd never let an AI see.",
+   "premium_target": "Reply in his own Dots thread (x.com/UpgradeAmerican/status/2129772895417020701).",
+   "status": "ready",
+   "checkedAt": "2026-12-07",
+   "window": "Brian picks"
+  }
+ ]
+}
