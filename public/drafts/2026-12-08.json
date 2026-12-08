@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-08",
+ "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+ "growth_bets": [
+  "F1 diesel $5.04 vs EV pickup: his two breakout posts were his own pickup search. A fresh dollar number on that storyline invites truck-owner debate, which pulls replies and reposts from Premium accounts. Verified last known 233 (Nov 28 screenshot), 267 to 500.",
+  "F2 winter range, his real number: first-hand numbers with a direct 'what's yours' question pull owner replies and saves, and it answers the top worry for 55+ shoppers without a sermon."
+ ],
+ "held": "Held from pack: AP6 RMI heat pump $1,530/yr (no first-hand heat detail), AP7 holiday AI fake-store scams (AI-scam angle went live Dec 7 with the deVere post and Dec 6 replies). Led with diesel, not cold, since yesterday's main was BYD cold charging. Rescan since 2130155211905970428 at ~6:35 AM MST: zero new. Followers 515.",
+ "drafts": [
+  {
+   "id": "ready-co-diesel-504-vs-ev-pickup",
+   "title": "$5.04 diesel in Colorado vs my EV pickup math (MAIN)",
+   "topic": "EV / pickup / fuel prices",
+   "angle": "He's publicly shopping for an EV pickup (his breakout Rivian/R1T posts). Colorado diesel up 51% in a year makes the per-mile math personal. Truck owners will argue, which is the point.",
+   "bullets": [
+    "AAA Colorado average diesel $5.04/gal on Dec 7, 2026, up $1.71 (51.4%) from $3.33 a year ago (NoCo Herald, AAA data).",
+    "Colorado regular was $3.14 the same day, up 26.1% year over year.",
+    "Diesel pickup at about 23 mpg and $5.04 is about 22 cents a mile (my math, verify).",
+    "Silverado EV charged at home is about 9.5 cents a mile at the 18.34-cent national rate (EV Outdoors). At 15,000 mi/yr that's roughly $3,290 diesel vs $1,425 electric, about $1,865 a year (my math, verify)."
+   ],
+   "body": "$5.04 a gallon. That's Colorado diesel right now, up 51% in a year. ⛽\n\nI'm still shopping for an EV pickup. At my home rate of {$XX per kWh} I figure {my cents per mile} vs about 22 cents a mile for a diesel.\n\nTruck guys, would $1,800 a year change your mind?",
+   "framework_body": "$5.04 a gallon. That's Colorado diesel right now, up 51% from a year ago. ⛽\n\nRegular gas is up too, but diesel is the one that stings if you tow or haul.\n\nI'm still shopping for an EV pickup. {where my truck search stands right now}\n\nRough math: a diesel truck around 23 mpg is about 22 cents a mile at today's price. Charging at home at {$XX per kWh}, I come out around {my cents per mile}.\n\nAt 15,000 miles a year that's roughly $1,800 back in my pocket. {my one-line verdict}\n\nTruck guys, would $1,800 a year change your mind, or is towing range still the deal breaker? 🛻",
+   "links": [
+    "https://nocoherald.com/2026/12/07/northern-colorado-gas-prices-dec-7-2026",
+    "https://evoutdoors.org/blogs/ev-news/ev-vs-gas-diesel-full-size-pickup-costs",
+    "https://gasprices.aaa.com/?state=CO"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, ties to his best-performing storyline (the pickup search), and truck-owner debate bait.",
+   "pixel": "Stand by a pump price sign or your Model Y: say the diesel number, your per-mile math, and ask truck owners to talk you out of it.",
+   "premium_target": "Reply under a verified Rivian, Silverado EV, or Cybertruck owner/creator posting about towing or fuel cost, with the $5.04 vs per-mile math.",
+   "status": "ready",
+   "checkedAt": "2026-12-08",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-winter-range-my-number",
+   "title": "AAA says 41% range loss at 20°F. Here's my real winter number",
+   "topic": "EV / winter range",
+   "angle": "Cold-weather range is the top EV worry for 55+ shoppers. His own winter number beats any lab test. Different angle from yesterday's BYD cold charging (range, not charge speed).",
+   "bullets": [
+    "AAA lab test at 20°F: range fell 41% with the heater on, 12% with it off.",
+    "Recurrent real-world fleet data: EVs keep about 80% of range in freezing temps (about 20% loss).",
+    "Recurrent: heat pumps cut cold-weather loss by about 10 points; a Model 3 with a heat pump lost about 13%.",
+    "The loss is temporary. DOE tips: precondition while plugged in, use seat heaters, keep a buffer."
+   ],
+   "body": "AAA says EVs can lose 41% of their range at 20°F with the heat on. 🥶\n\nMy Model Y {where I drove}: {my winter range or percent lost} at {temp}.\n\nPreconditioned in the garage, seat heat on, {my one trick}.\n\nEV owners, what's your real winter number?",
+   "framework_body": "AAA says an EV can lose 41% of its range at 20°F with the heater running. 🥶\n\nReal-world fleet data is kinder, closer to 20%.\n\nMy Model Y this week: {temp} out, drove {where I drove}, lost about {my winter range or percent lost}.\n\nWhat I do: precondition while it's still plugged in, seat heat instead of blasting the cabin, {my one trick}.\n\nCost me {my cost} to top it back up at home. Winter costs you some range, not your sanity.\n\nEV owners, what's your real winter number?",
+   "links": [
+    "https://chargeandcalc.com/guides/ev-range-in-cold-weather/",
+    "https://www.energy.gov/articles/winterizing-your-electric-vehicle"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Original first-hand number plus a direct question owners love to answer.",
+   "pixel": "Phone on the dash or screen showing range or the energy app at a cold start. Say the temp, the number, and one tip in 20 seconds.",
+   "premium_target": "Quote or reply under a verified EV creator posting a winter range or cold charging test, with your real number.",
+   "status": "ready",
+   "checkedAt": "2026-12-08",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-eia-power-bill-vs-my-solar",
+   "title": "$8.37 more a month for power this year. My solar bill's answer",
+   "topic": "Solar / power bills",
+   "angle": "Pocketbook: national bill math, then his solar bill as the counterpunch. 55+ line: the January Social Security raise vs the power bill.",
+   "bullets": [
+    "EIA November outlook: average US home rate 17.24 cents/kWh in 2025, 18.17 cents in 2026 (+5.4%), 18.68 cents in 2027 (+2.8%).",
+    "At 900 kWh a month that's about $155.16 in 2025 vs $163.53 in 2026, roughly $8.37 more a month (my math from EIA rates).",
+    "EIA's December outlook is scheduled for today (Dec 8); check the numbers before posting.",
+    "Social Security's 3.6% raise arrives in January."
+   ],
+   "body": "$8.37 a month. That's how much more the average home pays for power this year, per EIA. Next year goes up again. ⚡\n\nMy Xcel bill last month with solar: {my monthly number}.\n\nWhat did your power bill do this year?",
+   "framework_body": "$8.37 a month. That's how much more the average American home is paying for electricity this year, per EIA. ⚡\n\nAnd they expect it to go up again in 2027.\n\nMy Xcel bill last month with 24 panels on the roof: {my monthly number}.\n\n{one line on what solar has done to my bill}\n\nIf you're on Social Security, the 3.6% raise lands in January. Check if your power bill already ate it.\n\nWhat did your power bill do this year?",
+   "links": [
+    "https://www.eia.gov/outlooks/steo/",
+    "https://themoneyoverview.com/residential-electricity-prices-projected-average-1817-cents-kilowatt/"
+   ],
+   "ocr": "Strong",
+   "ocr_why": "Dollar opener, his own bill, easy reply question, plus a clean 55+ line.",
+   "pixel": "Hold up the phone with your Enphase app month view: say the bill, say the national number, done.",
+   "premium_target": "Quote a verified energy reporter posting today's EIA December outlook (check after it drops; swap in the new number if it changed).",
+   "status": "ready",
+   "checkedAt": "2026-12-08",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-colorado-ev-credit-4500",
+   "title": "$4,500 Colorado EV credit Jan 1, but the price cap drops to $50K",
+   "topic": "EV / incentives",
+   "angle": "Wait-or-buy question for anyone shopping this month. National lesson: check your own state's credit before you sign. Colorado-only, so the question carries it.",
+   "bullets": [
+    "Colorado Dept. of Revenue: base credit for 2027 is $2,000 (up from $750 this year per dealer and news summaries).",
+    "Extra $2,500 for vehicles with MSRP under $40,000 (was $35,000), so up to $4,500 total.",
+    "MSRP cap falls from $80,000 to $50,000 on Jan 1, 2027. Over $50K gets nothing.",
+    "Credit can be assigned to the dealer or lender at signing."
+   ],
+   "body": "$4,500 off an EV in Colorado starting Jan 1. Up from {this year's amount}.\n\nCatch: the price cap drops from $80K to $50K. My Model Y {would or would not} make the cut.\n\nWould you wait 3 weeks to buy, or grab a year-end deal now?",
+   "framework_body": "$4,500 off a new EV in Colorado starting Jan 1. 💵\n\n$2,000 for most EVs, plus $2,500 more if it stickers under $40K. The dealer can take it right off the price.\n\nThe catch: the price cap drops from $80K to $50K. Anything over that gets nothing. My Model Y {would or would not} make the cut.\n\n{my take on wait vs buy now}\n\nNot in Colorado? Most states have their own credit or a utility rebate. Look before you sign.\n\nWould you wait 3 weeks, or grab a year-end deal now?",
+   "links": [
+    "https://tax.colorado.gov/income-tax-topics-innovative-motor-vehicle-credit",
+    "https://energyoffice.colorado.gov/transportation/grants-incentives/electric-vehicle-tax-credits"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Strong dollar hook and a real decision, but Colorado-only; the wait-or-buy question and the other-states line carry it nationally.",
+   "pixel": "At a dealer lot or next to your Model Y: say the new number, the $50K catch, and ask wait or buy.",
+   "premium_target": "Quote a verified Colorado TV or EV reporter covering the Jan 1 change.",
+   "status": "ready",
+   "checkedAt": "2026-12-08",
+   "window": "Brian picks"
+  },
+  {
+   "id": "ready-ionna-stellantis-25-off",
+   "title": "IONNA gives Jeep, Ram, Dodge, FIAT EV drivers up to 25% off. Tesla drivers?",
+   "topic": "EV / charging (soft)",
+   "angle": "He's a vocal IONNA fan (Fruita Rechargery). A discount for one brand family raises the 'what about Tesla drivers' question. Discount angle, not a rehash of the Dec 3 Autocharge item.",
+   "bullets": [
+    "Starting in December, Jeep, Dodge, Ram and FIAT battery-EV drivers get 10% off at every IONNA Rechargery.",
+    "An extra 15% with an eligible connected-services subscription, 25% total.",
+    "Stellantis drivers also get Autocharge in December; Tesla drivers already have it via the Presto app.",
+    "IONNA is owned by 8 automakers (BMW, GM, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis, Toyota)."
+   ],
+   "body": "25% off charging at @ionnaofficial. If you drive a Jeep, Ram, Dodge or FIAT EV. 🔌\n\nI paid {$XX per kWh} at the Fruita Rechargery in my Tesla.\n\nShould IONNA cut Tesla drivers a deal too, or is plug-and-go enough?",
+   "framework_body": "25% off charging at @ionnaofficial. If you drive a Jeep, Ram, Dodge or FIAT EV. 🔌\n\n10% off for everybody in that family, another 15% with their connected-services plan.\n\nI paid {$XX per kWh} at the Fruita Rechargery in my Model Y. {how my last IONNA stop went}\n\nTesla drivers already get plug-and-go there through the Presto app. No discount though.\n\nShould IONNA cut Tesla drivers a deal too, or is plug-and-go enough?",
+   "links": [
+    "https://theevreport.com/ionna-autocharge-tesla-stellantis-discounts-road-trips"
+   ],
+   "ocr": "OK",
+   "ocr_why": "Brand tag plus his own price works; the news half is secondhand.",
+   "pixel": "At the next IONNA stop, show the price on the screen and ask the Tesla-discount question on camera.",
+   "premium_target": "Reply under @ionnaofficial or a verified Ram/Jeep EV creator posting about the discount.",
+   "status": "ready",
+   "checkedAt": "2026-12-08",
+   "window": "Brian picks"
+  }
+ ]
+}
