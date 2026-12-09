@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-09",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 FSD v15 vs Rivian Autonomy+: his biggest post ever was this exact debate, and today's AI Day plus his own v15 first drive give it a fresh, first-hand hook. Best shot at saves and quote-posts from both camps. Verified goal ~500.",
+    "D2 home vs public charging: state-specific dollar math every EV-curious 35-54 guy (and 55+ watching the bill) can answer with his own number. Owner replies with local prices pull reach."
+  ],
+  "held": "Growth plan day 1: exactly 3 drafts, all EV or energy. Debates: D1 (main), D2, D3. No Grok Bot dip (Dec 8 ChatGPT vs Grok Bot post was live). Backup not drafted: IONNA restroom root post, Supercharger $0.649 avg. CoS pack items not reused. Rescan at ~5:55 AM MST since 2130155211905970428: newest 2130546736368087302; 6:30 recheck hit an X rate limit. Followers 518.",
+  "drafts": [
+    {
+      "id": "ready-fsd-v15-vs-rivian-autonomy-ai-day",
+      "title": "FSD v15 on my Model Y vs Rivian Autonomy+ on AI Day (MAIN, DEBATE)",
+      "topic": "EV / driver assist / debate",
+      "angle": "He just got FSD v15.0.3 and Rivian shows its autonomy roadmap today. Follow-up to his biggest post (Nov 15, FSD $99 vs Autonomy+ $49.99), now with a real first drive.",
+      "bullets": [
+        "FSD (Supervised) v15.0.3 (2026.38.6.13) reached Model Y owners over the Dec 5-7 weekend, third v15 build since Nov 21 (EVXL).",
+        "Tesla's notes claim a 25x better critical intervention rate but give no base number (EVXL).",
+        "Rivian Autonomy+ is $2,500 once or $49.99 a month (EVXL). FSD $99 a month is from his Nov 15 post.",
+        "Rivian Autonomy & AI Day streams Wed Dec 9. Point to Point goes to invited owners in California and Florida first, nationwide in 2027 (EVXL)."
+      ],
+      "body": "$99 a month for FSD on my Model Y. $49.99 for Rivian Autonomy+, or $2,500 once.\n\nv15.0.3 just landed on my car. First drive: {my one-line take}.\n\nRivian's Autonomy & AI Day is today. {the one thing Rivian showed that matters}\n\nBuying today, which one gets your money?",
+      "framework_body": "$99 a month for FSD on my Model Y. $49.99 a month for Rivian Autonomy+, or $2,500 once.\n\nv15.0.3 just landed. First real drive: {what it did well}. {what it still flinches at}.\n\nRivian showed its plan today at Autonomy & AI Day. {what Rivian announced, filled after the stream}\n\nFor a regular driver, {my verdict on which is worth the monthly}.\n\nBuying today, which one gets your money? 🚗",
+      "links": [
+        "https://evxl.co/2026/12/08/rivian-autonomy-ai-day-point-to-point-r2-premium/",
+        "https://evxl.co/2026/12/07/tesla-fsd-v15-0-3-25x-critical-intervention-claim-no-number/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, first-person first drive, and his proven top debate lane.",
+      "pixel": "20-30s in the driver seat, car parked: v15 just landed, here's my honest first take, and here's what I want Rivian to show today.",
+      "premium_target": "Quote Rivian's official AI Day post or a verified creator covering it live, with his own v15 detail added (not a one-liner).",
+      "status": "ready",
+      "checkedAt": "2026-12-09",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-home-vs-public-charging-colorado-100mi",
+      "title": "Home vs public charging: 100 miles in Colorado (DEBATE)",
+      "topic": "EV / charging costs",
+      "angle": "A fast charger on a trip can cost more than gas. Home charging is where the savings live. Kitchen-table math with his own home number.",
+      "bullets": [
+        "Colorado, cost per 100 miles: gas $10.74, home charging $5.90, public charging $12.90 (Omni Calculator, Dec 2, 2026; CR-V vs Kia EV6, 13,700 mi/yr).",
+        "Public charging costs more than gas in 40 states; home charging beats gas in all 50, about half (Omni).",
+        "National year: home about $820, gas about $1,600, public-only about $1,900 (Omni).",
+        "Tesla Supercharger non-member rate averages $0.649/kWh in December (DCFC Tracker)."
+      ],
+      "body": "$5.90 vs $12.90. That's what 100 miles costs in Colorado charging at home vs at a public fast charger, per Omni Calculator. Gas is $10.74.\n\nSo road trip charging can cost more than gas. My home number: {my cost per 100 miles at home}.\n\nHome, public, or a mix for you?",
+      "framework_body": "$5.90 vs $12.90. That's 100 miles in Colorado, home charging vs a public fast charger (Omni Calculator). Gas is $10.74.\n\nAt home I'm on a Level 1 with solar on the roof. {what my month runs}\n\nOn trips I fast charge. {what I paid per kWh on my last stop}\n\nVerdict: if you can plug in at home, the EV math works. If you can't, shop your charger like you shop gas.\n\nHome, public, or a mix for you? 🔌",
+      "links": [
+        "https://www.omnicalculator.com/insights/finance/ev-charging-cost-vs-gas-by-state",
+        "https://dcfctracker.com/reports/supercharger"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Two dollar figures up top, state-specific, ends on a real question.",
+      "pixel": "At his home plug: this is where the EV saves me money. The fast charger on a trip? Not always.",
+      "premium_target": "Quote a verified EV creator posting charging prices, adding his Colorado home vs public numbers.",
+      "status": "ready",
+      "checkedAt": "2026-12-09",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-powerwall3-vs-enphase-iq10c",
+      "title": "Tesla Powerwall 3 vs Enphase IQ Battery 10C (DEBATE)",
+      "topic": "Home battery / solar",
+      "angle": "He's shopping for a home battery and already runs Enphase micros. Enphase's battery webinar for existing Enphase solar owners is Thu Dec 10, so this lands right before it.",
+      "bullets": [
+        "Powerwall 3: 13.5 kWh, 11.5 kW, about $15,000 installed median (Home Electrified, verified Oct 16, 2026).",
+        "Enphase IQ Battery 10C: 10 kWh, 7.08 kW, about $14,250 installed median (same source).",
+        "Warranty: Powerwall 3 10 years; Enphase 15 years or 6,000 cycles.",
+        "Federal tax credit for home batteries is gone, per the same source.",
+        "Per kWh from the source: Powerwall about $1,111, IQ 10C about $1,425 (source's division, not ours)."
+      ],
+      "body": "$15,000 vs $14,250. Median installed price for a Tesla Powerwall 3 (13.5 kWh) vs an Enphase IQ Battery 10C (10 kWh).\n\nPowerwall stores more. Enphase gives 15 years of warranty vs 10.\n\nMy roof already runs Enphase. {which way I'm leaning and why}\n\nWhich one goes on your wall?",
+      "framework_body": "$15,000 vs $14,250. Median installed price, Tesla Powerwall 3 (13.5 kWh) vs Enphase IQ Battery 10C (10 kWh).\n\nPowerwall stores more for the money. Enphase backs it 15 years vs 10. And the federal battery credit is gone.\n\nMy 24 panels already run Enphase micros. What I want a battery to do: {backup, bill savings, or charging the car at night}. {what my quotes say}\n\n{my one-line verdict}\n\nWhich one goes on your wall? 🔋",
+      "links": [
+        "https://homeelectrified.com/home-battery-cost-2026/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Price contrast opener on a decision he's really making, clear question.",
+      "pixel": "In front of his Enphase gear or the wall where a battery would go: Powerwall or Enphase? Here's what's on my mind.",
+      "premium_target": "Quote @Enphase's webinar post or a verified solar installer creator comparing the two.",
+      "status": "ready",
+      "checkedAt": "2026-12-09",
+      "window": "Brian picks"
+    }
+  ]
+}
