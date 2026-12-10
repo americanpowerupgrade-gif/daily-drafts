@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 Level 1 vs Level 2: the argument every new and would-be EV owner has, answered with his own outlet setup. Pulls replies with people's own setups and quotes, and saves from shoppers. Verified goal ~500.",
+    "D3 Rivian Point to Point $50 a month: rides the AI Day wave with a clean price and date, in the FSD vs Rivian lane of his biggest post, framed as his own next-truck decision."
+  ],
+  "held": "Growth plan day 2: exactly 3 drafts, all EV. Debate: D1 (main); D3 leans on which-truck-next. No Grok Bot dip (no grounded money angle not already live; Dec 9 Rivian + Claude post touched Grok). Fixes vs pack: D2 uses his exact words (over 4 hours, removed as a delivery center) and drops the unconfirmed Loveland claim; D3 flags $50 as rounded from $49.99. Backup not drafted: DCFC Tracker state prices (close to Dec 9 D2). CoS pack items not reused. 6:30 rescan since 2130889774240309398: zero new. Followers 516.",
+  "drafts": [
+    {
+      "id": "ready-level1-vs-level2-home-charging",
+      "title": "Level 1 wall plug vs Level 2 charger at home (MAIN, DEBATE)",
+      "topic": "EV / home charging / debate",
+      "angle": "Every new EV owner asks it and Brian lives it: is the cord that comes with the car enough, or is a $1,750 Level 2 install worth it?",
+      "bullets": [
+        "Level 2 install: about $1,200 to $2,500, about $1,750 typical (40A plug-in charger, 25 ft from the panel, charger included) (Garage Calculator, Oct 2026).",
+        "A new dedicated Level 1 outlet runs about $600. Panel upgrades or long runs push Level 2 to $3,000 to $6,500.",
+        "Level 1 (120V): about 1.9 kW, about 4 miles of range per hour, about 40 miles overnight.",
+        "Level 2 plug-in (NEMA 14-50): about 9.6 kW, about 30 miles per hour.",
+        "On file: he charges on the Tesla mobile charger at Level 1, no Level 2 yet. Confirm still true before posting."
+      ],
+      "body": "$1,750. That's a typical Level 2 charger install. A regular 120V outlet costs nothing if you already have one.\n\nMy Model Y charges on {my home setup}. I drive {my daily miles} a day and it {keeps up or doesn't}.\n\nDo you really need Level 2, or is the wall plug enough? 🔌",
+      "framework_body": "$1,750 for a typical Level 2 install. A regular outlet costs nothing if it's there.\n\nMy week: {my miles}. Where Level 1 fell short: {a cold morning}. My Level 2 quote: {my quote}.\n\nVerdict: under about 40 miles a day, the wall plug may be all you need.\n\nWall plug or Level 2?",
+      "links": [
+        "https://garagecalculator.com/ev-charger-installation-cost-calculator/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, first-person setup, and an argument EV owners have every week.",
+      "pixel": "At the outlet with the mobile charger plugged in: this is my whole charging setup, a regular outlet, and here's whether it keeps up.",
+      "premium_target": "A verified EV creator posting a home charger install or a do-you-need-Level-2 thread; add his own Level 1 number.",
+      "math_flag": "No our-math in the short body. The 40-miles-a-day verdict leans on the source's about 40 miles overnight figure.",
+      "status": "ready",
+      "checkedAt": "2026-12-10",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-4-hours-to-pick-up-new-tesla",
+      "title": "Over 4 hours to pick up a new Tesla",
+      "topic": "EV / ownership / rural",
+      "angle": "Root-post version of his Dec 9 reply to @rhensing. Rural EV ownership: the Tesla store 2 hours away was removed as a delivery center.",
+      "bullets": [
+        "His own Dec 9 reply: the Tesla sales and service center 2 hours from his house was removed as a delivery center; next option is over 4 hours to Denver. https://x.com/UpgradeAmerican/status/2130799956051317063",
+        "He counts only 3 Colorado delivery centers, in Denver or Colorado Springs. Check Tesla's list before posting.",
+        "@OutofSpecDetail (Dec 8) asked whether Tesla is cancelling cars and removing delivery locations; the Loveland line came from @RealEzraFairfax in that thread. Not confirmed that Loveland stopped deliveries, so leave Loveland out.",
+        "Tesla's delivery-center list is public on tesla.com."
+      ],
+      "body": "Over 4 hours. That's how far I'd now drive to pick up a new Tesla. The store 2 hours from my house was removed as a delivery center, so it's Denver or Colorado Springs.\n\nService is still {what's nearby}. Fine if you live in a big city.\n\nHow far is your nearest delivery center?",
+      "framework_body": "Over 4 hours to pick up a new Tesla. The store 2 hours away was removed as a delivery center.\n\nWhat it costs a buyer out here: {a day off work}. For older buyers: {my take}.\n\nVerdict: city buyers won't notice. Rural buyers will.\n\nHow far is your nearest delivery center?",
+      "links": [
+        "https://x.com/UpgradeAmerican/status/2130799956051317063",
+        "https://www.tesla.com/findus/list/deliverycenters/United%20States"
+      ],
+      "ocr": "OK",
+      "ocr_why": "Number opener and a real first-hand gripe with a question, but no dollar figure. Keep it plain, not angry.",
+      "pixel": "In the car: the Tesla store near me quit doing deliveries, here's what that means if you live out here.",
+      "premium_target": "@OutofSpecDetail's Dec 8 post on removed delivery locations (https://x.com/OutofSpecDetail/status/2130466870260359270); add his own distance, not a one-liner.",
+      "math_flag": "None. Distances are his own.",
+      "status": "ready",
+      "checkedAt": "2026-12-10",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-rivian-point-to-point-50-next-week",
+      "title": "Rivian Point to Point, $50 a month, early access next week (leans DEBATE: which truck next)",
+      "topic": "EV / driver assist / which truck next",
+      "angle": "He's publicly eyeing a Rivian next year. AI Day put a price and a date on hands-free, address-to-address driving. This is the rollout, not yesterday's preview.",
+      "bullets": [
+        "Point to Point opens to early-access Autonomy+ owners starting next week in select markets; all Autonomy+ owners by mid-2027 (Rivian).",
+        "Autonomy+ is $50 a month or $2,500 for the life of the vehicle (Not a Tesla App). His Nov 15 post said $49.99; $50 is rounded.",
+        "Every R2 and 2025+ R1 through a software update, no new hardware. Driver still supervises.",
+        "LiDAR R2 with Rivian's RAP1 chip: deliveries expected first half of 2027.",
+        "FSD price: he fills his own; his Nov 15 post used $99 a month."
+      ],
+      "body": "$50 a month. That's Rivian Autonomy+ with Point to Point, and early owners start getting it next week. Hands-free, address to address, no new hardware on 2025+ R1s.\n\nI'm eyeing {my next truck}. My Model Y runs FSD at {my FSD cost}.\n\nDoes this move Rivian up your list?",
+      "framework_body": "$50 a month for Rivian Point to Point, early access next week.\n\nWhat I'd use it for: {I-70, town errands}. What FSD v15 already does for me: {my take}.\n\nVerdict: close to half the price of FSD, but early access only for now.\n\nDoes this move Rivian up your list? 🛻",
+      "links": [
+        "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+        "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, his real next-truck decision, in the lane of his biggest post.",
+      "pixel": "Optional: Rivian says hands-free starts next week for $50 a month, here's what would get me to switch.",
+      "premium_target": "@Rivian's AI Day recap post or a verified Rivian creator showing Point to Point.",
+      "math_flag": "'Close to half' is our comparison of $50 vs $99. $50 is the rounded $49.99.",
+      "status": "ready",
+      "checkedAt": "2026-12-10",
+      "window": "Brian picks"
+    }
+  ]
+}
