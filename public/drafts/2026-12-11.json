@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 $635 Wall Connector vs 14-50: the follow-up the replies to his ~22,500-view Level 1 post asked for. Same audience, the next question, and a price hike people are already annoyed about. Saves from shoppers, replies with people's own setups.",
+    "D2 IONNA vs Supercharger with his own receipts: Tesla and non-Tesla owners both have a side, and his Fruita IONNA history makes it first-hand, not a news retell."
+  ],
+  "held": "Growth plan day 3: exactly 3 drafts, 3 of 3 EV or energy. Debates: D1 (MAIN, Wall Connector vs 14-50, new on the debate list) and D2 (IONNA vs Supercharger). Grok Bot dip: YES, D3 (none Dec 9 or Dec 10), grounded in reading his own Enphase solar report. Built from the 6:00 AM article pack. CoS Dec 11 pack not duplicated (Enphase IQ EV Charger 2 left to Crew Chief). 6:30 X rescan: X shared access rate-limited (429), so no new rescan; pack rescan through 2131254776063197520 (10:08 PM MST Dec 10) stands. Followers 522.",
+  "drafts": [
+    {
+      "id": "ready-wall-connector-vs-14-50",
+      "title": "$635 Wall Connector vs a 14-50 outlet (MAIN, DEBATE)",
+      "topic": "EV / home charging / debate",
+      "angle": "His Level 1 post was his best in weeks (~22,500 views), and the replies moved straight to the next fight: buy Tesla's $635 Wall Connector, or add a 14-50 outlet and use the mobile cord he already owns.",
+      "bullets": [
+        "Tesla's standard Wall Connector is now $635, up from $450 at the start of 2026, its fourth price hike this year (Not a Tesla App, Nov 12). Universal Wall Connector $720.",
+        "Wall Connector: up to 11.5 kW, about 44 miles of range per hour (same source).",
+        "Xcel Colorado: up to $500 back on a Level 2 charger and/or 240V wiring after enrolling in Optimize Your Charge; up to $2,300 income-qualified (Xcel page).",
+        "His own Dec 10 replies: mobile charger 14-50 adapter option, 200 amp panel with 9.6 kW solar, 30 amp garage subpanel to bring up to code. Confirm before posting.",
+        "Verify: 'the cord that came with the car' assumes his Model Y came with the Mobile Connector."
+      ],
+      "body": "$635. That's what Tesla charges for a Wall Connector now. It was $450 in January.\n\nAfter my Level 1 post, a lot of you said skip it. Put in a 14-50 outlet and use the cord that came with the car. {what I'm leaning toward}\n\nWall Connector or 14-50 outlet? 🔌",
+      "framework_body": "$635 for a Tesla Wall Connector now, up from $450 in January.\n\nMy panel: {what the electrician said}. Wall Connector wins on {speed, hardwired}. 14-50 wins on {cost, take the cord on trips}. Xcel gives back up to $500 {did I apply}.\n\nVerdict: {my call}.\n\nWall Connector or 14-50?",
+      "links": [
+        "https://www.notateslaapp.com/news/4997/tesla-raises-wall-connector-price-again-now-635",
+        "https://co.my.xcelenergy.com/s/residential/ev-charging/incentives/charger-wiring-rebate"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, follow-up to a post that already pulled, a real owner argument, clean question.",
+      "pixel": "In the garage at the panel or subpanel: this is where a charger would go, here's what it'd take, and why I haven't done it yet.",
+      "premium_target": "A verified Tesla creator posting a Wall Connector install or the price hike (e.g. the @DennisCW_ post Not a Tesla App cites); add his 14-50 vs Wall Connector take, not a one-liner.",
+      "math_flag": "None in the body. '$450 in January' is the source's 'early 2026' price.",
+      "status": "ready",
+      "checkedAt": "2026-12-11",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-ionna-vs-supercharger-price",
+      "title": "IONNA $0.39 cap vs Supercharger about $0.44 (DEBATE)",
+      "topic": "EV / public charging / debate",
+      "angle": "Supercharger vs IONNA on price alone, with his own receipts. He's an IONNA fan who drives a Tesla, so he can argue both sides.",
+      "bullets": [
+        "IONNA's normal price is capped at $0.39 per kWh plus tax; prices vary by site and some test time-of-use (EVXL, Nov 28).",
+        "IONNA's own example: a 60 kWh session is $23.40 at the cap.",
+        "Tesla Superchargers, December so far: member rate (automatic for Tesla drivers) averages $0.44/kWh; standard non-member $0.649 (DCFC Tracker).",
+        "Our math: the same 60 kWh at $0.44 is about $26.40, about $3 more than IONNA's cap. Optional, not in the body.",
+        "His Nov 20 Fruita IONNA session was $0.10/kWh on a first-session app deal, so use his normal price in the blank, not the promo."
+      ],
+      "body": "$0.39 per kWh. That's IONNA's price cap. Tesla owners pay about $0.44 at Superchargers on average.\n\nAt the Fruita IONNA I paid {what I paid per kWh}. At the Supercharger near me it's {Supercharger price}.\n\nOn a road trip, which one do you pick and why? ⚡",
+      "framework_body": "$0.39 per kWh cap at IONNA vs about $0.44 at Superchargers.\n\nWhere each wins for me: {Supercharger count on I-70 vs IONNA sites}. What else matters: {restrooms, stalls, cold-weather speed}.\n\nVerdict: {price or stalls on my route}.\n\nRoad trip, which one do you pick?",
+      "links": [
+        "https://evxl.co/2026/11/28/ionna-20-cents-kwh-thanksgiving-weekend-through-sunday/",
+        "https://dcfctracker.com/reports/supercharger"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Number opener, a side-by-side owners argue about, first-person receipts.",
+      "pixel": "At a charger with the app price on screen: here's what I'm paying right now, and here's what the other guy charges.",
+      "premium_target": "A verified EV road-trip creator posting a Supercharger or IONNA price screenshot; add his Fruita number.",
+      "math_flag": "'About $0.44' is a national average; Colorado sites vary. The $26.40 / about $3 figure in the bullets is our math.",
+      "status": "ready",
+      "checkedAt": "2026-12-11",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-grokbot-enphase-november",
+      "title": "My November solar, explained in plain English (GROK BOT DIP + SOLAR)",
+      "topic": "Solar / Grok Bot dip",
+      "angle": "Winter solar reality for a regular homeowner, plus a grounded Grok Bot use: it reads the monthly Enphase report and says what it means. No hype.",
+      "bullets": [
+        "On file: his November Enphase report (Gmail, Dec 4) showed 791.4 kWh produced, 1.8 MWh consumed, 1.3 MWh imported from the grid (72% of consumption), 286 kWh exported. His data, his call whether to share. Confirm before posting.",
+        "Enphase lets owners run production and consumption reports in the app (Enphase support).",
+        "On file: 24-panel Enphase array, about 9.6 kW (his Dec 10 reply says 9.6 kW of solar).",
+        "No outside figure in the body."
+      ],
+      "body": "{my %} of my November power came off the grid, even with solar on the roof. ☀️\n\nI have Grok Bot read my Enphase monthly report and put it in plain English. {what it told me}\n\nShort winter days are real. Solar owners, how did your panels do in November?",
+      "framework_body": "{my %} of my November power came off the grid, solar and all.\n\nWhat I ask Grok Bot: {am I on track vs last winter}. What it caught: {a number I'd have missed}. Why it helps if you don't want to read charts: {my take}.\n\nVerdict: solar still pays, just not in December.",
+      "links": [
+        "https://support.enphase.com/s/article/How-do-I-run-a-report"
+      ],
+      "ocr": "OK",
+      "ocr_why": "Strong first-hand number once he fills it; no dollar opener, so a {$XX bill} swap would push it to Strong.",
+      "pixel": "Phone on the Enphase app: here's what my panels did in November. Short days are real.",
+      "premium_target": "A verified solar owner posting a winter production screenshot; add his percent.",
+      "math_flag": "None. The 72% on file is from his own Enphase report.",
+      "status": "ready",
+      "checkedAt": "2026-12-11",
+      "window": "Brian picks"
+    }
+  ]
+}
