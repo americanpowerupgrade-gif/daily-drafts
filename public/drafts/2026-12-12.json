@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 three-truck price board: it reopens his second-biggest post (shopping for an EV truck) with fresh, checkable prices and a choice everyone has an opinion on. Saves and reposts from truck people.",
+    "D2 mobile service: his Gypsum thread is pulling right now (~8,800 views on the Dec 11 follow-up). A first-hand fix for rural owners keeps that audience and lands with 55+ readers who don't want a long drive for a repair."
+  ],
+  "held": "Growth plan day 4: exactly 3 drafts, 3 of 3 EV. Debates: D1 (MAIN, which EV truck next) and D2 (Tesla Mobile Service vs the service center, added to the debate list Dec 12). Grok Bot dip: NO (Dec 11 D3 was a Grok Bot item). Built from the 6:00 AM article pack. CoS Dec 12 pack not duplicated (Enphase + WeaveGrid, California flexible connections, BYD Norway left to Crew Chief). 6:30 X rescan since 2131613998793760992: zero new posts. Followers 535. Dec 11 drafts not seen live, still available.",
+  "drafts": [
+    {
+      "id": "ready-ev-truck-three-way",
+      "title": "Which EV truck next: Silverado EV vs R1T vs Cyberbeast (MAIN, DEBATE)",
+      "topic": "EV / trucks / debate",
+      "angle": "His second-biggest post ever was shopping for an EV truck. The field changed: Lightning is gone, the Cybertruck is winding down and only the $109,990 Cyberbeast can be ordered. That leaves a real three-way price argument.",
+      "bullets": [
+        "2027 Chevy Silverado EV Work Truck starts at $53,200 per order-guide data (Electrek, Sep 14, citing CarsDirect; GM hadn't confirmed 2027 pricing then). 2LT $61,100.",
+        "2027 Rivian R1T starts at $79,990 before the $1,895 destination fee (Rivian figure via dealer comparison page).",
+        "Tesla now sells only the Cyberbeast in the US at $109,990, up from $69,990 for the cheapest Cybertruck in early August (Electrek, Nov 13).",
+        "Musk said Cybertruck production runs through the end of summer 2027 (Electrek, Nov 11). Ford ended the F-150 Lightning.",
+        "Verify: 'I've been shopping for an EV truck' rests on his Nov 15 post. Confirm he still is."
+      ],
+      "body": "$53,200 for a Silverado EV work truck. $79,990 for a Rivian R1T. $109,990 for the only Cybertruck Tesla will sell you now.\n\nI've been shopping for an EV truck. Right now I'm leaning {which one and why}.\n\nIf you had to buy one this year, which truck? 🛻",
+      "framework_body": "Three EV trucks, three prices: $53,200, $79,990, $109,990.\n\nWhat I'd haul or tow: {my use}. Silverado wins on {price, bed, towing}. R1T wins on {range, software, service near me}. Cyberbeast is {in or out and why}.\n\nVerdict: {my call}.\n\nWhich truck would you buy?",
+      "links": [
+        "https://electrek.co/2026/09/14/chevy-silverado-ev-most-affordable-full-size-ev-pickup/",
+        "https://electrek.co/2026/11/13/tesla-only-sells-cybertruck-cyberbeast-109990/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Three-price opener, follows his own big truck post, a real owner argument, clean question.",
+      "pixel": "Standing by the Model Y: if I add a truck, it's one of these three. Here's the price on each and where I'm leaning.",
+      "premium_target": "A verified Rivian or Cybertruck owner or creator posting about the Cybertruck wind-down or R1T pricing; add his three-price take, not a one-liner.",
+      "math_flag": "None in the body. If he adds a gap: Silverado WT is about $26,790 under the R1T base, before destination. That's our math.",
+      "status": "ready",
+      "checkedAt": "2026-12-12",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-tesla-mobile-service-home",
+      "title": "Tesla Mobile Service came to my house (DEBATE)",
+      "topic": "EV / Tesla service / debate",
+      "angle": "His Gypsum delivery-center thread is his hottest topic right now. A follower said that's a long way to go for service, and he answered that mobile service came to him. Turn that reply into a root post: the rural Tesla owner's fix, and the mobile vs service center argument.",
+      "bullets": [
+        "Tesla offers Service Center visits, Mobile Service, and collision appointments in the app (Tesla support page).",
+        "Mobile service bills normal parts and labor, not a separate call-out fee; warranty work is $0 either way; labor runs about $150 to $200 an hour; lifts, alignments and high-voltage work still need a service bay (EV Seekers, updated Nov 8).",
+        "His Dec 10 post: the Gypsum location is no longer a delivery center (his post).",
+        "His Dec 11 reply: 'Mobile service has come to my house.' What was fixed and what it cost are not on file, so they stay blanks."
+      ],
+      "body": "{how many} miles each way. That's the drive I didn't have to make. Tesla Mobile Service came to my house.\n\nWith Gypsum done as a delivery center, this mattered. They fixed {what they fixed} in my driveway for {$XX or $0 under warranty}.\n\nMobile service or the service center?",
+      "framework_body": "Tesla fixed my car in the driveway. {how many} miles I didn't drive.\n\nHow I booked it: {in the app, how long the wait was}. What the tech could do at the house: {what}. What still needs a shop: {lifts, alignments}.\n\nVerdict: {my call for rural owners}.\n\nMobile or service center?",
+      "links": [
+        "https://evseekers.com/tesla-mobile-service-cost/",
+        "https://www.tesla.com/support/service-visits"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "First-hand and local, number opener, ties to a thread that already pulled about 8,800 views.",
+      "pixel": "In the driveway: this is where Tesla fixed my car. No long drive. Here's what they did.",
+      "premium_target": "A verified Tesla creator posting about service wait times or mobile service; add his rural angle.",
+      "math_flag": "None. Mileage and cost are his to fill in.",
+      "status": "ready",
+      "checkedAt": "2026-12-12",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-holiday-update-free",
+      "title": "Tesla's Holiday Update cost me $0",
+      "topic": "EV / Tesla ownership",
+      "angle": "A free upgrade showed up on a car he already owns. Kitchen-table point: a car that gets better after you buy it, with an honest caveat for older Hardware 3 cars.",
+      "bullets": [
+        "Tesla's 2026 Holiday Update brings FSD (Supervised) v15, Grok on Intel cars, Grok sending texts for you, and vehicle avatar decals (Not a Tesla App, Dec 10; TestMiles, Dec 11).",
+        "Extras Tesla didn't announce: emoji reactions to texts, saved game progress, more dictation languages, a toggle to mute Toybox sounds including Santa Mode carols, and nav showing local arrival time across time zones (Not a Tesla App).",
+        "Hardware 3 cars get the holiday extras but not FSD v15; they stay on a cut-down v14 Lite branch (TestMiles).",
+        "His Dec 11 reply: 'I just got 15.0.3 Tuesday.' Verify the Holiday Update build itself is on his car before posting."
+      ],
+      "body": "$0. That's what Tesla's Holiday Update cost me. 🎄\n\nMy Model Y got {what showed up first}. The one I'll actually use is {my pick}.\n\nOlder Hardware 3 cars get the fun stuff but not FSD v15.\n\nTesla owners, what's the first thing you tried?",
+      "framework_body": "Free update overnight on a car I already paid for.\n\nThe one that matters on my drives: {my pick}. The one that's just fun: {Santa Mode or other}. Fair shake for HW3 owners: {my take}.\n\nVerdict: {my one-liner}.\n\nWhat did you try first?",
+      "links": [
+        "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
+        "https://testmiles.com/tesla-2026-holiday-update/"
+      ],
+      "ocr": "OK",
+      "ocr_why": "Timely and first-hand once filled, but less of a money story than D1 or D2.",
+      "pixel": "In the driver's seat, screen in frame: free update overnight. Here's the one thing I'll actually use.",
+      "premium_target": "A verified Tesla-news account's Holiday Update post (Not a Tesla App or similar); add his pick.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-12",
+      "window": "Brian picks"
+    }
+  ]
+}
