@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-13",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 charge limit: every Tesla owner has a number and an opinion, and the rule changed by battery type. Easy saves and replies from owners, no news hook needed.",
+    "D2 battery vs generator: continues his public home-battery shopping with a winter twist. Real prices and a family decision 55+ readers care about."
+  ],
+  "held": "Growth plan day 5: exactly 3 drafts, 3 of 3 EV or energy. Debates: D1 (MAIN, 80% vs 100% daily charge limit) and D2 (home battery vs standby generator), both added to the debate list Dec 13. Grok Bot dip: YES, D3 (Dec 12 had none). Built from the 6:00 AM article pack. CoS Dec 13 pack not duplicated. 6:30 X rescan since 2131947230013915256: zero new posts. Followers 537. Dec 12 drafts not seen live, still available.",
+  "drafts": [
+    {
+      "id": "ready-charge-limit-80-100",
+      "title": "80% or 100%? My daily charge limit (MAIN, DEBATE)",
+      "topic": "EV / charging / debate",
+      "angle": "One of the oldest owner arguments, and it changed: Tesla no longer gives one number for every car. His own setting plus the what's-yours question pulls replies from every Tesla owner.",
+      "bullets": [
+        "Tesla's 2026 manuals and Range Tips point owners to the car's own Charging screen for the recommended daily and trip limits (EVproved, updated Nov 27, 2026).",
+        "Nickel-based Long Range and Performance packs: about 80% daily, 100% only before a long drive.",
+        "LFP packs (some Standard Range and RWD Model 3 and Model Y) may show 100% as the daily recommendation. The LFP-to-100%-weekly rule came from a 2021 Model 3 manual; current manuals defer to the screen.",
+        "Don't leave it sitting near 0% or 100% for days. Parking 2+ weeks: about 50%, plugged in if possible.",
+        "Verify: which pack his Model Y has and what his screen recommends are not on file. Blanks only."
+      ],
+      "body": "80% or 100%? I keep my Model Y at {my daily %} for everyday driving and bump it to {my trip %} before a long trip.\n\nTesla's advice now depends on the battery. LFP cars can show 100% as the daily limit. Long Range packs say about 80%.\n\nWhat's your daily limit, and why?",
+      "framework_body": "My daily charge limit is {XX%}. What my screen recommends: {XX%}. Why I picked my number: {cold mornings, I-70 trips, peace of mind}. When I go to 100%: {before what}.\n\nVerdict: {my one-liner}.\n\nWhat's your daily limit?",
+      "links": [
+        "https://evproved.com/knowledge/battery/charge-limit"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Number opener, first-hand setting, every owner has an answer, no news retell.",
+      "pixel": "Phone on the Tesla app charging screen: here's where my slider sits every night, and here's why.",
+      "premium_target": "A verified Tesla creator posting a battery-health or degradation update; add his daily limit and reason.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-13",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-battery-vs-generator",
+      "title": "Winter outage: home battery or standby generator? (DEBATE)",
+      "topic": "Energy / home battery / debate",
+      "angle": "He's publicly shopping for a home battery (Oct 30 post). Winter outages make the real fork battery vs generator, not just Powerwall vs Enphase. Lands with 55+ (staying put and powered when the grid drops).",
+      "bullets": [
+        "Installer ranges, Nov 2026 (Wolf River Electric, Midwest installer that sells both): whole-home battery about $11,800 to $22,000; Generac standby about $13,500 to $17,700.",
+        "Powerwall 3: about $12,500 with a prepaid lease to $20,900 bought outright; 13.5 kWh, 11.5 kW continuous. Generac 22 kW: about $16,600 plus sales tax and the gas or propane hookup.",
+        "Battery: silent, near-instant switchover, refills from solar, little upkeep. Generator: runs for days as long as fuel lasts, yearly oil and filter service.",
+        "Installer's own take: generator still stronger for all-electric homes with electric heat and long low-sun outages. Many homes pair both.",
+        "Caveat: one installer's Midwest prices, not national averages. Federal home credit is gone."
+      ],
+      "body": "$12,500 to $20,900 for a Powerwall 3. About $16,600 for a Generac 22 kW standby, plus the gas hookup.\n\nI'm still shopping for backup power. A battery is silent and refills from my solar. A generator runs for days on fuel.\n\nWinter outage at your house: battery or generator?",
+      "framework_body": "Battery or generator for winter outages? What I'd need to keep running: {my must-haves}. My quotes so far: {$XX}. Why I lean {battery or generator}.\n\nVerdict: {my call}.\n\nWhich one is at your house?",
+      "links": [
+        "https://wolfriverelectric.com/solar-battery-vs-generator-midwest/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, side-by-side, a real decision he's making, clean question.",
+      "pixel": "By the electrical panel or the spot outside where either would go: battery here or a generator there. Here's what I'm weighing.",
+      "premium_target": "A verified Powerwall or home-energy creator posting outage or backup content; add his battery-vs-generator take.",
+      "math_flag": "None. All prices are the installer's.",
+      "status": "ready",
+      "checkedAt": "2026-12-13",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-grokbot-holiday-stops",
+      "title": "Grok Bot planned my holiday charging stops (GROK BOT DIP)",
+      "topic": "EV / charging / Grok Bot",
+      "angle": "Plain, useful AI: a regular EV owner uses Grok Bot to plan winter trip charging, dodge busy or pricier sites, and travel with less stress. Independence angle for 55+. No hype.",
+      "bullets": [
+        "Christmas Day and New Year's Day both fall on a Friday this year, so two long weekends back to back (TSLNA holiday guide, Nov 12, 2026).",
+        "Tesla's live, utilization-based pricing covers about 550 US Supercharger sites, so the price can be higher at busy times (same guide).",
+        "No free holiday Supercharging announced for 2026 as of that guide.",
+        "Cold, not crowds, usually stretches a winter charging stop (same guide).",
+        "Verify: whether he has a holiday trip and what Grok Bot planned are not on file. All blanks. Don't post unless he actually did it."
+      ],
+      "body": "{XX} charging stops for {my holiday trip}, and I let Grok Bot plan them.\n\nIt picked {which stops} and flagged {what it caught}. Handy, since Tesla now charges more at some busy Superchargers.\n\nI still checked {the Tesla app, the weather}.\n\nHow do you plan winter stops?",
+      "framework_body": "I asked Grok Bot to plan my charging for {my trip}. What I asked: {my prompt in plain words}. What it got right: {XX}. What I still checked myself: {the Tesla app, pass weather}.\n\nVerdict: {worth it or not}.\n\nHow do you plan your stops?",
+      "links": [
+        "https://tslna.com/en/tesla-holiday-supercharger-wait-times-thanksgiving-christmas/"
+      ],
+      "ocr": "OK",
+      "ocr_why": "First-hand once filled; Grok Bot posts land softer than pure EV posts.",
+      "pixel": "In the car before leaving: I asked Grok Bot to plan my charging for this trip. Here's what it told me.",
+      "premium_target": "A verified Tesla-news post about holiday charging or Supercharger pricing; add how he plans stops.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-13",
+      "window": "Brian picks"
+    }
+  ]
+}
