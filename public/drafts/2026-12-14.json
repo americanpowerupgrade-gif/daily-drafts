@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 CarPlay: Ars just reopened this fight with the R2, and his CarPlay reply already outdrew his other replies Dec 13. A first-hand take with a dollar figure pulls in Tesla, Rivian, GM and CarPlay loyalists.",
+    "D2 Passport: timely owner tip plus a screenshot of his own numbers. Easy saves and reposts from Tesla owners who haven't opened theirs yet."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Debates: D1 (MAIN, CarPlay vs the car's own screen) and D3 (microinverters vs string inverter). Grok Bot dip: NO (Dec 13 had one, rejected). Built from the 6:00 AM article pack. CoS Dec 14 pack not duplicated. 6:30 X rescan since 2132342415222862186: zero new posts. Followers 541. Dec 13 D1 and D2 went live.",
+  "drafts": [
+    {
+      "id": "ready-carplay-premium-connectivity",
+      "title": "Do you need CarPlay in your next car? (MAIN, DEBATE)",
+      "topic": "EV / in-car tech / debate",
+      "angle": "The Rivian R2 reviews reopened the oldest infotainment fight, and Brian already said in a reply he doesn't miss CarPlay. Turn that reply into a root post with a dollar opener: what Tesla charges instead.",
+      "bullets": [
+        "Tesla has no CarPlay or Android Auto. Premium Connectivity (streaming, live traffic, camera view) is $9.99 a month or $99 a year in the US, plus tax. Standard Connectivity is free.",
+        "Rivian R2 skips CarPlay too. Ars Technica (Dec 11): the reviewer didn't miss it, but 'life without CarPlay may have a cost.' Rivian Connect+ is $14.99/mo or $149.99/yr.",
+        "GM dropped CarPlay and Android Auto from its new EVs starting with the 2024 model year but kept it in its trucks (Ars).",
+        "BMW tried an $80/yr CarPlay subscription and backed off in 2019 after owner pushback (Ars).",
+        "Verify: whether Brian pays for Premium Connectivity is not on file. Blank."
+      ],
+      "body": "$9.99 a month. That's what Tesla charges for Premium Connectivity, for streaming and live traffic. No CarPlay, no Android Auto.\n\nI've used both and don't miss them in my Model Y. {why I don't miss it}\n\nGM's EVs and the Rivian R2 skip it too. Need CarPlay in your next car?",
+      "framework_body": "What I use instead: {Tesla nav, Spotify, Bluetooth}. Do I pay the $9.99: {yes or no}. The one thing I'd miss: {XX}.\n\nVerdict: {my one-liner}.\n\nNeed CarPlay in your next car?",
+      "links": [
+        "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+        "https://rivian.com/support/article/what-is-connect-plus"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, an opinion he already posted, every driver has a side, clean question.",
+      "pixel": "Driver seat, Tesla screen behind: I came from CarPlay. Here's why I don't miss it.",
+      "premium_target": "A verified Rivian or Tesla creator posting an R2 review or CarPlay take; add his one-line verdict plus the $9.99 vs $14.99 point.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-14",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-tesla-passport-2026",
+      "title": "My 2026 Tesla Passport numbers",
+      "topic": "EV / charging / first-hand",
+      "angle": "Year-end recap with his own numbers plus a real tip for every Tesla owner: open the Passport before Jan 1 to be entered for free Supercharging. Substance follow-up to his short 'Passport is cool' post.",
+      "bullets": [
+        "Tesla app 4.63.5 (out Dec 10) adds the 2026 Passport for vehicles and 2026 Recharged for Powerwall and solar owners.",
+        "Passport shows Supercharger sessions, unique sites, longest trip, total MWh charged, FSD (Supervised) use vs other owners, badges, and a compare link to share.",
+        "Opening the Passport before Jan 1, 2027 with Share Charging Data on in the car enters you in Tesla's free Supercharging competition (TeslAnt). Passport stays up until Jan 31, 2027.",
+        "Yearly Supercharging spend isn't in the Passport; it's in the app's charging history. Blank.",
+        "Verify: number of winners not confirmed from a primary source, left out of the body."
+      ],
+      "body": "{$XX} on Supercharging this year, and my Tesla 2026 Passport says {XX} sessions and {XX} MWh.\n\nOpen the Passport in the app before Jan 1, with charging-data sharing on in the car, and you're entered for free Supercharging.\n\n{my favorite badge or stat}\n\nWhat did yours say?",
+      "framework_body": "Where most of my charging happened: {home vs Superchargers}. Favorite stop this year: {XX}. What surprised me: {XX}.\n\nVerdict: {my one-liner}.\n\nWhat did yours say?",
+      "links": [
+        "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
+        "https://teslant.com/en/changelog/tesla-app-4-63-5-2026-passport-supercharging-competition-gamepad"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "His own numbers plus a screenshot, a useful tip, easy reply question. Not a news retell.",
+      "pixel": "Screen-record scrolling his Passport: here's my year in my Model Y. Open yours before January 1.",
+      "premium_target": "A verified Tesla owner sharing their own Passport compare card; add his stats side by side.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-14",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-microinverter-vs-string",
+      "title": "Microinverters or a string inverter? (DEBATE)",
+      "topic": "Energy / solar / debate",
+      "angle": "Classic solar-owner argument: Enphase micros vs one wall inverter. Brian replied Dec 13 that his south-facing roof runs a micro on every panel. Make it a root post with the up-front cost.",
+      "bullets": [
+        "Microinverters usually add about $0.25 to $0.45 per watt (Solar Energy Supply Stores).",
+        "NREL Q1 2020 benchmark: $2.83/W installed with micros vs $2.47/W string, about 15% more (via AZ Green Magazine, Nov 25, 2026). Older dollars.",
+        "Micros: each panel works on its own in shade, 25-year warranty, per-panel monitoring, rapid shutdown built in. String: cheaper, one box, often 10-year warranty, one shaded panel can drag the string.",
+        "On a simple unshaded roof a string inverter is usually the cheaper pick.",
+        "His system: 24 Hyundai 400 W panels, Enphase IQ8+, about 9.6 kW."
+      ],
+      "body": "$2,400 to $4,300 more. That's about what microinverters add on a solar system my size vs one string inverter.\n\nEach of my 24 panels has its own Enphase micro. If one panel gets shaded, the rest keep producing. {was it worth it for me}\n\nMicros or a string inverter on your roof?",
+      "framework_body": "Why my installer went micros: {XX}. Snow or shade on my roof: {XX}. What per-panel monitoring has shown me: {XX}.\n\nVerdict: {my one-liner}.\n\nMicros or a string inverter on your roof?",
+      "links": [
+        "https://solarenergysupplystores.com/microinverters-vs-string-inverters/",
+        "https://azgreenmagazine.com/microinverter-vs-string-inverter/"
+      ],
+      "ocr": "OK",
+      "ocr_why": "Dollar opener and a real owner fight; a bit technical, so keep the rewrite plain.",
+      "pixel": "Phone on the Enphase app per-panel view: every one of these panels runs on its own. Here's why that matters.",
+      "premium_target": "A verified solar or home-energy creator posting an Enphase vs SolarEdge take; add his roof and verdict.",
+      "math_flag": "OUR MATH: $0.25 to $0.45/W x 9,600 W = $2,400 to $4,320. Flag it, or swap in his real quote difference.",
+      "status": "ready",
+      "checkedAt": "2026-12-14",
+      "window": "Brian picks"
+    }
+  ]
+}
