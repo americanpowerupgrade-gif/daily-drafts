@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-15",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 FSD insurance: insurance is the hidden EV bill. Every owner pays it, few post their number, and the FSD discount gives Tesla fans a reason to save, repost, and argue. Good for verified replies.",
+    "D2 Performance pick: turning his own reply into a root post with a clear fork. Root posts earn counted views that replies don't."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 2 of 3 EV. Debates: D1 (MAIN, FSD discount vs a regular insurer) and D2 (Model Y Performance vs Model 3 Performance). Grok Bot dip: YES, D3 Medicare (Dec 14 had none; Medicare is an allowed job no car software does). Built from the 6:00 AM article pack. CoS Dec 15 pack not duplicated. 6:30 X rescan since 2132711963872420340: zero new posts. Followers 543.",
+  "drafts": [
+    {
+      "id": "ready-fsd-insurance-discount",
+      "title": "Would you switch insurers for an FSD discount? (MAIN, DEBATE)",
+      "topic": "EV / insurance / debate",
+      "angle": "He RT'd the Tryg FSD discount news. Bring it home: EVs cost more to insure, and a US insurer already discounts FSD miles in Colorado. Every owner has a premium number and an opinion on their insurer.",
+      "bullets": [
+        "Full coverage averages $3,708/yr for an EV vs $2,891 for a gas car, $817 more (CarInsurance.com, Quadrant data).",
+        "Lemonade: 50% off every mile driven on FSD (Supervised) with HW4; HW3 gets 30% on FSD v14 Lite. Manual miles billed at the normal per-mile rate.",
+        "Lemonade's FSD product is live in Colorado (also AZ, OR, TN, IN, MO).",
+        "Tryg (Denmark, Dec 14): 10% off for InsureMyTesla customers who use Tesla's assisted driving.",
+        "Fine print: 50% off FSD miles is not 50% off the policy. Tesla Insurance also has an FSD discount if half your miles are on FSD. His insurer and premium are not on file (blanks)."
+      ],
+      "body": "$817 a year. That's how much more the average EV costs to insure than a gas car.\n\nI pay {$XX a year} on my Model Y with {my insurer}.\n\nLemonade now takes 50% off FSD miles here in Colorado. Denmark's Tryg just added 10%.\n\nWould you switch insurers for an FSD discount? 🤔",
+      "framework_body": "What I pay now: {$XX}. What a Lemonade FSD quote came back at: {$XX or didn't check}. How many of my miles are on FSD: {XX%}.\n\nVerdict: {worth switching or not}.\n\nWould you switch insurers for an FSD discount?",
+      "links": [
+        "https://www.carinsurance.com/electric-vs-gas-car-insurance-cost/",
+        "https://www.notateslaapp.com/news/4792/lemonade-extends-fsd-insurance-discount-to-hw3-tesla-owners",
+        "https://teslanorth.com/2026/12/14/tesla-assisted-driving-tryg-insurance-discount-denmark/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a bill every driver pays, a real fork in the road, his own state.",
+      "pixel": "Phone showing the insurance app (blur the policy number): Here's what I pay to insure my Model Y. Would FSD get me a better rate?",
+      "premium_target": "A verified Tesla news account (TeslaNewswire, Sawyer Merritt) posting the Tryg or Lemonade story; one line on the $817 EV gap plus his own number.",
+      "math_flag": "None. All numbers are from the sources.",
+      "status": "ready",
+      "checkedAt": "2026-12-15",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-myp-vs-m3p",
+      "title": "Model Y Performance or Model 3 Performance? (DEBATE)",
+      "topic": "EV / which Tesla next / debate",
+      "angle": "He already answered this in a Dec 14 reply (I would get a Y Performance or Model 3 Performance). Make it a root post and let owners pick a side: sedan speed vs crossover room.",
+      "bullets": [
+        "Model 3 Performance: $54,990 start, 0-60 claimed 2.9 sec, EPA 316 mi after the Oct 2026 update (tuners.net).",
+        "Model Y Performance (US launch): $59,130 incl. destination and order fee, 0-60 3.3 sec, EPA 306 mi (InsideEVs).",
+        "Weight: Model 3 Performance 4,054 lb vs Model Y Performance 4,466 lb, the heaviest Model Y (InsideEVs).",
+        "Verify: InsideEVs price is from the US launch. Check tesla.com for today's Model Y Performance price before posting (that's why it's a blank)."
+      ],
+      "body": "$54,990 for a Model 3 Performance. {$XX today} for a Model Y Performance.\n\nSomebody asked what I'd buy next and I said one of these two. {why}\n\nThe 3 is quicker (2.9 vs 3.3 sec) and goes further (316 vs 306 mi). The Y has the room.\n\nWhich one goes in your garage?",
+      "framework_body": "What I drive now: {my Model Y trim}. What I'd use the extra room or speed for: {XX}. The one thing that tips it: {XX}.\n\nVerdict: {my pick}.\n\nWhich one goes in your garage?",
+      "links": [
+        "https://tuners.net/articles/tesla-model-3-performance-explained",
+        "https://insideevs.com/news/774304/2026-tesla-model-y-performance-us-specs-price/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "First-hand opinion he already posted, clean two-sided fight, easy reply question.",
+      "pixel": "Standing next to his Model Y: If I bought a Performance Tesla next, it's this or the 3. Here's how I'd decide.",
+      "premium_target": "A verified Tesla creator posting a Model Y Performance or Model 3 Performance review or drag video; his one-line pick plus the price gap.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-15",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-medicare-part-b-2027",
+      "title": "$209.40 a month for Part B (GROK BOT DIP, 55+)",
+      "topic": "Grok Bot dip / Medicare / 55+",
+      "angle": "Medicare is a job no car software does, and it's squarely the 55+ reader. He turns 65 next year. Grok Bot as a plain-English helper, never a plan picker. No AI hype.",
+      "bullets": [
+        "CMS: 2027 standard Part B premium $209.40/mo, up $6.50 from $202.90. Part B deductible $292, up $9.",
+        "Part A hospital deductible $1,776 in 2027, up $40. About 99% of people pay no Part A premium.",
+        "Initial Enrollment Period is 7 months around the 65th birthday month (3 before, the birth month, 3 after). OUR MATH for a late-November birthday: roughly Aug 2027 to Feb 2028. Confirm with Medicare.gov or SHIP.",
+        "Verify: nothing on file says Grok Bot walked him through his sign-up window. That's a blank; say it only if true."
+      ],
+      "body": "$209.40 a month. That's the Medicare Part B premium for 2027, up $6.50.\n\nI turn 65 next year. {whether Grok Bot walked me through my sign-up window, and what surprised me}\n\nWhat do you wish you knew before 65?",
+      "framework_body": "What I asked: {my question}. What it told me in plain words: {XX}. What I'll still check with Medicare.gov or my local SHIP: {XX}.\n\nVerdict: {my one-liner}.\n\nWhat do you wish you knew before 65?",
+      "links": [
+        "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "https://www.medicare.gov/"
+      ],
+      "ocr": "OK",
+      "ocr_why": "Strong dollar opener and a real 55+ question, but an AI angle; keep his rewrite personal, not promotional.",
+      "pixel": "Kitchen table, phone in hand: I turn 65 next year. Here's the one Medicare thing I didn't know.",
+      "premium_target": "A verified retirement or personal-finance account posting the 2027 Part B number; his line on what it means for a fixed budget.",
+      "math_flag": "Sign-up window dates only (bullet 3), not in the body.",
+      "status": "ready",
+      "checkedAt": "2026-12-15",
+      "window": "Brian picks"
+    }
+  ]
+}
