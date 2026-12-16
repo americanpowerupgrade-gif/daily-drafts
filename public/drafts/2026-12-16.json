@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "Snow-day first-hand posts (D1, D2): last night's first snow is a real local moment with photos, and both forks (tires, panels) pull replies and saves from mountain and northern-state owners.",
+    "Level 1 sequel (D3): it builds on a post that already proved itself; his real overnight number in the cold is the kind of detail Premium followers repost."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Debates: D1 (MAIN, winter tires vs all-seasons) and D2 (clear snow off panels vs wait for the sun). Grok Bot dip: NO (Dec 15 had the Medicare dip). No AI news, per Brian Dec 15. Built from the 6:00 AM article pack. CoS Dec 16 pack not duplicated. 6:37 X rescan since 2133074881000739227: one new reply (@TheEVuniverse, off-lane). Followers 546.",
+  "drafts": [
+    {
+      "id": "ready-winter-tires-vs-all-seasons",
+      "title": "Winter tires or all-seasons on your EV? (MAIN, DEBATE)",
+      "topic": "EV / winter driving / debate",
+      "angle": "First snow in Grand Junction last night (his own post). Winter tires or ride the all-seasons on an EV? Every mountain-state owner has an opinion, and he's driven I-70 thousands of times (his Dec 15 reply).",
+      "bullets": [
+        "T Sportline 19\" Gemini wheel + Pirelli winter tire package for Model Y: $2,195 on sale (regular $2,500). EVANNEX 19\" winter package: $1,852 (regular $1,899). Verify fitment for his Model Y before naming a set.",
+        "Colorado traction law (CDOT): passenger vehicles need 3/16\" tread and all-weather, M+S, or winter (mountain-snowflake) tires, or carry chains or an approved traction device.",
+        "Traction law fine: $100 plus a $33 surcharge. If it causes a lane closure: $500 plus a $157 surcharge.",
+        "His own post last night: first snow in Grand Junction; he used to live in the Vail Valley (300+ inches a year)."
+      ],
+      "body": "$2,195. That's a 19\" winter wheel and tire set for a Model Y.\n\nFirst snow in Grand Junction last night. I've driven I-70 in every kind of weather. My pick: {winter tires or all-seasons, and why}.\n\nColorado's traction law fine: $100 and up.\n\nWinter tires or all-seasons on your EV?",
+      "framework_body": "What I run in winter: {tires}. What I paid: {$XX}. Where it mattered: {a pass or a storm, his own}. Why AWD alone isn't the whole answer: {his take}.\n\nVerdict: {his line}.\n\nWinter tires or all-seasons on your EV?",
+      "links": [
+        "https://www.codot.gov/travel/winter-driving/tractionlaw",
+        "https://tsportline.com/products/tesla-model-y-19-gemini-wheel-and-pirelli-winter-tire-package"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, same-day local scene, a real fork owners argue about, closing question.",
+      "pixel": "Standing by the Model Y in the driveway snow, pointing at a tire: First snow in Grand Junction. Here's what I'm running this winter and why.",
+      "premium_target": "A verified Tesla or EV account posting winter driving or tire tips; one line on what I-70 taught him.",
+      "math_flag": "None. Prices and fines are from the sources.",
+      "status": "ready",
+      "checkedAt": "2026-12-16",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-snow-on-solar-panels",
+      "title": "Snow on my solar panels: clear them or wait? (DEBATE)",
+      "topic": "Solar / winter / debate",
+      "angle": "First snow on his 24-panel Enphase roof. Show the app number vs a clear day and ask the classic owner fight: roof rake or let the sun do it.",
+      "bullets": [
+        "His system (on file): 24 Enphase IQ8+ microinverters, Hyundai 400 W panels, about 9.6 kW.",
+        "Installer guidance (Kasselman Solar): leave it alone. Snow usually slides off within a day or two once sun warms the glass, sometimes the same afternoon.",
+        "Roof rakes scratch glass and can crack panels or loosen mounts; hot water on freezing glass can shatter it. Clearing damage isn't covered by installer or manufacturer warranty.",
+        "December and January are the weakest solar months anyway. On net metering, winter is when banked summer credits get used."
+      ],
+      "body": "{XX kWh} vs {XX kWh}. My 24 Enphase panels the morning after our first snow vs a clear day. {photo of my roof}\n\nInstallers say leave it. Roof rakes scratch the glass, and clearing damage isn't covered by warranty.\n\nDo you clear your panels or wait for the sun?",
+      "framework_body": "What the Enphase app showed: {snow day} vs {clear day}. How long until the panels cleared: {hours or days}. What I'll never do on a winter roof: {his line}.\n\nVerdict: {his line}.\n\nDo you clear your panels or wait for the sun?",
+      "links": [
+        "https://support.kasselmansolar.com/hc/en-us/articles/42527253890327-Snow-and-ice-on-your-solar-panels"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Strong with his roof photo and real app numbers; OK without them.",
+      "pixel": "Phone pointed at the snowy roof, then the Enphase app: Here's what 24 panels make under snow. And no, I'm not getting on that roof.",
+      "premium_target": "A verified solar or home-energy account posting winter production; his line on what his own app showed.",
+      "math_flag": "None. His kWh numbers are blanks for his app.",
+      "status": "ready",
+      "checkedAt": "2026-12-16",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-level1-in-the-cold",
+      "title": "Level 1 charging in the cold (follow-up to his Level 1 post)",
+      "topic": "EV / home charging",
+      "angle": "His Dec 10 Level 1 post (about 28K views per Crew Chief) is one of his best recent first-hand posts. Snow night is the natural sequel: what does a wall plug actually add when it's cold?",
+      "bullets": [
+        "InsideEVs: Model 3 Long Range on Level 1 outside overnight at minus 15 F, 14 hours, went 65% to 70%.",
+        "About 15 kWh went to keeping the battery warm; only 1.14 kWh reached the battery, about 7% of the outlet's power (InsideEVs' figure, not ours).",
+        "Caveat: a too-thin extension cord throttled the charger to 9 amps instead of 12. Grand Junction isn't minus 15, so his real number should be better. Keep the caveat in his rewrite.",
+        "Level 1 is roughly 1 to 2 kW."
+      ],
+      "body": "7%. That's how much of the wall power reached a Model 3's battery on a Level 1 plug at minus 15. The rest kept the pack warm.\n\nMy Level 1 overnight after last night's snow: {miles added}. {photo of the app}\n\nLevel 1 in winter: enough, or time for Level 2?",
+      "framework_body": "Garage or driveway: {his setup}. Miles added on a mild night: {XX} vs last night: {XX}. When I'd finally add Level 2: {his line}.\n\nVerdict: {his line}.\n\nLevel 1 in winter: enough, or time for Level 2?",
+      "links": [
+        "https://insideevs.com/features/749828/tesla-model-3-freezing-night-level-1-charger/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Number-first, continues a proven post, his own app screenshot does the work.",
+      "pixel": "Plugging the mobile connector in at the outlet, snow behind: Here's what this little plug added overnight in the cold.",
+      "premium_target": "A verified EV account debating Level 1 vs Level 2; his line with his real overnight number.",
+      "math_flag": "None. 7% is InsideEVs' number.",
+      "status": "ready",
+      "checkedAt": "2026-12-16",
+      "window": "Brian picks"
+    }
+  ]
+}
