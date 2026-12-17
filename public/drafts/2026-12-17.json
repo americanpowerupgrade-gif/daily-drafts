@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1, the Wall Connector vs 14-50 fight: it's a sequel to his best-performing Level 1 post, and his honest pick on whether 11.5 kW is worth $635 pulls replies from every owner still deciding on home charging.",
+    "D3, the battery fork: he's publicly shopping for a battery, so his real answer on sharing it with the utility pulls owner replies from Texas, California and anyone with a pending quote."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Debates: D1 (MAIN, Wall Connector vs 14-50) and D3 (share your battery for credits or keep it). Grok Bot dip: NO (no AI items, per Brian Dec 15). Built from the 6:00 AM article pack. CoS Dec 17 pack not duplicated. 6:30 X rescan since 2133396320484519994: zero new posts. Followers 544.",
+  "drafts": [
+    {
+      "id": "ready-wall-connector-vs-14-50",
+      "title": "$635 Wall Connector or a 14-50 outlet? (MAIN, DEBATE)",
+      "topic": "EV / home charging / debate",
+      "angle": "Sequel to his Level 1 post (about 28K views). He's still on Level 1. On his 2026 Model Y Premium the Wall Connector is faster than the mobile cord on a 14-50, so the real fight is whether that extra speed is worth the extra money.",
+      "bullets": [
+        "Tesla Wall Connector: $635 on Tesla's shop (Dec 17 check). It was about $450 early in 2026, per Not a Tesla App.",
+        "Mobile Connector: $300 on Tesla's shop, with a regular-outlet and a 14-50 adapter. He already charges on a Tesla mobile charger, so his 14-50 cost is mostly the electrician and outlet.",
+        "Max output: Wall Connector 48 A, 11.5 kW (60 A breaker). Mobile cord on a 14-50: 32 A, 7.7 kW (50 A breaker). Regular outlet: 12 A, 1.4 kW.",
+        "Model Y Premium RWD and AWD accept up to 11.5 kW. Standard RWD and base AWD top out at 7.7 kW, where both options charge the same (about 9.5 hours empty to full, EV Charger Index).",
+        "Level 2 installs typically run about $1,200 to $2,500. Xcel Colorado offers up to $500 back on a Level 2 charger or wiring."
+      ],
+      "body": "$635 for a Tesla Wall Connector. $300 for the mobile cord on a 14-50 outlet.\n\nOn my Model Y Premium, the Wall Connector can charge at up to 11.5 kW. The 14-50 tops out at 7.7 kW.\n\nI'm on Level 1 now. {what I'm leaning toward and why}\n\nWall Connector or 14-50 outlet?",
+      "framework_body": "My trim and what it can take: {XX}. What an electrician quoted or would quote me: {$XX}. Why I've stayed on Level 1 this long: {his line}. Wall Connector pros: {hardwired, Wi-Fi, faster on my car}. 14-50 pros: {cheaper, the cord goes on trips}.\n\nVerdict: {his line}.\n\nWall Connector or 14-50 outlet?",
+      "links": [
+        "https://evchargerindex.com/tesla-wall-connector-vs-mobile-connector/",
+        "https://shop.tesla.com/product/wall-connector",
+        "https://co.my.xcelenergy.com/s/residential/ev-charging/incentives/charger-wiring-rebate"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Two dollar figures up top, a speed fact owners argue over, sequel to a proven post, clean question.",
+      "pixel": "At the panel or outlet with the mobile cord in hand: I'm still on Level 1. The $635 Wall Connector is faster on my Model Y Premium than a 14-50. Here's what I'm leaning toward.",
+      "premium_target": "A verified Tesla creator posting a Wall Connector install or home charging setup; his line on whether 11.5 kW is worth the extra money.",
+      "math_flag": "None. Prices from Tesla's shop; 9.5 hours is EV Charger Index's figure.",
+      "status": "ready",
+      "checkedAt": "2026-12-17",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-2026-holiday-update",
+      "title": "The 2026 Holiday Update: the free stuff I'll actually use",
+      "topic": "EV / software update",
+      "angle": "Follow-up to his Dec 16 'Holiday Update is on the way' post. Once it lands on his car, show the free features that matter day to day. Post only after it's actually installed.",
+      "bullets": [
+        "Release 2026.44.25.7 (Not a Tesla App, Dec 16).",
+        "Rear and side camera view while driving (swipe down; can turn on automatically in Drive). 2024+ Model 3, new Model Y, Cybertruck.",
+        "XL text size, and font changes no longer need a screen restart. A good 55+ line.",
+        "FSD (Supervised) v15.1.2 on HW4 cars in North America: slows for speed cameras, home garage parking, full-screen map. He was on v15.0.3 waiting for 15.1.x (his Dec 15 reply).",
+        "Also: on-screen seat, steering and mirror controls; arrival times in local time across time zones. Keep the Grok features out of the body (not an AI page)."
+      ],
+      "body": "$0. The 2026 Holiday Update {landed on my Model Y}.\n\nRear and side cameras while driving. XL text. FSD v15.1.2 slows for speed cameras.\n\nThe one I'll use most: {my pick}. {photo of the screen}\n\nFirst thing you check after an update?",
+      "framework_body": "How long the install took: {XX}. First feature I tried: {XX}. The one my eyes appreciate: {XL text or not}. FSD 15.1.2 first drive: {a short local note}.\n\nVerdict: {his line}.\n\nFirst thing you check after an update?",
+      "links": [
+        "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model"
+      ],
+      "ocr": "OK",
+      "ocr_why": "The $0 opener is soft; his own screen photo and a real first-use detail are what carry it to Strong.",
+      "pixel": "Phone on the center screen, swiping down to the rear and side cameras: Free update last night. This is the one I'll actually use.",
+      "premium_target": "A verified Tesla account sharing the Holiday Update release notes; his one-line pick of the feature that matters.",
+      "math_flag": "None.",
+      "status": "ready",
+      "checkedAt": "2026-12-17",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-share-battery-for-credit",
+      "title": "$35 a month to let the utility use your home battery? (DEBATE)",
+      "topic": "Home battery / bills / debate",
+      "angle": "He's publicly shopping for a home battery (Powerwall vs Enphase) and already has Enphase solar. The new fork every battery shopper faces: sign up for a program that taps the battery for credits, or keep every kWh for your own house.",
+      "bullets": [
+        "Enphase and Vistra pilot in Texas (Electrek, Dec 3): TXU Battery Saver 60 pays a $35 monthly bill credit per qualifying battery, $2,100 over five years. Invitation-only for now; Enphase says it could expand to other competitive markets.",
+        "The plan keeps 20% of the battery's charge for the household. During an outage, none of it goes to the grid.",
+        "Battery: Enphase IQ Battery 10C, 10 kWh usable, 15-year warranty. Install price under the pilot not disclosed.",
+        "WBUR Here and Now (Dec 16): more than 100,000 California homeowners link batteries into the largest US virtual power plant.",
+        "Owner pushback: only 20% guaranteed for the house when the grid calls; check what's held back if a storm is coming."
+      ],
+      "body": "$35 a month. A Texas plan pays that in bill credits to tap your home battery when the grid's stretched. $2,100 over 5 years.\n\nI'm still shopping for a battery. {would I share mine, and why}\n\nWould you let your utility use your battery?",
+      "framework_body": "Which battery I'm leaning toward: {Powerwall or Enphase}. What I'd want kept for my house: {XX percent}. Whether $35 a month changes the math: {his take}.\n\nVerdict: {his line}.\n\nWould you let your utility use your battery?",
+      "links": [
+        "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
+        "https://www.wbur.org/hereandnow/2026/12/16/backyard-batteries-grid"
+      ],
+      "ocr": "OK",
+      "ocr_why": "Dollar opener and a real owner fork; Strong if he adds his Enphase app or a battery quote photo.",
+      "pixel": "Next to the meter or inverter: I'm shopping for a battery. Would I let the power company borrow it for 35 bucks a month? Here's where I land.",
+      "premium_target": "A verified Enphase, Tesla Energy, or home-energy account posting about virtual power plants; his line on how much he'd hold back for his own house.",
+      "math_flag": "None. $2,100 is the program's own five-year figure.",
+      "status": "ready",
+      "checkedAt": "2026-12-17",
+      "window": "Brian picks"
+    }
+  ]
+}
