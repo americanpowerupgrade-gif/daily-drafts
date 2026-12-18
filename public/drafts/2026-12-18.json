@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-18",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 (Rivian R2 Premium $51,990 vs Tesla Model Y $45,990): Strongest Premium reply and repost magnet today because real sticker prices and 2027 AWD delays give both Tesla and Rivian owners a concrete number to debate. Pair with your own Model Y photo.",
+    "D2 (63 extra miles from preheating on the plug at 19°F): Practical winter ownership save-bait for EV drivers in cold states. Pairs cleanly with a cold-morning dash photo and asks a habit question anyone can answer in one line."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Side-by-side debate: D1 (MAIN, Rivian R2 Premium vs Tesla Model Y). Grok Bot dip: NO today (keeping all 3 in Brian's EV/energy lane after all 3 Dec 17 EV/energy drafts went live and per his Dec 15 steer). Built from the 6:00 AM article pack. CoS Dec 18 pack not duplicated. 6:28 AM MT X rescan since 2133819563892494799 (midnight MT): zero new posts. Followers 546 (verified last known ~202, target ~500).",
+  "drafts": [
+    {
+      "id": "ready-rivian-r2-vs-tesla-model-y",
+      "title": "Rivian R2 Premium ($51,990) vs Tesla Model Y ($45,990) (MAIN, DEBATE)",
+      "topic": "EV / side-by-side debate",
+      "angle": "Rivian opened orders for a $51,990 rear-wheel-drive R2 Premium while pushing AWD to $54,990 in 2027, putting the R2 head-to-head with the Tesla Model Y on real sticker prices.",
+      "bullets": [
+        "Rivian started inviting reservation holders on Dec 15 to order the single-motor RWD R2 Premium at $51,990 ($53,485 with $1,495 destination), rated at 365 hp and up to 345 miles preliminary range (Rivian's overview page also showed 342 miles on Dec 16; not yet EPA-rated).",
+        "The dual-motor AWD R2 Premium moved from its earlier $53,990 target to $54,990 and slips to 2027 (330 mi EPA, 450 hp). The $44,990 R2 Standard is slated for spring 2027, and new buyers still join a waitlist.",
+        "Tesla Model Y starts at $39,990 (RWD), with Model Y Premium RWD at $45,990 and Premium AWD at $49,990, and every trim is orderable today. The $6,000 gap between R2 Premium RWD ($51,990) and Model Y Premium RWD ($45,990) is our own math.",
+        "Both Performance trims list at $57,990. In Car and Driver testing, the R2 carried more (10 carry-ons vs 7) and tows more (4,400 lb vs 3,500 lb), while the Model Y went farther at 75 mph (270 mi vs 260 mi)."
+      ],
+      "body": "$51,990 for a rear-drive Rivian R2 Premium, or $45,990 for a Model Y Premium you can order today. That $6,000 gap is before AWD pushes the R2 to $54,990 in 2027.\n\n{my take after owning a Model Y} {photo of my Model Y}\n\nWhich one gets your money?",
+      "framework_body": "$51,990 gets you a rear-drive @Rivian R2 Premium (345 miles estimated), and AWD now waits till 2027 at $54,990. A @Tesla Model Y Premium RWD is $45,990 ($6,000 less, our math) and you can order any trim today.\n\nAt $57,990, both Performance trims tie on sticker: R2 wins cargo and towing (4,400 lb vs 3,500 lb), Model Y won Car and Driver's 75 mph highway test (270 vs 260 miles).\n\n{what would make me switch or stay}\n\nIf you were buying this year, which one parks in your garage?",
+      "links": [
+        "https://octanedaily.com/news/rivian-r2-premium-rwd-orders-51990/",
+        "https://ev.guru/en-us/magazine/rivian-r2-vs-tesla-model-y/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, real Model Y vs R2 owner tension, easy to pair with his own Model Y photo, and naturally draws Premium EV-owner replies.",
+      "pixel": "20-second driveway clip next to your Model Y: Rivian just priced the rear-drive R2 Premium at $51,990, and AWD waits till 2027 at $54,990. I like what Rivian is building, {one thing I like about my Model Y}. Would you wait for the R2 or buy the Y today?",
+      "premium_target": "@Rivian or @rivianupdates threads covering the $51,990 R2 Premium RWD invite rollout (optional in-lane reply; standalone post is the priority for counted views).",
+      "math_flag": "The $6,000 gap ($51,990 R2 Premium RWD vs $45,990 Model Y Premium RWD) is our own math. All trim prices, range figures, and Car and Driver numbers are from the linked sources.",
+      "status": "ready",
+      "checkedAt": "2026-12-18",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-preheat-plugged-in-63-miles-winter",
+      "title": "Preheating while plugged in saves 63 miles on a Model Y at 19°F",
+      "topic": "EV / winter ownership",
+      "angle": "Cold mornings hit short EV trips hardest, and new Green NCAP lab testing across 21 EVs puts a crisp number on a simple habit: preheating on the plug saved 63 miles of range on a Model Y at 19°F.",
+      "bullets": [
+        "Green NCAP compiled two years of lab tests across 21 EVs on a 14.3-mile mixed commute at 73°F vs 19°F (-7°C), comparing cold starts against preheating while plugged in.",
+        "A Tesla Model Y dropped from 299 miles (73°F) to 144 miles on cold starts at 19°F, then climbed back to 207 miles when preheated on the plug, a 63-mile gain.",
+        "A Mercedes EQE 350+ jumped from 157 miles cold to 245 miles preheated (+88 miles), and a Mercedes CLA 250+ went from 235 to 301 miles (+66 miles). Models without a heat pump or battery thermal control barely benefited (Dacia Spring gained 3 miles).",
+        "You still pay for the wall power used to warm the cabin, so it is a range-preservation and comfort habit rather than free energy. Green NCAP recommends 15 to 20 minutes on the plug before departure, plus heated seats and wheel."
+      ],
+      "body": "63 extra miles of winter range just from warming the car up while it's still plugged in.\n\nAt 19°F, Green NCAP saw a Model Y jump from 144 miles cold to 207 miles preheated.\n\n{what I saw on my dash at XX°F} {photo of my dash}\n\nDo you preheat on the plug or just drive?",
+      "framework_body": "Cold mornings hit EV range hard on short trips because the car burns its biggest burst of power warming the cabin and battery.\n\nGreen NCAP tested 21 EVs at 19°F on a 14.3-mile commute: a Model Y dropped from 299 miles to 144 miles cold, then jumped back to 207 miles (+63 miles) when preheated 15 to 20 minutes while plugged in. You still pay for the wall electricity, but you save your battery for the road and step into a warm, defrosted car.\n\n{what I do on freezing mornings}\n\nWhat's your winter preheat habit?",
+      "links": [
+        "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Practical winter number (63 miles at 19°F), pairs naturally with his own cold-morning dash photo, and pulls saves and replies from EV owners.",
+      "pixel": "20-second clip showing a frosted windshield or the app preheat screen: It's {XX}°F this morning. Green NCAP tested 21 EVs at 19°F and found preheating on the plug saved 63 miles of winter range on a Model Y. Here's what I do before I pull out.",
+      "premium_target": "@InsideEVs or a verified Tesla owner posting winter range loss tips; add one plain line about preheating on the plug.",
+      "math_flag": "None. All range figures and the 63-mile gain (144 to 207 miles) come directly from the Green NCAP / InsideEVs report.",
+      "status": "ready",
+      "checkedAt": "2026-12-18",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-wawa-300-sites-ionna-canopy",
+      "title": "Wawa hits 300 EV charging stores and opens its 2nd IONNA canopy",
+      "topic": "EV / public charging experience",
+      "angle": "Fast charging is finally starting to look like a real travel stop instead of a dark lot behind a strip mall, as Wawa crosses 300 charging stores and opens its second IONNA lighted canopy.",
+      "bullets": [
+        "Wawa now offers EV fast charging at more than 300 stores (roughly 1 in 4 of its ~1,200 locations), totaling over 2,900 DC fast-charging stalls.",
+        "Wawa has logged more than 32 million EV charging sessions since starting in 2017, partnering with Tesla Supercharger, Electrify America, Wawa-branded stations, and IONNA.",
+        "On Dec 16-17, Wawa and IONNA opened their second co-branded lighted canopy station in Chadds Ford, PA, with 10 connectors (6 CCS, 4 NACS) at speeds up to 400 kW.",
+        "Canopies, bright lighting, clean restrooms, and real food are the exact amenities everyday drivers say are missing at older fast chargers."
+      ],
+      "body": "1 in 4 Wawa stores now has EV fast charging: over 300 sites and 2,900 stalls.\n\nWawa and @ionnaofficial just opened their second lighted canopy with 400 kW NACS and CCS plugs.\n\n{my favorite fast-charging stop} {photo of a charger}\n\nWhat makes a charging stop worth picking?",
+      "framework_body": "Ever seen a gas pump without a roof over it?\n\nWawa just crossed 300 EV charging stores (about 1 in 4 of its locations), with 2,900+ stalls and 32 million sessions logged since 2017. This week Wawa and @ionnaofficial opened their second lighted canopy site with 10 plugs (NACS and CCS) up to 400 kW, plus real food and clean restrooms inside.\n\n{what matters most to me at a public charger}\n\nWhen you pick a fast charger on a drive, do you care more about cents per kWh or a canopy and clean restrooms?",
+      "links": [
+        "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
+        "https://insideevs.com/news/819136/ionna-ev-wawa-new-station/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Crisp stat opener (1 in 4 stores, 300 sites), easy @ionnaofficial brand tag, and a relatable trade-off question (lowest kWh price vs canopy and restrooms).",
+      "pixel": "15-second clip at your next public charge stop: Wawa just hit 300 charging stores and opened its second IONNA canopy. Canopies, lights, and clean restrooms should be the bare minimum. What's the best charging stop you've used?",
+      "premium_target": "@ionnaofficial or @ElectrekCo post on the Wawa + IONNA Chadds Ford canopy.",
+      "math_flag": "None. Store count (300+, roughly 1 in 4 of ~1,200), 2,900+ stalls, 32M sessions, and 10 plugs / 400 kW are all from the Electrek and InsideEVs reports.",
+      "status": "ready",
+      "checkedAt": "2026-12-18",
+      "window": "Brian picks"
+    }
+  ]
+}
