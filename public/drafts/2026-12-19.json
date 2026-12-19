@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "label": "FRAMEWORK drafts (rewrite-before-post). Draft-only; you post it yourself.",
+  "growth_bets": [
+    "D1 (EV vs gas maintenance, $428/yr less on a sedan and $297 on a compact SUV, tires included): Hits the #1 pocketbook pushback from 35 to 54 US drivers ('do EV tires wipe out the oil-change savings?') with AAA's class-by-class table. Easy for both EV owners and gas skeptics to reply with their own tire and service bills, driving Premium replies and bookmarks.",
+    "D2 (Tesla Powerwall 3 $13,000 to $16,500 vs Enphase IQ Battery 10C + 5P $20,500 to $26,500): Ties directly into your own 24-panel Enphase solar roof and active home-battery decision. Solar and Tesla owners love debating one-app ecosystem plus a 15-year warranty vs lower upfront cost per kWh."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Side-by-side debates: D1 (MAIN, EV vs gas maintenance, tires included) and D2 (Powerwall 3 vs Enphase IQ Battery 10C + 5P). Grok Bot dip: NO today (keeping all 3 in Brian's EV/energy lane per his Dec 15 steer). Built from the 6:00 AM article pack. CoS Dec 19 pack not duplicated. 6:33 AM MT X rescan since 2134183198548754560 (12:05 AM MT): 1 reply only (2134280539666362395 on the R2 vs Model Y thread), zero new originals. Followers 555 (up from 546 yesterday; verified last known ~202, target ~500).",
+  "drafts": [
+    {
+      "id": "ready-ev-vs-gas-maintenance-aaa-tires",
+      "title": "EV vs gas maintenance: $428/yr less on a sedan, $297 on a compact SUV, tires included (MAIN, DEBATE)",
+      "topic": "EV / side-by-side debate",
+      "angle": "Every EV conversation hits the same pushback: 'No oil changes, sure, but don't tires wipe out the savings?' AAA's latest maintenance breakdown puts real yearly dollar numbers on it across four vehicle classes, with a set of replacement tires already baked in.",
+      "bullets": [
+        "AAA's Your Driving Costs 2025 study (covered Dec 5, 2026) puts EV maintenance, repair, and tires at 10.07 cents/mile vs 11.04 cents/mile for the all-vehicle average and 9.75 cents/mile for hybrids.",
+        "Annual maintenance, repair, and tires at 15,000 miles/year: medium sedan EV $1,358 vs gas $1,786 ($428/yr less, or $2,140 over 5 years); compact SUV EV $1,449 vs gas $1,746 ($297/yr less); medium SUV EV $1,632 vs gas $1,769 ($137/yr less); pickup EV $1,685 vs gas $1,703 ($18/yr less, with hybrid pickups lowest at $1,545).",
+        "AAA's total already includes routine service, wear-and-tear repairs, an extended warranty, and one set of replacement tires over 5 years / 75,000 miles.",
+        "Over a 200,000-mile life, Consumer Reports' owner survey found EVs roughly half as expensive to maintain ($4,600 vs $9,200).",
+        "Math check: all dollar figures above come directly from the cited AAA and Consumer Reports summaries; none are our own math."
+      ],
+      "body": "$428 a year less on an EV sedan than gas in AAA's study ($1,358 vs $1,786, tires included). Compact SUVs save $297 a year, pickups just $18.\n\n{what I have spent on my Model Y so far} {photo of my Model Y tires}\n\nDo tires eat your EV savings?",
+      "framework_body": "$428 a year less on an EV sedan than gas in AAA's maintenance study ($1,358 vs $1,786 at 15,000 miles a year), and that already includes a set of replacement tires.\n\nCompact SUVs save $297 a year ($1,449 vs $1,746), midsize SUVs save $137, and pickups are basically a wash at $18 (hybrid pickups actually win at $1,545).\n\n{what I have actually paid on my Model Y for tires, wipers, and service} For folks watching the household budget, real numbers beat hype on both sides.\n\nHow have your EV tire and repair bills stacked up against your last gas car?",
+      "links": [
+        "https://carcostbrief.com/fuel-hybrid-math/ev-maintenance-cost-vs-gas/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, class-by-class debate both EV and gas drivers reply to, and an easy first-hand Model Y tire and service fill-in.",
+      "pixel": "15 to 30s driveway clip next to a Model Y front tire: tell folks how many miles are on your set, what you have actually spent on maintenance so far, and ask whether EV tires have wiped out their oil-change savings.",
+      "premium_target": "Verified EV or auto-ownership accounts debating EV tire wear vs gas oil changes and brakes (numbers-first, no rage bait).",
+      "math_flag": "None. All annual costs, per-mile rates, and 5-year / 200,000-mile totals come directly from the linked AAA and Consumer Reports summaries.",
+      "status": "ready",
+      "checkedAt": "2026-12-19",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-powerwall-3-vs-enphase-10c-5p",
+      "title": "Tesla Powerwall 3 ($13,000 to $16,500) vs Enphase IQ Battery 10C + 5P ($20,500 to $26,500) (DEBATE)",
+      "topic": "Solar & home battery / side-by-side debate",
+      "angle": "If you already have Enphase solar on your roof and want a home battery, you hit the classic wallet-vs-ecosystem fight: pay less per kWh for an AC-coupled Powerwall 3, or pay more to stay in one Enphase app with a 15-year warranty.",
+      "bullets": [
+        "Tesla Powerwall 3: 13.5 kWh usable, 11.5 kW continuous output, 185 A motor-start rating, 10-year warranty (requires reliable internet for full warranty). Installer pricing cited Dec 2, 2026: $13,000 to $16,500 installed (~$960 to $1,220 per usable kWh in CA installer pricing; Solar.com's marketplace puts standalone retrofit installs around $17,500 before incentives).",
+        "Enphase IQ Battery 10C + 5P (needed to match Powerwall 3's storage with 15 kWh modular): ~$20,500 to $26,500 installed, 15-year / 6,000-cycle warranty (to 60% capacity), keeps solar and battery in one app with a power control system that can help avoid a main panel upgrade.",
+        "Math check (our own math): comparing the CA installer's $13,000 to $16,500 Powerwall 3 range against $20,500 to $26,500 for Enphase 10C + 5P is a $7,500 to $10,000 upfront gap (our math).",
+        "Installers can AC-couple a Powerwall 3 to an existing Enphase microinverter array, so Enphase solar owners are not locked out of Tesla storage."
+      ],
+      "body": "$13,000 to $16,500 installed for a 13.5 kWh Powerwall 3 (10-yr warranty), or $20,500 to $26,500 for an Enphase 10C plus 5P (15-yr warranty) to match it. I already have Enphase solar and no battery yet.\n\n{photo of my Enphase panels}\n\nSame app or cheaper Powerwall?",
+      "framework_body": "$13,000 to $16,500 installed for a 13.5 kWh @Tesla Powerwall 3 (10-year warranty, 11.5 kW output), or $20,500 to $26,500 to match that storage with an @Enphase IQ Battery 10C plus 5P (15-year warranty, one app).\n\nThat is a $7,500 to $10,000 upfront gap (our math). Installers can AC-couple a Powerwall 3 to existing Enphase microinverters, so you are not locked in.\n\nI already have Enphase solar on my roof and no battery yet. {what matters more to me on backup power and electric bills}\n\nIf you have Enphase panels, did you stay all-Enphase or add a Powerwall?",
+      "links": [
+        "https://nrgcleanpower.com/learning-center/tesla-powerwall-vs-enphase-battery/",
+        "https://www.solar.com/learn/tesla-powerwall/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Real personal stake with your 24-panel Enphase roof, sharp upfront price gap vs 15-year warranty, and pulls replies from both solar and Tesla owners.",
+      "pixel": "15 to 30s clip showing your Enphase app or solar panels on the roof: explain why you are weighing Powerwall 3 upfront savings against staying in one Enphase app with a 15-year warranty, and ask owners what they picked.",
+      "premium_target": "Verified solar/battery installers or homeowners posting home battery quotes or Enphase-plus-Powerwall setups.",
+      "math_flag": "The $7,500 to $10,000 upfront gap ($13,000 to $16,500 Powerwall 3 vs $20,500 to $26,500 Enphase 10C + 5P) is our own math. All hardware specs, warranties, and installed price ranges come from the linked sources.",
+      "status": "ready",
+      "checkedAt": "2026-12-19",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-ionna-2000-stalls-39-cents-kwh",
+      "title": "IONNA doubles to 2,000+ DC fast-charging stalls ($0.39/kWh avg vs $0.56 industry avg)",
+      "topic": "EV / public charging costs",
+      "angle": "Public fast-charging competition is finally showing up in the price per kWh, and IONNA just doubled from 1,000 to 2,000+ stalls in under 9 months while averaging 17 cents/kWh below the industry average.",
+      "bullets": [
+        "As of Dec 17, 2026 (reported Dec 18), IONNA operates 2,000+ DC fast-charging stalls across 240+ US sites, doubling from 1,000 stalls in late March 2026.",
+        "IONNA is now the 7th-largest US DC fast-charging network by port count (~8.3 stalls per site); about 36% of stalls (725) have NACS (SAE J3400) connectors, and Tesla drivers can charge there.",
+        "Price gap: DCFC Tracker puts IONNA's average price at $0.39/kWh vs the $0.56/kWh industry average (Paren puts the industry average at $0.54/kWh).",
+        "Math check (our own math): at $0.15 to $0.17/kWh less than the industry average, a 60 kWh road-trip fill saves roughly $9 to $10 per stop (our math).",
+        "IONNA also ranked #1 in J.D. Power's 2026 EVX charging study and is rolling out automaker discounts (such as up to 25% off / Plug & Charge for Stellantis EVs)."
+      ],
+      "body": "$0.39/kWh average at @ionnaofficial vs $0.56/kWh industry avg (DCFC Tracker). IONNA just hit 2,000 stalls across 240+ US sites, doubling in under 9 months.\n\n{what I paid at my last stop} {photo at a charger}\n\nDo you shop by kWh price yet?",
+      "framework_body": "$0.39/kWh average at @ionnaofficial vs $0.56/kWh across the US fast-charging industry (DCFC Tracker). On a 60 kWh fill, that 17-cent gap is about $10 saved per stop (our math).\n\nIONNA just crossed 2,000 DC fast-charging stalls across 240+ US sites, doubling in under 9 months to become the 7th-largest network in the country, with 36% of stalls already running NACS plugs.\n\n{my experience plugging in at IONNA vs Supercharger}\n\nDo you check the price per kWh before you pull in, or stick with whatever your car routes to?",
+      "links": [
+        "https://evchargingstations.com/chargingnews/ionna-2000-dc-fast-charging/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on $0.39/kWh, fresh Dec 18 milestone, tags @ionnaofficial, and ties cleanly into your own charging receipts.",
+      "pixel": "Skip unless you stop at a public charger this weekend; if you do, a 15-second clip showing the kWh price on screen vs what the stop cost works great.",
+      "premium_target": "@ionnaofficial or verified EV road-trip accounts sharing the 2,000-stall milestone.",
+      "math_flag": "Roughly $9 to $10 saved on a 60 kWh fill ($0.15 to $0.17/kWh below the $0.54 to $0.56/kWh industry average) is our own math. Stall counts, site counts, NACS share, and average kWh prices come directly from the linked source.",
+      "status": "ready",
+      "checkedAt": "2026-12-19",
+      "window": "Brian picks"
+    }
+  ]
+}
