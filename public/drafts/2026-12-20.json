@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "label": "Sun Dec 20, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (DC fast charging vs home AC battery wear, 1.5% vs 3.0% a year across 22,700+ EVs): Hits the biggest myth keeping 35 to 54 US men on the fence about EVs with clean side-by-side numbers and an easy Model Y home-charger photo. High bookmark and reply potential from both EV owners and skeptics.",
+    "D2 (Daytime solar EV charging vs overnight off-peak grid charging, $0 vs $975 vs $1,340 a year): Ties straight into your 9.6 kW Enphase solar roof and Model Y with no home battery, giving solar-and-EV households concrete dollar math to check against their own utility rules."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Side-by-side debates: D1 (MAIN, DC fast charging vs home AC battery wear) and D2 (daytime solar vs overnight off-peak charging). Grok Bot dip: NO today (all 3 in Brian's EV/energy lane per his Dec 15 steer). Built from the 6:00 AM article pack. CoS Dec 20 pack not duplicated. 6:29 AM MT X rescan: followers 558 (up from 555 yesterday; verified last known ~202, target ~500), newest post 2134495271036027078 (reply), zero new originals since the 5:58 AM pack rescan.",
+  "drafts": [
+    {
+      "id": "ready-dc-fast-vs-home-ac-geotab-2026",
+      "title": "DC fast charging vs home AC charging: 1.5% vs 3.0% battery wear a year across 22,700+ EVs (MAIN, DEBATE)",
+      "topic": "EV / side-by-side debate",
+      "angle": "Every EV owner and skeptic eventually fights over the same question: does DC fast charging ruin your battery, and do you really need to baby it between 20% and 80%? Geotab's 2026 telematics study across 22,700+ EVs puts real numbers on both sides.",
+      "bullets": [
+        "Geotab analyzed real-world battery health across 22,700+ EVs covering 21 makes and models in the U.S., Canada, and Europe.",
+        "Average battery degradation across the fleet is 2.3% per year, leaving an average 81.6% battery capacity after 8 years.",
+        "Charging power is the biggest factor: EVs relying heavily on 100+ kW DC fast charging averaged 3.0% wear per year, double the 1.5% per year seen on EVs charged mostly on AC / lower-power home chargers.",
+        "Hot climates added about 0.4% per year of wear compared to mild climates.",
+        "Geotab also found charging to 100% and driving had minimal impact on long-term health; wear spiked only when cars sat at extreme charge levels for more than 80% of their total time."
+      ],
+      "body": "1.5% vs 3.0% a year. Geotab tracked 22,700+ EVs and found heavy DC fast charging doubles battery wear vs home AC, yet the average EV still keeps 81.6% health at 8 years.\n\n{my home vs road trip charging split} {photo of my charger}\n\nDo you worry about fast charging?",
+      "framework_body": "1.5% vs 3.0% a year. People love to argue that fast charging kills an EV battery, so Geotab pulled real data from 22,700+ EVs across 21 models.\n\nHeavy 100+ kW DC fast charging averaged 3.0% battery wear a year, double the 1.5% a year for mostly home AC charging. Even with that gap, the overall average was 2.3% a year, leaving 81.6% battery health after 8 years.\n\nCharging to 100% before a drive barely mattered unless the car sat at extremes over 80% of the time. {my home charging vs road trip fast charging routine}\n\nHow much of your charging is at home vs on fast chargers?",
+      "links": [
+        "https://www.freightwaves.com/news/ev-battery-degradation-geotab-study-2026",
+        "https://electricautonomy.ca/ev-supply-chain/batteries/2026-01-13/latest-geotab-study-finds-ev-batteries-lose-just-2-3-life-per-year/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Crisp side-by-side number opener (1.5% vs 3.0%), 22,700-EV dataset, and an easy first-hand home mobile charger photo plus road-trip split.",
+      "pixel": "Stand next to your Model Y plugged into your home mobile charger (25 seconds): tell folks Geotab tracked 22,700 EVs, heavy fast charging is 3% wear a year vs 1.5% at home, the average battery still keeps over 81% at 8 years, and share how you split home vs Superchargers.",
+      "premium_target": "Verified EV owners and skeptics debating battery replacement fear or 20 to 80% charging rules (such as @SawyerMerritt or @WholeMarsBlog battery-health threads), adding your real home-vs-Supercharger split.",
+      "math_flag": "None. All percentages and fleet counts come directly from the cited Geotab study summaries.",
+      "status": "ready",
+      "checkedAt": "2026-12-20",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-daytime-solar-vs-overnight-ev-charging",
+      "title": "Daytime solar EV charging vs overnight off-peak grid charging: $0 vs $975 vs $1,340 a year (DEBATE)",
+      "topic": "Solar + EV / side-by-side debate",
+      "angle": "If you have rooftop solar and an EV with no home battery, when you plug in can swing your yearly charging bill by over $1,000. VoltSolar ran the numbers on a Model Y Long Range driving 35 miles a day, turning the usual midnight-charging advice upside down in net-billing states.",
+      "bullets": [
+        "VoltSolar modeled a Tesla Model Y Long Range (29 kWh per 100 miles, 35 miles/day, about 10.2 kWh/day) with rooftop solar and no home battery under California's PG&E NEM 3.0 / E-ELEC rates.",
+        "Exported midday solar earns only about 3.9 cents/kWh, while evening peak (4 to 9 PM) averages 40 cents/kWh (55 cents summer, 32 cents winter) and after-midnight off-peak averages 30 cents/kWh.",
+        "Yearly net charging cost: $0/year charging midday straight from your own panels, about $975/year waiting until after midnight (off-peak), and about $1,340/year plugging in during the 4 to 9 PM evening peak.",
+        "Even without daytime charging, setting a free after-midnight schedule saves about $360/year over evening peak.",
+        "National split: under full 1:1 net metering, day and night charging cost about the same; as more states and utilities shift to net billing (low export credits), midday solar charging wins big."
+      ],
+      "body": "$0 vs $975 vs $1,340 a year for the same Model Y with rooftop solar. Under net billing, midday solar beats midnight off-peak by $975 and evening peak by $1,340.\n\n{my solar and utility setup} {photo of my Model Y charging}\n\nDo you charge by day or night?",
+      "framework_body": "$0 vs $975 vs $1,340 a year for the exact same Model Y. If you have rooftop solar and an EV without a home battery, the time you plug in can swing your bill by over $1,000 a year.\n\nVoltSolar modeled a Model Y driving 35 miles a day under net-billing rates (where exported solar earns about 4 cents/kWh): midday charging straight from your panels costs $0/yr, waiting until after midnight costs about $975/yr, and plugging in from 4 to 9 PM costs about $1,340/yr.\n\nUnder full 1:1 net metering day and night are basically a wash, but more utilities are moving away from 1:1. {how my Enphase solar and utility billing work at my house}\n\nDo you plug in while the sun is out or overnight?",
+      "links": [
+        "https://ev-voltsolar.com/guides/ev-charging-day-vs-night-cost"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Triple dollar-figure opener ($0 vs $975 vs $1,340) hits the household pocketbook immediately and ties directly into Brian's Enphase solar roof + Model Y without a battery.",
+      "pixel": "Quick 20-second clip in the driveway with the sun up and the Model Y plugged in: explain how solar-plus-EV owners without a home battery can see a $1,000-a-year swing depending on net metering rules, and show how you handle yours.",
+      "premium_target": "Solar + EV homeowner threads debating net metering changes or time-of-use EV charging schedules (tag @Tesla or @Enphase if you show your own setup).",
+      "math_flag": "None. All yearly costs, kWh rates, and daily usage figures come directly from the cited VoltSolar analysis.",
+      "status": "ready",
+      "checkedAt": "2026-12-20",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-tesla-2026-passport-app-recap",
+      "title": "$0 Tesla app update: 2026 Passport shows your real year of FSD miles, Superchargers, and MWh charged",
+      "topic": "EV ownership / first-hand Model Y",
+      "angle": "Tesla just rolled out 2026 Passport in the Tesla app (v4.63.5), a year-in-review recap of your actual driving, FSD miles, Supercharger stops, and total energy charged. Sharing your own real Model Y numbers turns a free software update into a high-reply owner thread.",
+      "bullets": [
+        "Tesla's 2026 Passport launched inside the Tesla app (version 4.63.5) as a Spotify Wrapped style recap for owners.",
+        "It tracks total FSD miles, longest single FSD streak, total Supercharger stops, unique stations visited, and total MWh charged across the year.",
+        "New for 2026: side-by-side comparison cards so two owners can compare their year-end driving and charging stats directly.",
+        "No extra subscription required beyond the $0 app update, giving everyday owners a clean look at what their EV actually did all year."
+      ],
+      "body": "$0 Tesla app update just dropped 2026 Passport, like Spotify Wrapped for your car. It tracks FSD miles, Supercharger stops, and MWh charged.\n\n{my 2026 FSD and charging stats} {screenshot of my 2026 Passport}\n\nWhat was your biggest number this year?",
+      "framework_body": "$0 Tesla app update just dropped 2026 Passport (version 4.63.5), basically Spotify Wrapped for your car.\n\nIt pulls your FSD miles, longest FSD streak, Supercharger stops, unique stations, and total MWh charged for the year, and now lets you compare side by side with another owner.\n\n{my real 2026 Passport numbers from my Model Y} Seeing the whole year of charging and FSD on one screen makes the ownership math real fast.\n\nIf you checked yours, what stat surprised you most?",
+      "links": [
+        "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "First-person Model Y screenshot plus real owner numbers is Brian's highest-performing format and invites verified Tesla owners to drop their own Passport screenshots in replies.",
+      "pixel": "Screen-record or hold up your phone showing your 2026 Passport slides (15 to 25 seconds): walk through what your Model Y actually did this year on charging and FSD.",
+      "premium_target": "@Tesla or @BLKMDL3 2026 Passport comparison posts, sharing your own Model Y numbers and asking others what their highest stat was.",
+      "math_flag": "None. All app details come directly from the cited Not a Tesla App report.",
+      "status": "ready",
+      "checkedAt": "2026-12-20",
+      "window": "Brian picks"
+    }
+  ]
+}
