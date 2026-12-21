@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-21",
+  "label": "Mon Dec 21, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (Home charging $4.82 vs public fast charging $14.31 per 100 miles): Sharp dollar contrast right at the top that hits the #1 question EV-curious 35 to 54 US men ask, while pulling real replies from owners sharing their home charging split.",
+    "D2 (Winter Solstice heat pump debate, 81% vs 71% range at 32F across 14M trips): Timely Dec 21 first-day-of-winter hook backed by Geotab and Recurrent fleet data; last night's Geotab battery post hit 6,120 impressions, showing this audience rewards fleet-data EV debates."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy. Side-by-side debates: all 3 (D1 MAIN home vs public charging cost, D2 Winter Solstice heat pump range, D3 EV truck sticker prices). Grok Bot dip: NO today (all 3 in Brian's EV/energy lane per his Dec 15 steer; he also posted an AI video comparison last night). Built from the 6:00 AM article pack. CoS Dec 21 pack checked and not duplicated. 6:28 AM MT X rescan: followers 561 (up from 558 yesterday; verified last known ~202, target ~500), newest original 2134891615982686320 (FSD v15.1.3 download), zero new originals since the 5:54 AM pack rescan.",
+  "drafts": [
+    {
+      "id": "ready-home-vs-public-charging-cost-2026",
+      "title": "Home charging ($4.82 per 100 miles) vs public fast charging ($14.31) (MAIN, DEBATE)",
+      "topic": "EV / side-by-side debate",
+      "angle": "EV owners and skeptics keep arguing over whether an EV only saves money if you can plug in at home. Putting the national Model Y cost for 100 miles side by side with public fast charging and gas lets Brian add his own home charging split.",
+      "bullets": [
+        "Kilowatt & Mile (updated Dec 10, 2026): at the U.S. average home electricity rate of 18.19 cents/kWh, a Tesla Model Y costs about $4.82 per 100 miles.",
+        "At public fast chargers, which averaged 54 cents/kWh in Q3 2026, the same 100 miles in a Model Y costs about $14.31.",
+        "Same guide: a gas car at $3.64 a gallon and 25.6 mpg costs about $14.23 per 100 miles, almost matching public fast charging.",
+        "Tesla Supercharger averages in Q3 2026 were 56.9 cents/kWh for non-members and 39.6 cents/kWh for members.",
+        "Keep the focus on charging cost per 100 miles, not Level 1 vs Level 2 (live Dec 10) or battery wear (live last night)."
+      ],
+      "body": "$4.82 vs $14.31. That's what 100 miles costs in a Model Y charged at home vs a public fast charger at national averages. Gas is about $14.23. My split is {my home charging share}. {photo of my home plug}\n\nDoes an EV only pay off if you can plug in at home?",
+      "framework_body": "$4.82 vs $14.31 for 100 miles in a Model Y. That is the gap between charging at home at the national average rate (18.19 cents/kWh) and using public fast chargers (54 cents/kWh average).\n\nA typical gas car comes out to about $14.23 for the same 100 miles, so if you rely on public fast chargers for everything, you are paying close to gas prices. Even Supercharger averages ran 39.6 cents/kWh for members and 56.9 cents/kWh for non-members in Q3 2026.\n\nMy split is {my home charging share}. {photo of my home plug}\n\nDoes an EV only pay off if you can plug in at home?",
+      "links": [
+        "https://kilowattandmile.com/guides/ev-charging-cost-at-home/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a sharp dollar contrast ($4.82 vs $14.31), hits a real ownership tradeoff, and ends with a question owners love answering from their own plug.",
+      "pixel": "Short 20-second clip at the home plug: 'This is the cheap side of EV charging. Home runs under five bucks per 100 miles at national averages, while public fast chargers run right next to gas.'",
+      "premium_target": "Verified EV owners posting what they pay per kWh at home vs a fast charger, adding Brian's own home charging share and cost.",
+      "math_flag": "None. All dollar figures ($4.82, $14.31, $14.23) and kWh averages come directly from the cited Kilowatt & Mile guide.",
+      "status": "ready",
+      "checkedAt": "2026-12-21",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-heat-pump-vs-resistive-winter-2026",
+      "title": "Heat pump vs non-heat-pump EVs in freezing weather: 81% vs 71% range at 32F (DEBATE)",
+      "topic": "EV / side-by-side debate",
+      "angle": "Today is Monday, Dec 21, the first day of winter. Put real 2026 fleet data on the classic cold-weather EV buyer debate: is a factory heat pump a must-have if you live where it freezes?",
+      "bullets": [
+        "Geotab's Dec 16, 2026 analysis of ~14 million real-world trips across 116 passenger EV models found EVs with factory heat pumps kept about 81% of mild-weather range at 32F vs about 71% without them.",
+        "Across all 116 models, an EV getting 100 miles in mild weather (~70F sweet spot) averaged about 74 miles at 32F and about 60 miles at 10F.",
+        "Recurrent's Nov 25, 2026 winter study of 59,000+ U.S. EVs (43 models) found EVs average 78% of ideal range at 32F and 69% at 20F, with heat pumps adding up to 8% range at 32F.",
+        "Caveat from Geotab: the heat-pump and non-heat-pump groups include different models, so 81% vs 71% is a real-world pattern rather than controlled proof the heat pump alone caused all 10 points.",
+        "Geotab also noted that in 91F summer heat, heat-pump EVs kept 91% vs 97% for non-heat-pump models across those different model groups."
+      ],
+      "body": "81% vs 71% range at 32F. First day of winter, so here is a real EV debate. Geotab's 14M-trip study shows heat pump EVs beat non-heat-pump models by 10 points in freezing temps. My {EV model} gets {my winter range} in the cold. Is a heat pump a must-have where you live?",
+      "framework_body": "81% vs 71% range at 32F. First day of winter, so let's look at real cold-weather EV data instead of guesses.\n\nGeotab analyzed 14 million real-world trips across 116 EV models: at 32F, cars with a factory heat pump kept 81% of their mild-weather range vs 71% without one. Across all models, 100 mild-weather miles dropped to about 74 miles at 32F and 60 miles at 10F. Recurrent's 59,000-car U.S. study puts the overall average at 78% at 32F and 69% at 20F.\n\nMy {EV model} drops to {my winter range} on cold mornings in {my area}.\n\nWould you buy an EV without a heat pump if you live where it freezes?",
+      "links": [
+        "https://www.geotab.com/blog/ev-heat-pump-range-efficiency/",
+        "https://www.recurrentauto.com/research/winter-ev-range-loss"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Timely Winter Solstice hook, crisp 81% vs 71% fleet-data opener (14M trips + 59K cars), and Geotab's battery post last night (6,120 impressions) proved this audience loves fleet-data EV debates.",
+      "pixel": "20-second clip sitting in the Model Y on a cold morning showing the dash outside temp and energy screen: 'First day of winter, and here is what cold weather actually does to my range.'",
+      "premium_target": "Verified EV review or winter range test accounts (@Out_of_Spec, @RecurrentAuto, @InsideEVs) posting cold-weather range numbers this week.",
+      "math_flag": "Our simple subtraction: 10 points (81% minus 71%). All percentages and fleet counts come directly from Geotab and Recurrent.",
+      "status": "ready",
+      "checkedAt": "2026-12-21",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-ev-truck-prices-silverado-r1t-cyberbeast-2026",
+      "title": "EV truck sticker debate: Silverado EV $52,800 vs Rivian R1T $79,990 vs Cyberbeast $114,990 (DEBATE)",
+      "topic": "EV / side-by-side debate",
+      "angle": "Three real late-2026 sticker prices lined up side by side, one buyer question: if you had to pick one EV truck this year, which one gets your money and why?",
+      "bullets": [
+        "Electric Vehicles HQ (checked Dec 2, 2026): 2026 Chevy Silverado EV Work Truck (standard range) starts at $52,800 before $2,595 destination, with 286 EPA miles.",
+        "Same comparison: Rivian R1T Dual Premium starts at $79,990, and Tesla Cybertruck Cyberbeast is $114,990.",
+        "Learn My EV (Dec 15, 2026): on Tesla's U.S. configurator, only the $114,990 Cyberbeast could be ordered, while Dual Motor ($82,490) and Premium AWD ($97,490) were listed but not selectable.",
+        "Keep Brian's pick neutral with a {which EV truck} fill-in rather than claiming he is shopping for a truck.",
+        "Distinct from last night's sub-$32K Bolt vs Leaf compact EV comparison."
+      ],
+      "body": "$52,800 for a Silverado EV work truck. $79,990 for a Rivian R1T. $114,990 for the only Cybertruck you can order now. My pick would be {which EV truck}. If you had to buy one this year, which one and why?",
+      "framework_body": "$52,800 for a 2026 Chevy Silverado EV work truck (286 miles EPA). $79,990 for a Rivian R1T Dual Premium. $114,990 for the Cyberbeast, the only Cybertruck Tesla lets you order on its U.S. configurator right now.\n\nAll three prices are before destination and fees. My pick would be {which EV truck}, because {why}.\n\nIf you had to buy one EV truck this year, which one gets your money and why?",
+      "links": [
+        "https://www.electricvehicleshq.com/blog/electric-truck-price-towing-capacity-2026",
+        "https://www.learnmyev.com/post/tesla-cybertruck-jd-power-2026-rating-89-beats-ford-f-150"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Three crisp dollar figures up top, classic EV truck buyer fight, short and punchy, ends on a direct question.",
+      "pixel": "Standing by the Model Y (20 seconds): 'If the next vehicle is a truck, these are the three real prices I would line up right now.'",
+      "premium_target": "Verified Rivian, Chevy, or Cybertruck owners posting truck pricing or specs, quoting with the three-price comparison (no bare one-liner).",
+      "math_flag": "None. All three prices and EPA range come directly from Electric Vehicles HQ and Learn My EV.",
+      "status": "ready",
+      "checkedAt": "2026-12-21",
+      "window": "Brian picks"
+    }
+  ]
+}
