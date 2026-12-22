@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-22",
+  "label": "Tue Dec 22, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (IONNA 5% vs Tesla Supercharger 7% in Consumer Reports 11,737-stop study): Right in Brian's strongest public-charging lane with fresh Dec 21 numbers and two brands he actually uses. High save and verified-reply pull from EV road-trippers comparing reliability vs footprint.",
+    "D2 (Direct-to-consumer EV sales vs franchised dealerships as Scout Motors sues Tennessee): Broadest 35 to 54 and 55+ crossover appeal. Even gas-car buyers argue fiercely over dealer markups vs online fixed pricing and local service distance, pulling verified replies beyond the EV bubble."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or energy (2 EV, 1 home solar). Side-by-side debates: all 3 (D1 MAIN IONNA vs Supercharger reliability, D2 Direct EV sales vs franchised dealerships, D3 Home solar daily demand charges vs flat monthly grid fees). Grok Bot dip: NO today (all 3 in Brian's EV/energy lane per his Dec 15 steer). CoS Dec 22 pack checked: replaced the 6 AM pack's D3 (pv magazine 2027 solar outlook, which duplicated CoS pack item #6) with today's fresh Dec 22 Las Vegas Sun NV Energy solar demand-charge pause story. 6:30 AM MT X rescan: followers 568 (+7 from 561 yesterday; verified last known ~202, target ~500), newest original 2135254009225134233 (Slate $24,950 electric pickup), zero new originals since the 5:50 AM pack rescan. MacBook Air offline: Vault skipped.",
+  "drafts": [
+    {
+      "id": "ready-ionna-vs-supercharger-cr-reliability-2026",
+      "title": "IONNA (5% problem rate) vs Tesla Supercharger (7%) in Consumer Reports study (MAIN, DEBATE)",
+      "topic": "EV charging / side-by-side debate",
+      "angle": "Consumer Reports tracked 11,737 public fast-charging stops and put first-year entrant IONNA at #1 (5% problem rate) ahead of Tesla Supercharger (7%), while Rivian slipped to 13% and Blink sat at 41%. Reliability vs network size is a road-trip debate EV owners jump into fast.",
+      "bullets": [
+        "Consumer Reports analyzed 11,737 public charging attempts from Feb 2024 through Aug 2026 (published Dec 21, 2026).",
+        "First-year entrant @ionnaofficial took #1 with a 5% reported problem rate, beating Tesla Supercharger at 7% (down from 8% in 2025, up from 4% in 2024).",
+        "Rivian rose from 4% in 2024-2025 to 13% in 2026 (#3). Electrify America improved from 35% to 20%, EVgo from 42% to 22%, and Blink stayed worst at 41%.",
+        "Overall problem rates across all networks dropped from about 27% to 16%, but satisfaction fell to 18% very satisfied when a session had an issue vs 83% with no issues.",
+        "The real tradeoff: IONNA just crossed 2,000+ stalls across 240+ U.S. sites, still a fraction of Tesla's Supercharger footprint."
+      ],
+      "body": "5% vs 7%. Consumer Reports tracked 11,737 EV fast-charging stops and @ionnaofficial beat Tesla Supercharger for #1 reliability (Rivian 13%, EA 20%, Blink 41%). {my IONNA vs Supercharger stop and cost}. Small network, big win. Which fast-charging network do you trust most?",
+      "framework_body": "5% vs 7%. Consumer Reports tracked 11,737 public EV fast-charging stops and put @ionnaofficial at #1 for reliability, ahead of Tesla Supercharger at 7%.\n\nRivian came in at 13%, Electrify America improved to 20%, EVgo hit 22%, and Blink sat at 41%. IONNA just crossed 2,000+ stalls across 240+ sites, so it is still a small footprint next to Tesla, but the plugs are working.\n\n{my IONNA vs Supercharger stop and cost}. {photo of charger}\n\nWhich fast-charging network do you trust most on a road trip?",
+      "links": [
+        "https://insideevs.com/news/819516/consumer-reports-charging-networks-study/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a crisp 5% vs 7% contrast, tags a brand Brian has actually used, and invites a real first-hand road-trip photo and verdict.",
+      "pixel": "20-30s clip at a charger or in the driveway: 'Consumer Reports just put IONNA ahead of Tesla on charger reliability, 5% problems vs 7%. Here is what I saw at both plugs, and why the fight now is reliability vs how many highway exits they cover. Which one do you trust?'",
+      "premium_target": "@ionnaofficial or @InsideEVs sharing the Consumer Reports 2026 charging reliability study (add a first-hand owner take, never a bare one-liner).",
+      "math_flag": "None. All percentages (5%, 7%, 13%, 20%, 22%, 41%, 16%, 18%, 83%) and counts (11,737 stops; 2,000+ stalls; 240+ sites) come directly from the cited InsideEVs report on the Consumer Reports study.",
+      "status": "ready",
+      "checkedAt": "2026-12-22",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-direct-sales-vs-dealerships-scout-tn-2026",
+      "title": "Direct-to-consumer EV sales vs traditional dealerships as Scout Motors sues Tennessee (DEBATE)",
+      "topic": "EV buying / side-by-side debate",
+      "angle": "Scout Motors sued the Tennessee Motor Vehicle Commission on Dec 21 after a 14-2 vote blocked it from selling EVs direct to buyers under a 1955 law, even though Tesla and Rivian already can. Fixed online pricing vs local franchised dealerships is a car-buying fight every driver 35+ has lived through.",
+      "bullets": [
+        "Scout Motors Sales LLC sued in Davidson County Chancery Court (Dec 21, 2026; reported Dec 22) after Tennessee's commission voted 14-2 to deny a direct-sales dealer license.",
+        "Tennessee's 1955 law bars legacy automakers from competing directly with franchised dealers. The state approved Tesla and Rivian, but blocked Scout because parent Volkswagen sells through dealers.",
+        "The Tennessee Automotive Association (dealers) spent about $2.3 million on state lobbying over the past five years, compared with about $800,000 by Volkswagen.",
+        "Dealers say local franchises protect buyers on warranty, recalls, and nearby service; direct-sales buyers say fixed online pricing cuts out markups and hours in the finance office.",
+        "Scout vehicles are being built in South Carolina and are slated to arrive in 2028."
+      ],
+      "body": "$2.3M. That's what Tennessee car dealers spent on state lobbying over five years. Now Scout Motors is suing after the state blocked direct EV sales, even though Tesla and Rivian already sell direct. {my direct-buy vs dealer story} Buy direct online, or from a local dealer?",
+      "framework_body": "$2.3M. That is what Tennessee's car dealers spent on state lobbying over five years, vs about $800K from Volkswagen.\n\nNow Scout Motors is suing after a 14-2 board vote blocked it from selling EVs direct to buyers under a 1955 law, even though Tesla and Rivian already do. Dealers point to local warranty and service bays. Direct buyers point to fixed prices with no markups and no four-hour finance-office grind.\n\n{my direct-buy vs dealer story}\n\nWhen it is your money on the table, do you want to buy direct online or through a local dealership?",
+      "links": [
+        "https://tennesseelookout.com/2026/12/22/scout-motors-sues-tennessee-motor-vehicle-commission-testing-pro-dealership-law/",
+        "https://theevreport.com/scout-motors-tennessee-dealer-license-lawsuit"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Starts with a sharp $2.3M figure and hits a universal car-buying frustration plus the real service-distance tradeoff once Brian adds his own buying story.",
+      "pixel": "20-30s talk-to-camera: 'Scout Motors just sued Tennessee after the state blocked direct EV sales under a 1955 law. Here is the honest tradeoff: fixed online pricing with zero markups, vs having a local shop down the street when something breaks. Which one wins for your family?'",
+      "premium_target": "@scoutmotors or verified EV accounts discussing the Tennessee direct-sales lawsuit (share an owner's pocketbook and service-center distance view).",
+      "math_flag": "None. Lobbying totals ($2.3M and $800K), the 14-2 vote, 1955 law, and 2028 launch come directly from Tennessee Lookout and The EV Report.",
+      "status": "ready",
+      "checkedAt": "2026-12-22",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-solar-demand-charge-vs-flat-grid-fee-2026",
+      "title": "Home solar utility bills: daily peak demand charges vs flat monthly grid fees (DEBATE)",
+      "topic": "Home solar / side-by-side debate",
+      "angle": "NV Energy just paused a new daily demand charge for six months after rooftop solar homeowners pushed back on an extra ~$200 a year on top of ~$20/mo grid fees. Utilities say solar homes pay too little for wires they still use at night; homeowners say they already pay their grid fee and should not get penalized for a single daily spike.",
+      "bullets": [
+        "Las Vegas Sun (Dec 22, 2026): NV Energy agreed to pause its planned daily demand charge for six months after pushback from rooftop solar homeowners.",
+        "One Las Vegas homeowner with a paid-off 12.4 kW solar system faced roughly $200 a year extra on top of the ~$20/month he already pays for grid connection.",
+        "NV Energy says fixed grid upkeep is bundled into per-kWh rates, so solar homes buying fewer kWh pay less toward wires they still use at night, and says lower basic/kWh rates keep the change revenue-neutral.",
+        "UNLV energy professor Heejin Cho noted daily demand charges penalize a customer's highest spike even at 3 a.m. when the grid is not stressed, and ignore the grid value of excess solar power.",
+        "This fight is national, not just Nevada: utilities across the U.S. are testing demand charges vs flat monthly grid fees and time-of-use rates on rooftop solar homes."
+      ],
+      "body": "$200 extra a year on top of $20/mo for the grid. NV Energy just paused a new daily demand charge on rooftop solar homes for 6 months. Utilities say solar homes underpay for wires; owners say flat grid fees are fairer. {my monthly solar grid fee} Demand charge or flat fee?",
+      "framework_body": "$200 extra a year on top of roughly $20/mo just to stay connected to the grid. That is what a paid-off rooftop solar homeowner in Las Vegas was looking at before NV Energy paused its new daily demand charge for six months.\n\nUtilities argue solar homes still lean on the wires at night and pay less toward fixed upkeep when they buy fewer kWh. Homeowners and energy researchers push back that a daily demand charge punishes your biggest single spike even at 3 a.m., and ignores the daytime power solar sends back.\n\n{my monthly solar grid fee}. {photo of solar panels or utility bill}\n\nWhat is fairer for rooftop solar homes: a flat monthly grid fee, or a daily peak demand charge?",
+      "links": [
+        "https://lasvegassun.com/news/2026/dec/22/solar-advocates-rejoice-after-nv-energy-pauses-pri/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on concrete $200/yr and $20/mo utility numbers, connects directly to Brian's own rooftop solar bill once rewritten, and stays purely pocketbook with zero politics.",
+      "pixel": "20-30s outside by the electric meter or panels: 'NV Energy just paused a new daily demand charge on solar homes after owners pushed back on paying $200 more a year. Utilities say solar homes underpay for the wires; homeowners say a flat grid fee is fair. How should utilities bill solar homes?'",
+      "premium_target": "Verified rooftop solar homeowners or utility-bill accounts debating solar demand charges vs flat monthly grid fees (add Brian's own monthly grid-connection experience).",
+      "math_flag": "None. The ~$200/yr estimate, ~$20/mo grid fee, 12.4 kW system, and 6-month pause come directly from the Dec 22, 2026 Las Vegas Sun report.",
+      "status": "ready",
+      "checkedAt": "2026-12-22",
+      "window": "Brian picks"
+    }
+  ]
+}
