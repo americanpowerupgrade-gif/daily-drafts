@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "label": "Wed Dec 23, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 ($80 Tesla Model 3/Y Powershare V2L adapter vs $15,000 home battery): Highest-probability Premium reply and bookmark driver today. Pairs a breaking Dec 23 Tesla rollout with a sharp household pocketbook choice and a post-Oct 2026 hardware cutoff that older Model 3/Y owners immediately react to.",
+    "D2 (Wait for Toyota's 621-mile solid-state EV vs buy a 300-mile EV today): High-reach cross-audience debate that pulls both EV owners and skeptics into the replies, especially alongside @ElectrekCo's 24K+ view thread."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or home energy (all 3 are side-by-side debates; D1 is the MAIN EV + home backup debate). Grok Bot dip: NO today (all 3 stay in Brian's EV and energy lane; one grounded Grok Bot year-end bill audit idea stays in Backups). CoS Dec 23 pack checked with zero overlap. Backups held: IONNA 2,000 US ports; Grok Bot year-end bill audit; Intertek CEA US battery tariff investigation; Dec 20 D3 2026 Tesla Passport parked for end of year. No post-time suggestions (window = Brian picks). Space posts a few hours apart if posting more than one. Mac vault skipped (Brians MacBook Air offline).",
+  "drafts": [
+    {
+      "id": "ready-tesla-v2l-80-adapter-vs-home-battery-2026",
+      "title": "$80 EV V2L outlet adapter vs $15,000 home battery (Tesla Model 3/Y Powershare) (MAIN, DEBATE)",
+      "topic": "EV + home backup power / side-by-side debate",
+      "angle": "Tesla expanded Model 3 and Model Y Vehicle-to-Load (Powershare) to Europe on Dec 23, highlighting a sharp US pocketbook debate: can an $80 EV outlet adapter running 2.4 kW off your car's battery replace a $15,000 dedicated home battery for storm outages, or do you still want a wall pack?",
+      "bullets": [
+        "Published Dec 23, 2026: Tesla rolled out Vehicle-to-Load (Powershare) for new European-spec Model 3 and Model Y builds (mainland Europe up to 3.7 kW at 16A/230V via a EUR 115 adapter; UK/Ireland up to 3 kW at 13A via a GBP 100 adapter; UAE also added).",
+        "In the US, compatible Model 3 and Model Y vehicles use an $80 Tesla Outlet Adapter plugged into the Mobile Connector to deliver up to 2.4 kW through two 120V household outlets (enough for a fridge, freezer, Wi-Fi router, and lamps).",
+        "Hardware cutoff: Tesla states only Model 3 and Model Y vehicles built after October 2026 support bi-directional charging; older builds are not compatible and cannot be upgraded.",
+        "Pocketbook tradeoff (our own market benchmark, not from InsideEVs): $80 adapter plus an existing EV battery vs roughly $10,000 to $15,000+ installed for a dedicated whole-home battery (Powerwall or Enphase), which switches over automatically, runs 240V loads, and stays home when you drive away."
+      ],
+      "body": "$80 vs $15,000. Tesla just expanded Model 3 and Model Y Powershare V2L to Europe. In the US, cars built after Oct 2026 output 2.4 kW with an $80 adapter, with no upgrade for older cars. {my Model Y or backup plan}. Enough for outages, or do you still want a home battery?",
+      "framework_body": "$80 vs $15,000. Tesla just rolled out Model 3 and Model Y Powershare V2L in Europe (up to 3.7 kW on mainland Europe, 3 kW in the UK).\n\nIn the US, Model 3 and Model Y builds after October 2026 can plug an $80 Tesla Outlet Adapter into the Mobile Connector and run up to 2.4 kW across two 120V outlets. That handles a fridge, freezer, Wi-Fi router, and a few lamps during a storm. The catch is older builds cannot be upgraded.\n\nCompare that to roughly $10,000 to $15,000+ installed for a dedicated Powerwall or Enphase home battery, which switches over on its own, runs 240V loads, and stays on the wall when you drive away. {my Model Y or home backup setup and photo}\n\nFor storm outages, is an $80 car adapter and extension cords enough, or is a dedicated home battery still worth the money?",
+      "links": [
+        "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a stark $80 vs $15,000 contrast, hits a real post-Oct 2026 hardware cutoff that triggers owner replies, and ends on a clean kitchen-table tradeoff question.",
+      "pixel": "15-30s clip next to your Model Y and Mobile Connector in the garage: 'Tesla just rolled out V2L in Europe, and in the US newer Model Ys can run 2.4 kilowatts off an $80 adapter. If the power goes out in a windstorm, would you run extension cords from your car to the fridge, or spend $15,000 on a wall battery?'",
+      "premium_target": "@TeslaOwnersNL (https://x.com/TeslaOwnersNL/status/2135676381707047149) or verified Tesla/EV accounts sharing the InsideEVs V2L story today (add a first-hand owner take, never a bare one-liner).",
+      "math_flag": "The ~$10,000 to $15,000+ installed dedicated home battery range (Powerwall or Enphase) is our own market benchmark for comparison, not from the InsideEVs article. All Tesla V2L specs ($80 US Outlet Adapter, 2.4 kW / two 120V outlets, 3.7 kW mainland Europe / EUR 115, 3 kW UK / GBP 100, post-Oct 2026 cutoff) come directly from InsideEVs (Dec 23, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-23",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-toyota-solid-state-2027-vs-buy-ev-today-2026",
+      "title": "Wait for Toyota's 621-mile solid-state EV (2027-2028) vs buy a 300-mile EV today (DEBATE)",
+      "topic": "EV buying / battery tech / side-by-side debate",
+      "angle": "Toyota said at Technology Day 2026 (reported Dec 23) that its 621-mile, 10-minute solid-state EV battery is still on track for 2027 to 2028, while admitting durability hurdles remain and initial volume will only be in the thousands. Classic EV buyer fight: wait for next year's miracle battery or bank fuel savings today?",
+      "bullets": [
+        "Reported Dec 23, 2026: At Toyota Technology Day 2026, Toyota said it is building out production-line processes for all-solid-state EV batteries targeting 2027 to 2028.",
+        "First-gen target: 621+ miles (1,000 km) of range and 10% to 80% fast charging in about 10 minutes. Second-gen (after 2028) targets 745+ miles (1,200 km), with no cost or charge-time estimate yet.",
+        "Durability reality check from Toyota itself: engineers still must solve internal cracking caused by repeated expansion and contraction during charge/discharge cycles.",
+        "Supply caveat: Toyota admitted the first batch of solid-state vehicles will only be in the thousands, meaning scarce supply and likely premium pricing at launch."
+      ],
+      "body": "$0 saved while you wait. Toyota says its 621-mile, 10-minute solid-state EV battery is still on track for 2027 to 2028, with durability work left and only thousands built at first. {what I saved on gas in my EV}. Wait for solid-state, or buy a proven 300-mile EV today?",
+      "framework_body": "$0 saved while you wait. At Technology Day 2026, Toyota said its all-solid-state EV battery is still on track for 2027 to 2028, targeting 621+ miles of range and a 10% to 80% fast charge in about 10 minutes.\n\nRead past the headline, though. Toyota says engineers still have durability hurdles to solve from repeated charging cycles causing internal cracks, and the first production run will only be in the thousands. That means tight supply and premium pricing when it shows up.\n\nMeanwhile, everyday 300-mile EVs are on the road right now cutting fuel and oil-change bills every month. {what I saved on gas in my EV or how often I drive 300+ miles}\n\nWould you wait years for a solid-state battery, or buy a proven 300-mile EV today?",
+      "links": [
+        "https://insideevs.com/news/819839/toyota-solid-state-ev-battery-2027-production/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens with a punchy $0 saved hook, taps the #1 excuse EV skeptics use backed by Toyota's own durability and low-volume caveats, and invites real owners to share their range reality.",
+      "pixel": "15-30s talk-to-camera before a drive: 'Toyota says its 621-mile solid-state battery is coming in 2027 or 2028, but only a few thousand cars at first. Honest question: how often do you actually drive 600 miles without stopping?'",
+      "premium_target": "@ElectrekCo (128K+ followers, 24K+ views on https://x.com/ElectrekCo/status/2135427587300049087) discussing Toyota's solid-state timeline.",
+      "math_flag": "None. The 2027-2028 target, 621+ miles (1,000 km), ~10-minute 10% to 80% charge, 745+ miles (1,200 km) second-gen target, durability cracking caveat, and initial volume in the thousands come directly from InsideEVs (Dec 23, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-23",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-daytime-solar-vs-overnight-ev-charging-2026",
+      "title": "Daytime solar EV charging vs overnight off-peak ($0 vs $975 vs $1,340/yr) (DEBATE)",
+      "topic": "Home solar + EV charging / side-by-side debate",
+      "angle": "If you have rooftop solar and an EV with no home battery, when you plug in can swing your yearly charging bill by over $1,000. VoltSolar modeled a Model Y Long Range driving 35 miles a day under net billing, turning the usual charge-at-midnight advice upside down.",
+      "bullets": [
+        "VoltSolar (updated Dec 2026) modeled a Tesla Model Y Long Range (29 kWh per 100 miles, 35 miles/day, about 10.2 kWh/day) with rooftop solar and no home battery under California PG&E NEM 3.0 / E-ELEC rates.",
+        "Exported midday solar earns only about 3.9 cents/kWh, while evening peak (4 to 9 PM) averages 40 cents/kWh (55 cents summer, 32 cents winter) and after-midnight off-peak averages 30 cents/kWh.",
+        "Yearly net charging cost: $0/year charging midday straight from your own panels, about $975/year waiting until after midnight (off-peak), and about $1,340/year plugging in during the 4 to 9 PM evening peak.",
+        "Even without daytime charging, an after-midnight schedule saves about $360/year over evening peak. Under full 1:1 net metering, day and night cost about the same; as utilities shift to net billing, midday solar wins big."
+      ],
+      "body": "$0 vs $975 vs $1,340 a year for the same Model Y with rooftop solar and no battery. Under net billing, midday solar beats midnight off-peak by $975 and evening peak by $1,340. {my solar and utility setup} {photo of my Model Y charging} Do you charge by day or night?",
+      "framework_body": "$0 vs $975 vs $1,340 a year for the exact same car. If you have rooftop solar and an EV with no home battery, when you plug in can swing your yearly bill by over $1,000.\n\nVoltSolar modeled a Model Y Long Range driving 35 miles a day (about 10.2 kWh/day) under net billing (California PG&E E-ELEC, where exported midday solar pays about 3.9 cents/kWh vs 30 cents after midnight and 40 cents during 4 to 9 PM peak). Plugging in midday off your own panels came to $0/year, vs roughly $975/year after midnight and $1,340/year during evening peak.\n\nUnder full 1:1 net metering, day and night cost about the same. As more utilities switch to net billing, charging while the sun is up wins big. {my solar and utility setup} {photo of my Model Y charging}\n\nDo you charge your EV during the day or overnight?",
+      "links": [
+        "https://ev-voltsolar.com/guides/ev-charging-day-vs-night-cost"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Triple dollar-figure opener ($0 vs $975 vs $1,340) hits the household pocketbook right away and ties directly into Brian's Enphase solar roof and Model Y without a home battery.",
+      "pixel": "15-30s clip in the driveway with the sun up and the Model Y plugged in: 'If you have solar on your roof and no home battery, when you plug in can swing your bill by over $1,000 a year depending on net metering vs net billing. Do you charge by day or night?'",
+      "premium_target": "Verified solar + EV homeowner threads debating net metering vs net billing or time-of-use EV charging schedules (tag @Tesla or @Enphase if showing your own setup).",
+      "math_flag": "None. All modeled figures (Model Y Long Range, 29 kWh/100 mi, 35 mi/day, ~10.2 kWh/day, ~3.9c/kWh export, 30c/kWh off-peak, 40c/kWh peak, $0/yr midday vs ~$975/yr midnight vs ~$1,340/yr evening peak, ~$360/yr midnight vs evening savings) come directly from the VoltSolar Dec 2026 guide.",
+      "status": "ready",
+      "checkedAt": "2026-12-23",
+      "window": "Brian picks"
+    }
+  ]
+}
