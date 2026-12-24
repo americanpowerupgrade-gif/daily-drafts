@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-24",
+  "label": "Thu Dec 24, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D2 (28 of 34 utilities raising January electric rates vs 6 cutting them): National household bill story heading into January. Gives 35-54 homeowners and 55+ folks on fixed budgets a concrete number and a personal question anyone can answer straight off their own power bill.",
+    "D1 ($2,900 less to buy: buy an EV now vs wait for sticker prices to drop): Dollar-first EV vs gas upfront-price debate that pulls both EV owners and gas-car shoppers into the replies without repeating the Dec 18 R2 vs Model Y sticker comparison."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or home energy (2 side-by-side debates: D1 buy an EV now vs wait, D3 lock in a 2027 home battery quote vs wait; D1 is MAIN). Grok Bot dip: NO today (keeps all 3 strictly in Brian's EV/energy lane, and today's CoS pack already covered AI bill-error scanning). CoS Dec 24 pack checked with zero overlap. Live X rescan since Dec 23 00:00 MT checked (Dec 23 D1 Powershare V2L went live; followers 573, +3). Still parked: Dec 20 D3 Tesla 2026 Passport (touched live Dec 14). Backups held: Grok Bot year-end renewal quote check. No post-time suggestions (window = Brian picks). Space posts a few hours apart if posting more than one. Mac vault skipped (Brians MacBook Air offline).",
+  "drafts": [
+    {
+      "id": "ready-ev-upfront-price-2900-less-buy-now-or-wait-2026",
+      "title": "$2,900 less to buy: Buy an EV now, or wait for prices to drop? (MAIN, DEBATE)",
+      "topic": "EV vs gas upfront price / side-by-side debate",
+      "angle": "A Roush study for the Environmental Defense Fund says EVs could cost less upfront than comparable gas cars by 2036-38, even with zero tax credits. Kitchen-table debate: buy now and bank the fuel savings today, or wait for sticker prices to fall.",
+      "bullets": [
+        "Electrek, Dec 18, 2026: Roush modeled 2036-38 vehicle prices versus internal combustion cars (including hybrids in the small-car and small-SUV segments).",
+        "Projected upfront savings without tax credits: small car $2,900 less, small SUV $2,600 less, midsize SUV $1,400 less.",
+        "Example in the study: a gas small car holds near $28,000 ($27,919 by 2036-38), while the comparable EV drops from $33,376 in 2026 to $25,027.",
+        "Battery pack costs are already down 77% since 2015, and shifting to LFP chemistry could trim battery manufacturing costs another 29%.",
+        "These are 2036-38 projections, not today's dealer prices."
+      ],
+      "body": "$2,900 less to buy. A Roush study for EDF says a small EV could cost that much less than a comparable gas car by 2036, even without tax credits. Small SUVs $2,600, midsize SUVs $1,400. {what I spend on gas vs charging}. Buy an EV now, or wait for prices to drop?",
+      "framework_body": "$2,900 less to buy, with zero tax credits.\n\nA new Roush study for EDF projects that by 2036-38, a small EV could cost $2,900 less upfront than a comparable gas car. Small SUVs come in $2,600 cheaper, and midsize SUVs $1,400 cheaper.\n\nIn their small-car example, the gas model stays flat around $28,000 while the EV drops from $33,376 today to $25,027 as battery costs keep sliding (already down 77% since 2015, with LFP packs cutting manufacturing costs another 29%).\n\nThat is a decade out, though, and waiting means ten more years of gas bills. {what I spend on charging vs gas and photo}\n\nIf you are shopping for your next car, do you buy an EV now for the fuel savings, or wait for sticker prices to drop?",
+      "links": [
+        "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a sharp $2,900 upfront-price figure, avoids politics or tax-credit arguments, and ends on a practical buy-now vs wait question.",
+      "pixel": "15-30s clip standing by your Model Y plugged in at home: 'A new study says EVs could cost $2,900 less than gas cars upfront by 2036 without tax credits. That is ten years away, though. Would you buy an EV today and save on fuel now, or wait for sticker prices to come down?'",
+      "premium_target": "@ElectrekCo or verified EV/auto-finance accounts sharing the Roush/EDF EV price parity study (add a first-hand fuel-cost take, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures ($2,900 small car, $2,600 small SUV, $1,400 midsize SUV, $28,000/$27,919 gas vs $33,376/$25,027 EV, 77% battery drop since 2015, 29% LFP cut) come directly from Electrek (Dec 18, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-24",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-january-electric-rates-28-of-34-utilities-raising-2026",
+      "title": "28 of 34 utilities raising January electric rates vs 6 cutting them",
+      "topic": "Home energy / January utility bills",
+      "angle": "January power bills are about to shift. Out of 34 utilities tracked with an approved or announced rate change between December 2026 and February 2027, 28 are going up and 6 are going down. Families and older households on fixed budgets can check which side they land on.",
+      "bullets": [
+        "Average Electric Bill (checked Dec 17, 2026): 28 of 34 tracked utilities are raising residential electric rates between December 2026 and February 2027, while 6 are lowering them.",
+        "Avista (Washington): about $14.58 more a month at 925 kWh starting Jan 1, 2027.",
+        "Seattle City Light: about $10 more a month. Duke Energy Progress (North Carolina): $9.62 more a month at 1,000 kWh.",
+        "Utilities lowering bills include Alabama Power, Duke Energy Florida, and Tampa Electric. Rhode Island Energy's dip is a temporary bill credit, not a permanent rate cut.",
+        "This tracks 34 utilities with confirmed winter changes, not every utility in the US."
+      ],
+      "body": "28 of 34. That's how many utilities on one January rate list are raising home electric rates between December and February, and 6 are cutting them. Avista is about $14.58 more a month. {my January electric bill}. Is your utility going up or down?",
+      "framework_body": "28 of 34.\n\nThat is how many utilities on a winter rate tracker are raising home electric bills between December and February, compared to just 6 cutting them.\n\nA few examples hitting in January: Avista in Washington adds about $14.58 a month at 925 kWh, Seattle City Light goes up about $10 a month, and Duke Energy Progress in North Carolina climbs $9.62 at 1,000 kWh. On the down side, Alabama Power, Duke Energy Florida, and Tampa Electric are trimming rates.\n\nEvery extra $10 to $15 a month squeezes families and folks on fixed retirement budgets, and it makes home solar and off-peak charging matter even more. {my January electric bill or solar offset}\n\nIs your electric utility raising rates this winter, or giving you a break?",
+      "links": [
+        "https://averageelectricbill.com/electric-rate-increases-2027"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Clean 28 of 34 number opener, hits a national kitchen-table bill worry heading into January, and invites followers to reply with their own rate change.",
+      "pixel": "15-25s clip showing your Enphase app or electric meter outside: '28 out of 34 utilities on one winter tracker are raising electric rates by February, some by $10 to $15 a month. That is why I keep a close eye on my solar production. Is your power bill going up or down in January?'",
+      "premium_target": "Verified home-solar and personal-finance accounts (such as @SolarReviews or @EnergySage) posting about 2027 utility rate hikes (add your own bill/solar perspective, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures (28 of 34 utilities, 6 lowering, Avista $14.58/mo at 925 kWh, Seattle City Light ~$10/mo, Duke Energy Progress $9.62/mo at 1,000 kWh) come directly from Average Electric Bill (checked Dec 17, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-24",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-home-battery-15000-25-percent-tariff-risk-2027-or-wait-2026",
+      "title": "$15,000 home battery + 25% tariff risk: Lock in a 2027 quote or wait? (DEBATE)",
+      "topic": "Home battery timing / side-by-side debate",
+      "angle": "Homeowners with rooftop solar who are waiting to add a battery face a real 2027 timing call if new US battery import curbs land.",
+      "bullets": [
+        "pv magazine USA, Dec 23, 2026: Intertek CEA puts a 64% probability on the US Section 232 battery investigation resulting in new tariffs or minimum import prices.",
+        "Base case if tariffs alone: a 25% tariff. Alternative path: minimum import prices of $95/kWh for cells and $180/kWh for containerized systems, plus a 15% tariff.",
+        "Timeline in the report: earliest effective date April 1, 2027; base case Jan 1, 2028; latest April 1, 2028.",
+        "Our own math (not in the article): on a $15,000 installed home battery quote, a partial tariff pass-through could add $1,500 to $3,000+. Keep any math caveat out of the post body."
+      ],
+      "body": "$15,000 home battery + a 25% tariff risk. Intertek CEA puts a 64% chance on new US battery import curbs by Jan 2028, which could add $1,500 to $3,000+ to quotes. {my solar or battery plan}. Would you lock in a 2027 quote, or wait for US-made packs?",
+      "framework_body": "$15,000 home battery, plus a 25% tariff risk hanging over it.\n\nIntertek CEA now puts a 64% chance on the US Section 232 battery investigation ending in new tariffs or minimum import prices. Their base case is a 25% tariff taking effect around January 2028, and as early as April 2027.\n\nEven a partial pass-through on a $15,000 installed home battery quote could tack on $1,500 to $3,000+. For homeowners who already have rooftop solar and are still weighing a Powerwall or Enphase pack, that turns waiting into a real gamble. {my solar or home battery plan}\n\nIf you are eyeing a home battery, would you lock in a 2027 quote now, or wait for more US-made packs to hit the market?",
+      "links": [
+        "https://pv-magazine-usa.com/2026/12/23/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a concrete $15,000 + 25% tariff hook tied to a Dec 23 industry report and ends on a clear lock-in vs wait decision for solar homeowners.",
+      "pixel": "15-30s clip by your Enphase inverter or electrical panel in the garage: 'If you have solar and are waiting to add a home battery, analysts now see a 64% chance of new US battery import tariffs by 2028. On a $15,000 quote, that could add a couple thousand bucks. Would you lock in a 2027 quote, or wait?'",
+      "premium_target": "@pvmagazineusa (https://x.com/pvmagazineusa/status/2135731630635671853) or verified residential solar/storage accounts discussing the Intertek CEA Section 232 report (add a homeowner quote-timing take, never a bare one-liner).",
+      "math_flag": "Our own math (not in the pv magazine USA article): applying a partial pass-through on a ~$15,000 installed home battery benchmark gives the $1,500 to $3,000+ quote add-on. All other figures (64% probability, 25% base-case tariff, $95/kWh cell and $180/kWh containerized minimum import prices + 15% tariff, April 1 2027 earliest / Jan 1 2028 base / April 1 2028 latest) come directly from pv magazine USA (Dec 23, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-24",
+      "window": "Brian picks"
+    }
+  ]
+}
