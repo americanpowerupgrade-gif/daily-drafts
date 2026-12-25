@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-25",
+  "label": "Fri Dec 25, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (MAIN, $11,201 vs $11,888 a year: Hybrid for 5-year resale vs EV for 10 years): Side-by-side AAA 2026 total-cost numbers pull both EV owners and hybrid/gas skeptics into the replies on 5-year depreciation vs 10-year ownership. High Premium reply and bookmark potential.",
+    "D3 ($10,000 to $20,000: Home battery first vs rooftop solar first in 2027): First-hand homeowner debate for 35-54 and 55+ households watching power bills climb. Solar-only owners and battery owners both have strong opinions on which order pays off faster."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or home energy (2 side-by-side debates: D1 MAIN EV vs Hybrid vs Gas total annual cost, D3 Home battery first vs rooftop solar first in 2027). Grok Bot dip: NO today (keeps all 3 strictly in Brian's EV/energy lane). CoS Dec 25 pack (8 items) checked with zero overlap. Live X rescan since Dec 24 00:00 MT checked (zero new posts since 6:00 AM pack; followers 574, +1; FSD v15.2 tap-to-park and Roadster share live and avoided). Backups held from 6:00 AM pack: NY Hochul plug-in solar veto, Tesla manual preconditioning thermal battery. No post-time suggestions (window = Brian picks). Space posts a few hours apart if posting more than one. Mac vault skipped (Brians MacBook Air offline).",
+  "drafts": [
+    {
+      "id": "ready-aaa-2026-hybrid-5yr-resale-vs-ev-10yr-2026",
+      "title": "$11,201 vs $11,888 a year: Hybrid for 5-year resale, or EV for 10 years? (MAIN, DEBATE)",
+      "topic": "EV vs Hybrid vs Gas total annual cost / side-by-side debate",
+      "angle": "AAA ran EVs, hybrids, and gas cars through the exact same 5-year / 75,000-mile ownership math for 2026. Hybrids won all four classes mostly because 5-year depreciation hit EVs hardest, while compact SUV EVs were only $232/year (~$19/month) above gas and midsize EV SUVs beat gas by $99/year. Kitchen-table debate: if you trade in every 5 years, resale wins; if you keep a car 10 years, fuel and maintenance savings take over.",
+      "bullets": [
+        "AAA Your Driving Costs 2026 (released Sept 15, 2026; full class-by-class table via The Auto Wire, Oct 15, 2026) at 15,000 miles/year over 5 years / 75,000 miles.",
+        "Compact SUV annual total: Hybrid $11,201, Gas $11,656, Electric $11,888 (EV is $232/yr, or ~$19/mo our math, more than gas).",
+        "Medium SUV annual total: Hybrid $13,698, Electric $14,332, Gas $14,431 (EV beats gas by $99/yr).",
+        "Medium sedan: Hybrid $10,204, Gas $10,582, Electric $13,662. Pickup: Hybrid $16,117, Gas $16,626, Electric $17,414.",
+        "The biggest drag on EVs in AAA's 5-year table is projected depreciation (trade-in value), not fuel or routine maintenance."
+      ],
+      "body": "$11,201 vs $11,888 a year. AAA's 2026 study puts compact SUV hybrids ahead of EVs ($11,888) and gas ($11,656), mostly on 5-year depreciation. Midsize EVs beat gas by $99/yr. {how long I keep my cars}. Buy a hybrid for resale, or drive an EV 10 years?",
+      "framework_body": "$11,201 vs $11,888 a year.\n\nAAA put EVs, hybrids, and gas cars in the same 5-year, 75,000-mile spreadsheet for 2026. Hybrids came out cheapest in all four classes, including compact SUVs at $11,201 a year vs $11,656 for gas and $11,888 for electric. In midsize SUVs, the EV actually beat gas by $99 a year ($14,332 vs $14,431).\n\nThe line that sank EVs was not fuel or maintenance. It was 5-year depreciation, which only really hits your wallet if you trade cars every five years.\n\n{how long I plan to keep my Model Y and what I pay to charge at home}\n\nIf you drive a vehicle 10 years, does 5-year resale value even matter to you, or are you still picking a hybrid?",
+      "links": [
+        "https://theautowire.com/2026/10/15/aaa-your-driving-costs-2026-hybrids-ev-gas-depreciation/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a sharp $11,201 vs $11,888 annual-cost hook from AAA's 2026 study and frames a real kitchen-table debate between 5-year trade-in shoppers and 10-year owners.",
+      "pixel": "20-second driveway clip next to the Model Y: 'AAA says hybrids beat EVs on 5-year math because of depreciation, even though midsize EVs beat gas by $99 a year. Here is why I do not buy a car for its 5-year trade-in value, and what I actually spend to run mine. Would you buy a hybrid for resale, or drive an EV 10 years?'",
+      "premium_target": "@AAANews or verified EV/auto-finance accounts discussing AAA's 2026 Your Driving Costs study (add a 5-year vs 10-year ownership take, never a bare one-liner).",
+      "math_flag": "Our own math: ~$19/month ($232/yr divided by 12) for the compact SUV EV vs gas gap. All annual totals ($11,201, $11,656, $11,888, $13,698, $14,332, $14,431, $99/yr, $10,204, $10,582, $13,662, $16,117, $16,626, $17,414) come directly from AAA Your Driving Costs 2026 as published by The Auto Wire (Oct 15, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-25",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-ev-winter-battery-94pct-minus-40f-2026",
+      "title": "94% battery health after 31,000 miles at -40F: Does winter really kill EV packs?",
+      "topic": "EV winter battery health / cold-weather myth-buster",
+      "angle": "One of the biggest worries keeping 35-54 and 55+ drivers out of EVs is the idea that freezing winters will wreck an expensive battery pack. A real-world 2-year owner test in northern Canada down to -40F shows the pack still holds 94% health after 31,000 miles, losing just 1% in its second year.",
+      "bullets": [
+        "InsideEVs (Dec 22, 2026) covered YouTuber FrozenTesla's 2-year battery health test on his 2024 Tesla Model 3 Long Range AWD after 31,000 miles in one of Canada's coldest regions.",
+        "The car regularly sits parked outside for hours in temperatures down to -40F (-40C).",
+        "Tesla's built-in 12-hour battery health test (deep discharge plus slow recharge to 100%) reported 94% state of health remaining, down just 1% from 95% a year earlier.",
+        "Third-party tools lined up right beside it: Tessie showed 95% health (5% degradation) and aftermarket dash gauges showed 94% health (6% degradation).",
+        "Cold weather temporarily trims daily driving range, which is very different from permanently ruining the battery pack."
+      ],
+      "body": "94% battery health after 31,000 miles at -40F. A 2024 Model 3 parked outside in northern Canada ran Tesla's 12-hour battery test and lost just 1% in year two (95% to 94%). {how my Model Y handles cold mornings}. Still think winter kills EV batteries?",
+      "framework_body": "94% battery health after 31,000 miles at -40F.\n\nPeople still tell me freezing winters will ruin an EV battery. A 2024 Model 3 Long Range that sits outside in northern Canada down to -40F just ran Tesla's built-in 12-hour battery health test after two winters and 31,000 miles.\n\nResult: 94% state of health left, down only 1% from 95% the year before. Third-party checks backed it up right at 94% to 95%.\n\nCold weather definitely trims your daily range until the cabin and pack warm up, no question. That is not the same thing as wrecking the battery. {how my Model Y handles cold Colorado mornings and charging}\n\nIf you drive an EV in winter, where is your battery health sitting?",
+      "links": [
+        "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a concrete 94% / 31,000-mile / -40F cold-weather proof point, separates temporary winter range dip from permanent wear, and invites EV owners to share their own numbers.",
+      "pixel": "20-second clip showing your Model Y screen or morning frost outside: 'People ask me all the time if freezing weather wrecks EV batteries. A Model 3 parked outside at -40F in Canada just tested at 94% health after 31,000 miles, down only 1% in year two. Cold shrinks your daily range, not your battery life. How is your EV holding up this winter?'",
+      "premium_target": "@InsideEVs or verified Tesla and winter-EV owners posting cold-weather range or battery-health screenshots (add your real cold-morning experience, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures (94% state of health, 95% prior year, 1% year-two drop, 31,000 miles, -40F / -40C, 12-hour test, Tessie 5% / dash gauge 6% degradation) come directly from InsideEVs (Dec 22, 2026). Note: stick to 94% remaining and 1% year-two drop from the article body rather than the headline's '4%'.",
+      "status": "ready",
+      "checkedAt": "2026-12-25",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-home-battery-first-vs-solar-first-2027-2026",
+      "title": "$10,000 to $20,000: Home battery first, or rooftop solar first in 2027? (DEBATE)",
+      "topic": "Home battery first vs rooftop solar first / side-by-side home energy debate",
+      "angle": "Residential solar executives polled by pv magazine USA say 2027 flips the homeowner pitch: 'The battery is the product. The panel is the accessory.' With rising utility bills, third-party storage keeping Section 48E tax-credit eligibility past solar's Dec 31, 2027 deadline, and VPP programs starting to help pay for batteries, homeowners face a real order-of-operations debate.",
+      "bullets": [
+        "pv magazine USA (Dec 21, 2026) surveyed residential solar and storage executives on 2027 trends after Q3 2026 US residential solar installs fell 24% year-over-year (SEIA / Wood Mackenzie).",
+        "Nicole Tomasin (EG4 / Signature Solar): 'The battery is the product. The panel is the accessory.' Any non-safe-harbored solar lease or PPA must be placed in service by Dec 31, 2027, while third-party-owned (TPO) storage continues to qualify for Section 48E without that deadline.",
+        "Scott Nguyen (Bodhi): instead of asking homeowners to pay $10,000 to $20,000 upfront for a battery, tech companies and VPP programs (such as Google, Sunrun, and Base Power) are starting to subsidize home batteries in exchange for peak-grid capacity.",
+        "Tomasin also noted voters backed limits on data centers in 38 of 39 local ballot measures in November, pushing developers to fund neighborhood batteries to win local support.",
+        "For families and 55+ homeowners watching electric rates climb, the big question is whether panels first or battery first pays back faster."
+      ],
+      "body": "$10,000 to $20,000 for a home battery, and solar pros say 2027 flips the pitch to battery first, panels second as power bills rise and storage keeps tax-credit options longer. {my solar and battery plan}. Starting fresh today, solar first or battery first?",
+      "framework_body": "$10,000 to $20,000 for a home battery.\n\nInstallers used to sell rooftop solar first and treat the battery like an optional add-on. Residential solar pros tell pv magazine USA that 2027 is flipping that script: battery first, panels second.\n\nTwo big reasons behind it. First, third-party-owned batteries keep Section 48E tax-credit eligibility past solar's Dec 31, 2027 placed-in-service clock. Second, VPP programs and big power users are starting to subsidize home batteries so families do not have to eat the full $10,000 to $20,000 upfront.\n\n{my Enphase solar setup and why I do or do not have a home battery yet}\n\nIf you were starting from scratch today with current electric bills, would you buy rooftop panels first or a home battery first?",
+      "links": [
+        "https://pv-magazine-usa.com/2026/12/21/residential-solar-experts-predict-the-trends-that-will-define-the-market-in-2027/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a clear $10,000 to $20,000 household number, ties directly into Brian's real-life solar-without-battery setup, and sets up a clean A-vs-B home-energy debate.",
+      "pixel": "20-second clip pointing at your solar panel array or Enphase app: 'I put solar on my roof first and still do not have a home battery. Now solar pros say 2027 is flipping that to battery first, panels second as power bills climb. If you were starting from scratch today, which one would you buy first?'",
+      "premium_target": "@Enphase, @teslaenergy, or verified residential solar and storage homeowners debating solar-only vs battery-first payback (add your real homeowner angle, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures ($10,000 to $20,000 battery cost, 24% YoY Q3 2026 residential solar drop, Dec 31 2027 solar lease/PPA deadline, Section 48E TPO storage, 38 of 39 November local ballot measures) come directly from pv magazine USA (Dec 21, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-25",
+      "window": "Brian picks"
+    }
+  ]
+}
