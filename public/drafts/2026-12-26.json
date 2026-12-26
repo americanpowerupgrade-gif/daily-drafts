@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "label": "Sat Dec 26, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (MAIN, $110 sealant kit vs carrying a real spare tire): Practical flat-tire debate that pulls both EV and gas drivers into the replies, especially 35-54 and 55+ owners who remember when every trunk had a spare. Strong trunk-photo and bookmark angle.",
+    "D2 ($7,115 vs $3,589 December EV vs gas/hybrid discounts): Sharp dollar-first opener on real J.D. Power December manufacturer incentives, distinct from the Dec 24 long-range 2036 sticker projection. Drives buy-now vs wait replies from shoppers."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or home energy (2 side-by-side debates: D1 MAIN Spare Tire vs Sealant Repair Kit, D2 EV discount vs gas and hybrid discount). Grok Bot dip: NO today (keeps all 3 strictly in Brian's EV/energy lane). CoS Dec 26 pack (8 items) checked with zero overlap. Live X rescan since Dec 25 00:00 MT checked (zero new posts since 6:00 AM pack; followers 573, -1 from 574; battery-first vs solar-first root post 2136697321685729304, IONNA RT 2136692517697704430, and Colorado puffing law reply 2136550720971366901 live and avoided). Held from 6:00 AM pack: Supercharger virtual waitlist (holiday travel framing), home vs public charging cost comparison (posted Dec 21), CA 745 MW VPP (too close to Dec 25 battery-first post), Model S/X Holiday Update, Dec 20 Tesla Passport. No post-time suggestions (window = Brian picks). Space posts a few hours apart if posting more than one. Mac vault skipped (Brians MacBook Air offline).",
+  "drafts": [
+    {
+      "id": "ready-spare-tire-vs-sealant-kit-2026",
+      "title": "$110 sealant kit vs carrying a real spare tire (MAIN, DEBATE)",
+      "topic": "EV and new-car spare tire vs sealant repair kit / side-by-side debate",
+      "angle": "Fewer than half of new U.S. cars ship with a spare tire now, down from more than 75% in 2010. Tesla sells a $110 sealant kit instead, which fixes a small nail in the tread but cannot save a sidewall blowout. Practical everyday debate for drivers who care about not getting stranded.",
+      "bullets": [
+        "More than 75% of new U.S. cars came with a spare tire in 2010, dropping to fewer than half in 2025 (Edmunds data, via The Auto Wire, Dec 24, 2026).",
+        "Consumer Reports says about 45% of its test fleet has no spare tire, and since 2020 only about 9% come with a full-size spare.",
+        "AAA testing shows sealant repair kits work on a tread nail or screw, not sidewall damage or a blowout.",
+        "Tesla Shop lists the Air Compressor + Tire Repair Kit 3.0 at $110. It repairs tread punctures up to 6 mm and cannot repair sidewall damage."
+      ],
+      "body": "Under 50% of new cars come with a spare tire now, down from 75%+ in 2010. Tesla sells a $110 sealant kit instead, which fixes a nail in the tread, not a sidewall blowout. {what I keep in my Model Y trunk for flats} Do you carry a spare or trust the goo?",
+      "framework_body": "Under 50% of new cars come with a spare tire now, down from more than 75% in 2010.\n\nConsumer Reports says roughly 45% of its test fleet has no spare at all, and only about 9% come with a full-size spare anymore. Tesla sells a $110 air compressor and sealant kit instead, which works on a nail in the tread up to 6 mm, not a sidewall blowout.\n\n{what I keep in my Model Y trunk for flats and why}\n\nThat is fine in town, less fun out on a two-lane highway. Do you carry a real spare in your EV, or do you trust the sealant kit and roadside assistance?",
+      "links": [
+        "https://theautowire.com/2026/12/24/edmunds-says-fewer-than-half-of-new-cars-came-with-a-spare-tire-in-2025-down-from-over-75-in-2010-a-flat-now-means-a-sealant-kit/",
+        "https://shop.tesla.com/product/tire-repair-kit"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a crisp under-50% vs 75%+ stat and $110 Tesla kit cost, pairs easily with a trunk photo, and ends on a spare-vs-sealant question every driver has an opinion on.",
+      "pixel": "20-second clip lifting the Model Y sub-trunk lid: 'Fewer than half of new cars ship with a spare tire now, and Tesla sells a $110 sealant kit that fixes a tread nail, not a sidewall blowout. Here is what I actually keep in my trunk. Do you carry a real spare, or trust the goo?'",
+      "premium_target": "@Tesla, @ConsumerReports, or verified EV and road-trip owners debating spare tires vs sealant kits (add your own trunk setup take, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures (under 50% in 2025, 75%+ in 2010, ~45% no spare, ~9% full-size spare, $110 kit, 6 mm tread limit) come directly from Edmunds / The Auto Wire (Dec 24, 2026) and Tesla Shop.",
+      "status": "ready",
+      "checkedAt": "2026-12-26",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-ev-discount-vs-gas-hybrid-dec-2026",
+      "title": "$7,115 vs $3,589: Average EV discount is still nearly 2x gas and hybrid (DEBATE)",
+      "topic": "EV dealer discounts vs gas and hybrid discounts / side-by-side debate",
+      "angle": "EV manufacturer discounts dropped 40.5% from last December, but the average EV incentive this month ($7,115) is still nearly double the average discount on gas and hybrid vehicles ($3,589). Real pocketbook debate for anyone car shopping right now: grab the bigger EV discount today, or wait for 2027 models.",
+      "bullets": [
+        "J.D. Power and GlobalData forecast (released Dec 22, covered by EVXL Dec 23, 2026): average December EV manufacturer discount is $7,115.",
+        "That EV discount is down $4,838 (40.5%) from December 2025, and only $60 above November 2026's $7,055 forecast.",
+        "Average December discount on gas and hybrid vehicles is $3,589, up 5.7% from a year earlier.",
+        "These figures are averages of manufacturer incentives across the market, not a guaranteed discount on any single model."
+      ],
+      "body": "$7,115 vs $3,589. J.D. Power says the average EV discount this December is still almost twice the gas and hybrid discount, even after EV deals fell 40.5% from last December. {what discount I got on my Model Y}. Buy while the EV discount is bigger, or wait?",
+      "framework_body": "$7,115 vs $3,589.\n\nJ.D. Power and GlobalData say the average manufacturer discount on an EV this December is $7,115. That is down 40.5% from last December, and barely $60 above November, yet it is still almost twice the $3,589 average discount on gas and hybrid vehicles.\n\nThose are market averages, not a guarantee on every sticker, so you still have to work the out-the-door number.\n\n{what discount or incentive I got on my Model Y and how it felt}\n\nIf you are shopping for a car right now, do you grab the bigger EV discount today, or wait to see what 2027 pricing looks like?",
+      "links": [
+        "https://evxl.co/2026/12/23/jd-power-ev-discounts-fall-40-percent-december-2026/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a sharp $7,115 vs $3,589 dollar comparison on current December deals and ends on a buy-now vs wait question shoppers actually debate.",
+      "pixel": "20-second driveway clip: 'J.D. Power says EV discounts fell 40 percent from last December, yet the average EV discount is still $7,115 compared to $3,589 on gas and hybrids. If you are shopping right now, do you take the bigger EV discount today or wait it out?'",
+      "premium_target": "@JDPower, @EVXL, or verified EV and auto-shopping accounts discussing December car deals and incentives (add a practical buyer-math angle, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures ($7,115 EV discount, $4,838 / 40.5% YoY drop, $7,055 November forecast, $60 MoM change, $3,589 gas/hybrid discount, 5.7% YoY increase) come directly from EVXL (Dec 23, 2026) reporting J.D. Power and GlobalData.",
+      "status": "ready",
+      "checkedAt": "2026-12-26",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-plugin-solar-kit-600-savings-2026",
+      "title": "$600 plug-in solar kit: $93/year saved, 6.4-year payback for renters?",
+      "topic": "Home energy / plug-in balcony solar kit cost and payback",
+      "angle": "Full rooftop solar is out of reach for renters, condo owners, and families who do not want a five-figure loan. A two-panel plug-in solar kit costs about $600, plugs into a standard outlet, and trims roughly $93 a year at the US average electric rate (or $199 in California), with a 6.4-year payback if you use the power yourself.",
+      "bullets": [
+        "TheGreenWatt (Dec 23, 2026): a typical two-panel 360-watt plug-in solar kit costs about $600 ($599).",
+        "Estimated annual savings are about $93/year at the US average electricity price, or $199/year in California.",
+        "The kit plugs into a normal household outlet and offsets roughly 5% of an average home's electricity use.",
+        "Estimated payback is 6.4 years at the US average rate (assuming the home uses the generated power itself), and it does not keep the lights on during a grid outage.",
+        "Colorado is listed among states allowing plug-in solar kits (keep this on national household math, not the NY veto story)."
+      ],
+      "body": "$600 for two plug-in solar panels, and about $93 saved a year at the US average power price. The kit feeds a normal outlet and covers about 5% of an average home's use. {my solar setup}. Worth it for a renter, or only if you own the roof?",
+      "framework_body": "$600 for two plug-in solar panels, and about $93 saved a year at the US average electric rate.\n\nIf you rent or live in a condo, a full rooftop solar array is not an option. A small two-panel 360-watt plug-in kit feeds a normal outlet, covers roughly 5% of an average home's power use, and works out to about a 6.4-year payback at US average rates (or $199 a year saved in California). Just know it will not keep the lights on in an outage.\n\n{my solar setup and what I think of starting small}\n\nIs a $600 plug-in kit worth it for a renter trying to shave a power bill, or is solar only worth doing when you own the roof?",
+      "links": [
+        "https://www.thegreenwatt.com/plug-in-solar-panels/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Opens on a clear $600 cost and $93/year household savings figure, keeps kitchen-table payback math front and center, and invites both renters and solar homeowners to weigh in.",
+      "pixel": "20-second clip pointing up at your roof panels or utility meter: 'Not everyone owns a roof for solar. A $600 plug-in solar kit feeds a normal wall outlet and saves about $93 a year at average US power rates, around a six-and-a-half year payback. Worth it for a renter, or only if you own the roof?'",
+      "premium_target": "@pvmagazineusa or verified home-solar and energy-savings accounts discussing balcony and plug-in solar payback (add your homeowner perspective, never a bare one-liner).",
+      "math_flag": "No our-own math in this draft. All figures ($600 / $599 for two 360W panels, ~$93/yr US average savings, $199/yr California savings, ~5% home offset, 6.4-year payback) come directly from TheGreenWatt (Dec 23, 2026).",
+      "status": "ready",
+      "checkedAt": "2026-12-26",
+      "window": "Brian picks"
+    }
+  ]
+}
