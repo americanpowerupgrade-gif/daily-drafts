@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-27",
+  "label": "Sun Dec 27, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (MAIN, used vs new EV): $17,706 gap with a Model Y price pair his followers know; pulls shoppers and owners into a buy-used vs buy-new argument, strong bookmark angle.",
+    "D2 (EV registration fees): A real bill some owners pay starting Jan 1, dollar opener, and a fair-share question that brings gas drivers into the replies too."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or home energy. Side-by-side debates: D1 MAIN used vs new EV, D3 buy solar outright vs prepaid lease. Grok Bot dip: NO today. Live X rescan since Dec 26 00:00 MT: robot plumber, home-charging 'never stop for gas' post, FSD v15.1.6, plug-in solar, spare tire, China solar tariffs live and avoided. Held: Rivian $2,500 vs FSD $99 (Dec 10 live repeat), January rate hikes D3 (repeat of Dec 24), Rivian R2 SUV of the Year, winter range. CoS Dec 27 pack checked, zero overlap. No post-time suggestions (window = Brian picks).",
+  "drafts": [
+    {
+      "id": "ready-used-vs-new-ev-dec-2026",
+      "title": "$17,706: Used EV vs new EV",
+      "topic": "Side-by-side debate (MAIN): buy a 3-year-old EV or pay for new",
+      "angle": "A 3-year-old EV costs a lot less than new, and most of the 5-year savings is the first owner eating depreciation.",
+      "bullets": [
+        "EV Cable Hub (2026): across 10 popular US models, a 3-year-old EV costs $17,706 less to buy than new and $15,439 less to own over 5 years.",
+        "3-year-old Tesla Model Y averaged $26,000 vs $43,490 new.",
+        "Average battery health of a 3-year-old EV in the sample: 94.1%.",
+        "Listing averages and a cost model, not a quote on any one car."
+      ],
+      "body": "$17,706 less to buy. That's the average gap between a 3-year-old EV and a new one across 10 popular models, and about $15,439 less to own over 5 years. A 3-year-old Model Y was $26,000 vs $43,490 new. {what I paid for my Model Y}. Buy used, or pay for new?",
+      "framework_body": "$17,706 less to buy. That's the average gap between a 3-year-old EV and a new one across 10 popular US models, per EV Cable Hub. Over 5 years, used still comes out about $15,439 ahead.\n\nA 3-year-old Model Y averaged $26,000 vs $43,490 new. Battery health on those 3-year-old cars averaged 94.1%, so most of the gap is the first owner eating the depreciation.\n\n{what I paid for my Model Y and whether I'd buy used next time}\n\nWould you buy a 3-year-old EV, or pay up for new and the full warranty?",
+      "links": [
+        "https://evcablehub.co.uk/blogs/journal/new-vs-used-ev-cost-us"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a Model Y price pair his followers know, and a used vs new question every shopper has an opinion on.",
+      "pixel": "Photo of my Model Y in the driveway with the odometer or window sticker in a second shot: 'What I paid, and whether I'd buy a 3-year-old one next time.'",
+      "premium_target": "Verified EV owners or used-EV shoppers posting about used Tesla or used EV prices (add your own Model Y take, never a bare one-liner).",
+      "math_flag": "No our-own math. All figures ($17,706, $15,439, $26,000, $43,490, 94.1%) come straight from EV Cable Hub.",
+      "status": "ready",
+      "checkedAt": "2026-12-27",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-ev-registration-fees-jan-2027",
+      "title": "$280: EV registration fees rise Jan 1",
+      "topic": "EV owner costs: registration fees",
+      "angle": "Starting Jan 1, registering an EV costs more in several states. Utah jumps $100.",
+      "bullets": [
+        "Utah EV fee goes from $180 to $280 a year (Learn My EV, Dec 26).",
+        "Tennessee goes from $200 to $274. New Mexico starts charging EVs $70.",
+        "Vermont drops its flat fee and bills EVs 1.4 cents a mile, capped at $178.",
+        "Colorado is not on the Jan 1 change list. Brian fills in his own fee."
+      ],
+      "body": "$280 a year. That's Utah's new EV registration fee on Jan 1, up from $180. Tennessee goes to $274, and New Mexico starts charging EVs $70. {what my state charges to register my Model Y} Fair share for the roads, or too much?",
+      "framework_body": "$280 a year. That's what Utah will charge to register an EV starting Jan 1, up from $180.\n\nTennessee goes from $200 to $274. New Mexico starts charging EVs $70. Vermont drops its flat fee and bills 1.4 cents a mile, capped at $178.\n\n{what my state charges to register my Model Y} vs {what I used to spend on gas in a month}\n\nEV owners don't pay gas tax, so states want road money somehow. Fair share, or too much?",
+      "links": [
+        "https://www.learnmyev.com/post/ev-registration-fees-january-2027-utah-tennessee-vermont-new-mexico",
+        "https://evvsgascarcost.com/ev-registration-fees-january-2027-by-state"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "A bill some owners pay starting Jan 1, dollar opener, and a fair-share question both EV and gas drivers answer.",
+      "pixel": "Photo of my registration renewal notice with personal info covered: '{my fee}. Here's what it costs to register an EV now.'",
+      "premium_target": "Verified EV news accounts or owners posting about state EV fees (add your own fee vs gas savings take, never a bare one-liner).",
+      "math_flag": "No our-own math. Fee figures from Learn My EV (Dec 26); Brian fills in his own state's fee.",
+      "status": "ready",
+      "checkedAt": "2026-12-27",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-solar-buy-vs-prepaid-lease-dec-2026",
+      "title": "$4.25 to $3.50 a watt: Buy solar or prepaid lease",
+      "topic": "Side-by-side debate: buy home solar outright vs prepaid lease",
+      "angle": "Home solar stickers fell, but buyers no longer get the 30% federal credit. Prepaid leases are how many buyers now pay.",
+      "bullets": [
+        "Solar.com, Dec 26: median price of a bought system without a battery fell from $4.25 per watt in early 2023 to $3.50 at the end of 2025, about 18%.",
+        "On a 7 kW system that's about $29,750 down to $24,500 before any credit (our math).",
+        "The 30% federal credit for homeowners who buy ended for systems installed after Dec 31, 2025. A company that owns the panels can still claim a business credit and pass some through a lease or prepaid plan.",
+        "About 79,000 US homes added solar July to September 2026, down over 60% from the 2023 peak.",
+        "Solar.com says 84% of its 2026 contracts were prepaid. That's its own customer mix, mostly California, not the whole US."
+      ],
+      "body": "$4.25 a watt in early 2023, down to $3.50 by late 2025. Home solar stickers fell 18%, but buyers lost the 30% federal credit after 2025. {how I paid for my solar}. Buy the panels outright, or take a prepaid lease?",
+      "framework_body": "$4.25 a watt in early 2023. $3.50 by late 2025. Home solar stickers came down about 18%, per Solar.com.\n\nThe catch: buyers lost the 30% federal tax credit for systems installed after 2025. The installer can still claim a business credit on panels it owns, which is why prepaid leases are how a lot of people pay now.\n\n{how I paid for my solar and what I'd do today}\n\nBuy the panels outright, or take a prepaid lease and let the company keep the credit?",
+      "links": [
+        "https://www.solar.com/learn/home-solar-statistics/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar-per-watt opener, a clear catch, and a buy vs lease question solar owners argue about.",
+      "pixel": "Photo of my roof array or Enphase app screen: '{how I paid for it}. Would I buy or lease if I did it today?'",
+      "premium_target": "Verified solar installers or home-energy creators posting about solar prices after the tax credit ended (add your own owner take, never a bare one-liner).",
+      "math_flag": "Our math: 7 kW examples ($29,750 and $24,500 = per-watt price x 7,000 W). Other figures from Solar.com.",
+      "status": "ready",
+      "checkedAt": "2026-12-27",
+      "window": "Brian picks"
+    }
+  ]
+}
