@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-28",
+  "label": "Mon Dec 28, 2026 - 3 lane drafts (Growth Plan, EV/energy lane)",
+  "growth_bets": [
+    "D1 (MAIN, aftermarket add-ons): same blunt everyday owner-debate shape as the Dec 26 spare tire post (8,783 views vs 66 median). His real 25 years in auto parts gives it authority, and gas drivers can answer too.",
+    "D2 (Equinox EV vs Model Y Standard): brand-camp debates are his biggest posts; Chevy vs Tesla at a real delivered price, with the Tesla plug now built in, pulls replies from both sides."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV or car ownership/charging. Side-by-side debates: D1 MAIN aftermarket add-ons worth it or junk, D2 Equinox EV vs Model Y Standard; D3 dealer paint protection pay it or walk. Grok Bot dip: NO today. Live X rescan since Dec 27 00:00 MT: Colorado plug-in solar for renters, Rivian Point to Point Colorado tracker, BYD free city driving vs subscriptions live and avoided (two off-lane AI posts ignored). Held: BYD flash charging (China, BYD posted Dec 27), winter solar 9.6 kW (repeat), Cybercab delivery (off-lane). CoS Dec 28 pack checked, zero overlap. No post-time suggestions (window = Brian picks).",
+  "drafts": [
+    {
+      "id": "ready-aftermarket-addons-dec-2026",
+      "title": "25 years in auto parts: add-ons worth it or junk",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): aftermarket add-ons, worth it or junk, EV and gas drivers",
+      "angle": "A guy with 25+ years behind the auto parts counter says most add-ons are junk. Which one actually earned its keep?",
+      "bullets": [
+        "Brian's own reply late Dec 27 MT: \"Most aftermarket parts are a solution looking for a problem. 25+ years in auto parts.\" (reply only, about 41 views, so fresh as an original).",
+        "BGR (Dec 21, 2026) list of Tesla add-ons owners say are worth it: Spigen console organizer $39.99, Vicseed phone mount from $44.99, mud flaps from $32.99 for four, Model Y sunshade $38.99.",
+        "Same shape as the Dec 26 spare tire post (8,783 views vs 66 median): blunt confession, photo, a question EV and gas drivers both answer."
+      ],
+      "body": "25+ years in auto parts taught me most aftermarket stuff is a solution looking for a problem. I've bought {XX} add-ons for my Model Y. The only one I'd buy again: {the one}. {photo of it} EV or gas, what's the one add-on you'd actually buy twice?",
+      "framework_body": "25+ years in auto parts taught me most aftermarket stuff is a solution looking for a problem. I sold enough of the junk.\n\n{one add-on I sold for years that never did what the box said}\n\nI've bought {XX} add-ons for my Model Y. The only one I'd buy again: {the one}. {photo of it}\n\nEV or gas, what's the one add-on you'd actually buy twice?",
+      "links": [
+        "https://www.bgr.com/2348999/tesla-accessories-drivers-say-are-worth-every-penny/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "First-hand credential, a confession blank, a photo, and a question every driver has an opinion on.",
+      "pixel": "Hold up the one add-on he'd buy again, 20 seconds: 'Sold car parts 25 years. Here's the only thing I'd buy twice.'",
+      "premium_target": "The @DomDoesMedia aftermarket post he already replied to, or a verified Tesla accessory creator (check verified before quoting; add his own take, never a bare one-liner).",
+      "math_flag": "No our-own math. Prices are BGR's.",
+      "status": "ready",
+      "checkedAt": "2026-12-28",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-equinox-ev-vs-model-y-standard-dec-2026",
+      "title": "$37,195 vs $41,630: Equinox EV vs Model Y Standard",
+      "topic": "Side-by-side debate: cheapest Chevy EV vs cheapest Model Y, delivered price",
+      "angle": "The cheapest Chevy EV and the cheapest Model Y are now about $4,400 apart delivered, and the Chevy plugs into Superchargers with no adapter.",
+      "bullets": [
+        "2027 Equinox EV LT 1 FWD: $35,395 + $1,800 destination = $37,195; 319 mi EPA range; second price hike since August (Learn My EV, Nov 29, 2026).",
+        "2027 Equinox EV has a built-in NACS (Tesla-style) port, so it uses Superchargers without an adapter (Learn My EV).",
+        "2027 Model Y Standard RWD: $39,990, $41,630 with destination (Evegard, checked Dec 24, 2026).",
+        "Our math: $41,630 minus $37,195 = $4,435."
+      ],
+      "body": "$37,195 delivered for a 2027 Chevy Equinox EV. $41,630 for a Model Y Standard. About $4,400 apart, and the Chevy now has the Tesla plug built in. I went Tesla because {my real reason}. {photo of my Model Y} Take the Chevy and pocket the cash, or pay up for the Tesla?",
+      "framework_body": "$37,195 delivered for a 2027 Chevy Equinox EV. $41,630 for a Model Y Standard. About $4,400 apart.\n\nAnd the Chevy now has the Tesla plug built in, so it pulls into a Supercharger with no adapter. On paper it's rated 319 miles.\n\nI went Tesla because {my real reason}. The thing I'd miss going Chevy: {the Tesla thing I'd miss}. {photo of my Model Y}\n\nTake the Chevy and pocket the cash, or pay up for the Tesla?",
+      "links": [
+        "https://www.learnmyev.com/post/chevy-equinox-ev-price-increase-lt1-35395-2027",
+        "https://evegard.com/us/model/tesla-model-y/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, clean side-by-side, and both brand camps will answer.",
+      "pixel": "Standing by his Model Y: 'Chevy's cheapest EV is $4,400 less than this. Here's why I'd still {pick or not pick} it.'",
+      "premium_target": "Verified EV reviewers or GM-focused EV accounts posting 2027 Equinox EV pricing (add the delivered-price gap, never a bare one-liner).",
+      "math_flag": "Our math: the $4,435 gap ($41,630 minus $37,195). Prices are from Learn My EV and Evegard.",
+      "status": "ready",
+      "checkedAt": "2026-12-28",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-dealer-paint-protection-dec-2026",
+      "title": "$951: Dealer paint protection, pay it or walk",
+      "topic": "Everyday owner debate: dealer paint protection add-on, pay it or walk",
+      "angle": "A dealer tried to add $2,000 of paint protection to a used Model Y. It's optional, and a typical quoted charge is $951. EV and gas buyers both get this pitch.",
+      "bullets": [
+        "UsedCarsForSaleDealers (updated Dec 15, 2026), citing CarEdge quotes: typical quoted paint protection is $951, and it is optional; the FTC says buyers can usually buy the car without add-ons.",
+        "Brian replied late Dec 27 MT to an @Ledge_Andary post saying a dealer tried to add a $2,000 paint protection charge to a used Model Y. The $2,000 is that post's claim, not a national average.",
+        "Buying new from Tesla means the price on the screen is the price, per that post."
+      ],
+      "body": "$951. That's a typical dealer paint protection charge, and it's optional. One dealer tried to add $2,000 of it to a used Model Y. {the dealer add-on I got pushed}. Pay it, or walk?",
+      "framework_body": "$951. That's a typical dealer paint protection charge, and it's optional. The FTC says you can usually buy the car without the add-ons.\n\nOne dealer tried to tack $2,000 of it onto a used Model Y.\n\n{the dealer add-on I got pushed, and what I did}\n\nPay it, or walk?",
+      "links": [
+        "https://usedcarsforsaledealers.com/dealer-fees/",
+        "https://x.com/Ledge_Andary/status/2137352117866340680"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a blunt confession blank, and a pay-or-walk question both EV and gas buyers answer.",
+      "pixel": "Photo of a dealer add-on sticker or buyer's order with personal info covered: 'Paint protection is optional. Here's the line I'd cross out.'",
+      "premium_target": "The @Ledge_Andary used Model Y paint-protection post, or a verified car-buying account posting dealer add-on fees.",
+      "math_flag": "No our-own math. $951 is a CarEdge-cited typical quote; $2,000 is one X post's claim.",
+      "status": "ready",
+      "checkedAt": "2026-12-28",
+      "window": "Brian picks"
+    }
+  ]
+}
