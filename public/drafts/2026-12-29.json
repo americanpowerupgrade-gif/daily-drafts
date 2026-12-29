@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "label": "Tue Dec 29, 2026 - 3 lane drafts (Growth Plan, EV owner-debate lane)",
+  "growth_bets": [
+    "D1 cabin air filter, shop vs DIY (MAIN): dollar opener, dirty-filter photo, pay-or-DIY confession. Same blunt everyday owner-debate shape as the Dec 26 spare tire post (8,783 views vs 66 median), and both EV and gas drivers have paid a shop for this, which draws verified replies.",
+    "D2 phone vs key card vs fob: $175 vs a free phone key is a small, concrete split Tesla owners argue about, and gas drivers answer with their own fob. One-word replies are easy, which helps saves and verified replies."
+  ],
+  "held": "Growth plan: exactly 3 drafts, 3 of 3 EV owner-cost. Side-by-side debate: D1 MAIN cabin air filter shop vs DIY (D3 wash club vs hose is a second). D2 phone vs key card vs fob. Grok Bot dip: NO today. Live rescan Dec 28 00:00 through Dec 29 ~5:55 AM MT: Stellantis/Leapmotor, BMW iX5 Out of Spec race, aftermarket MagBak (Dec 28 D1), Equinox EV vs Model Y Standard (Dec 28 D2), Colorado plug-in solar for renters all live and avoided. Pack review replaced insurance (Dec 15 repeat) and charge limit (Dec 13 repeat). CoS Dec 29 pack checked, zero overlap; Synapse $1/W solar held for CoS. Window = Brian picks.",
+  "drafts": [
+    {
+      "id": "ready-cabin-filter-shop-vs-diy-dec-2026",
+      "title": "Cabin air filter: pay the shop or do it yourself",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): cabin air filter, shop vs DIY, EV and gas drivers",
+      "angle": "A cabin air filter is a cheap part, and the shop bill is mostly labor. Pay the shop, or spend 20 minutes and do it yourself?",
+      "bullets": [
+        "RepairPal (estimates updated Sept 3, 2026): average cabin air filter replacement $91 to $114, labor $45 to $66, parts $47 to $48, before taxes and fees.",
+        "EV Seekers (updated Nov 8, 2026): Model 3/Y needs two filters, about $34 to $36 for the pair from Tesla's shop. Tesla Service typically $150 to $200 installed (owner-reported range, not a Tesla menu price).",
+        "Tesla's DIY guide puts the job at about 15 to 20 minutes; Tesla recommends every 2 years for standard cabin filters.",
+        "Longer version only: Tesla's instructions warn an orange high-voltage cable runs near the filter cover and must not be stretched or damaged."
+      ],
+      "body": "$91 to $114. That's RepairPal's average for a shop to swap a cabin air filter. The Model Y pair runs about $34 to $36 in parts if I do it myself. I {do it myself or pay the shop}. {photo of my dirty old cabin filter} Pay the shop, or do it yourself?",
+      "links": [
+        "https://repairpal.com/estimator/cabin-air-filter-replacement-cost",
+        "https://evseekers.com/tesla-air-filter-replacement-cost/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a blunt confession blank, a dirty-filter photo, and a pay-or-DIY question both EV and gas drivers answer.",
+      "pixel": "Hold the dirty old filter next to a new one, 15s to camera: 'Shop wanted real money for this. It took me {XX} minutes. Would you pay them?'",
+      "premium_target": "A verified Tesla or car-care creator posting DIY maintenance tips (check verified status; add his own take, never a bare one-liner).",
+      "math_flag": "No our-own math. Ranges are RepairPal and EV Seekers; $150 to $200 Tesla Service is owner-reported.",
+      "framework_body": "$91 to $114. That's RepairPal's average for a shop to swap a cabin air filter. The Model Y pair runs about $34 to $36 in parts if I do it myself. I {do it myself or pay the shop}. {photo of my dirty old cabin filter} Pay the shop, or do it yourself?",
+      "status": "ready",
+      "checkedAt": "2026-12-29",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-phone-keycard-fob-dec-2026",
+      "title": "$175 fob vs free phone key: what unlocks your car",
+      "topic": "Everyday owner-debate: phone key vs key card vs fob",
+      "angle": "A replacement Model Y key fob is $175 from Tesla, and the phone key costs nothing. Owners still split on what they actually carry. Gas drivers have their own fob stories.",
+      "bullets": [
+        "EV Speedy (Dec 12, 2026, US Tesla Shop list prices): Model 3/Y key fob $175; phone key free through the Tesla app; you pair a new key yourself on the touchscreen.",
+        "CarKeyReplacementCost.com (Tesla shop read Dec 3, 2026) also lists the fob at $175. The two pages disagree on what the $40 key card listing includes, so the card price stays out of the body.",
+        "Tesla Shop blocked our fetch, so $175 rests on two free pages agreeing.",
+        "Gas comparison, not in body: smart key replacement about $200 to $400 with programming (KBB July 2025 as cited by Real Repair Cost; secondhand)."
+      ],
+      "body": "$175. That's a replacement Model Y key fob from Tesla. The phone key costs nothing. My confession: {the key I actually use, and why}. {photo of my phone or key card at the door} Phone, key card, or fob. What unlocks your car?",
+      "links": [
+        "https://www.evspeedy.com/tesla-key-fob-replacement-cost/",
+        "https://carkeyreplacementcost.com/tesla-model-3-key-replacement-cost"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a personal confession blank, a simple photo, and a three-way question EV and gas drivers can answer in one word.",
+      "pixel": "Phone in hand at the Model Y door as it unlocks, or the key card tapped on the pillar, 10s: '$175 for a fob, or my phone for free. Here's what I actually use.'",
+      "premium_target": "A verified Tesla owner account posting about phone key or key card habits (check verified status first).",
+      "math_flag": "No our-own math.",
+      "framework_body": "$175. That's a replacement Model Y key fob from Tesla. The phone key costs nothing. My confession: {the key I actually use, and why}. {photo of my phone or key card at the door} Phone, key card, or fob. What unlocks your car?",
+      "status": "ready",
+      "checkedAt": "2026-12-29",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-car-wash-club-vs-diy-dec-2026",
+      "title": "$22.95 a month wash club vs the driveway hose",
+      "topic": "Everyday owner-debate: monthly car wash club vs DIY vs wait for spring",
+      "angle": "Winter road grime season. Is a monthly wash club worth it, or is the driveway hose fine? EV and gas drivers both have a take.",
+      "bullets": [
+        "CarWashPrices (checked Dec 28, 2026): cheapest unlimited plan median $22.95/month across 1,252 prices in 54 US cities; half fall between $19.99 and $25.00.",
+        "$22.95 x 12 = $275.40 a year (our math).",
+        "Automobiles Illustrated (Oct 13): average unlimited membership $34.00/month, premium tiers $43.29; express tunnel memberships up 23% since 2020."
+      ],
+      "body": "$22.95 a month. That's the median unlimited car wash plan across 54 US cities. Winter grime on my Model Y means I wash it {how often}. {photo of my dirty rear bumper} Wash club, hose in the driveway, or let it ride till spring?",
+      "links": [
+        "https://carwashprices.com/unlimited-car-wash-cost/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a real winter photo, and a question anyone with a car answers.",
+      "pixel": "10s walkaround of the dirty Model Y: '$23 a month for a wash club, or do I just hose it off? Settle this.'",
+      "premium_target": "A verified Tesla detailing or car-care creator posting winter wash tips.",
+      "math_flag": "Our math: $275.40 a year.",
+      "framework_body": "$22.95 a month. That's the median unlimited car wash plan across 54 US cities. Winter grime on my Model Y means I wash it {how often}. {photo of my dirty rear bumper} Wash club, hose in the driveway, or let it ride till spring?",
+      "status": "ready",
+      "checkedAt": "2026-12-29",
+      "window": "Brian picks"
+    }
+  ]
+}
