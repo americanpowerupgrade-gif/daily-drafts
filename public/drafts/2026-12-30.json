@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-30",
+  "label": "Wed Dec 30, 2026 - 3 lane drafts (Growth Plan, owner-debate + quote post)",
+  "growth_bets": [
+    "D1 rock chip (MAIN): $45 vs up to $1,600, a close-up of a real chip, and a 3-way choice. Same blunt everyday owner-debate shape as the Dec 26 spare tire post (8,783 views vs 66 median), and every driver, EV or gas, has a chip story.",
+    "D3 quote post on @SawyerMerritt (about 1.17M followers, about 72,500 views on the post at review): his own door handle photo and a simple flush vs pull question gives that audience an easy reason to reply or repost, aiming at verified Home Timeline impressions."
+  ],
+  "held": "Growth plan + Dec 29 rules: exactly 3 drafts, originals + 1 quote post, no news as main. Side-by-side debate: D1 MAIN rock chip fix vs ride it out (D2 cash vs finance is a second). D3 daily quote post on @SawyerMerritt. Grok Bot dip: NO today. Pack review (5:55 AM) replaced tire rotation (repeat) and AMG GT charging quote (repeated live charging posts). Live rescan Dec 29 00:00 through Dec 30 ~6:35 AM MT: 500 kW Superchargers, Q4 stalls + IONNA, Utah EV fee, VW ID. Up all avoided; two new morning replies only. CoS Dec 30 pack checked, zero overlap. Window = Brian picks.",
+  "drafts": [
+    {
+      "id": "ready-rock-chip-fix-or-ride-dec-2026",
+      "title": "Rock chip: fix it now or ride it out",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): fix a windshield rock chip now vs ride it out, EV and gas drivers",
+      "angle": "Winter driving means gravel and rock chips. A cheap repair now vs a big windshield bill later. Every driver, EV or gas, has a chip story.",
+      "bullets": [
+        "Chip repair runs about $45 to $150 for the first chip at four glass shops with posted prices, $10 to $30 per extra chip (CostCheckr, Oct 9, 2026).",
+        "With comprehensive coverage, Progressive, GEICO and Travelers charge no deductible for a chip that can be repaired (same source).",
+        "Model Y windshield: NuVision Auto Glass estimates $650 to $1,600 with glass, labor and camera calibration; calibration alone $150 to $450 (CostCheckr, Dec 12, 2026). One glass company's estimate, not a Tesla price or national average.",
+        "Tesla's Windshield Protection Plan is $16 a month for a Model Y, including unlimited eligible chip repair (same source)."
+      ],
+      "body": "$45 to $150 to fix a rock chip. $650 to $1,600 for a new Model Y windshield once you add camera calibration. I-70 has given me {how many} chips this winter. {photo of the chip on my windshield} Fix it now, run it through insurance, or ride it till it cracks?",
+      "links": [
+        "https://costcheckr.com/windshield-chip-repair-cost/",
+        "https://costcheckr.com/tesla-model-y-windshield-replacement-cost/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a close-up photo of a real chip, and a 3-way question every driver can answer.",
+      "pixel": "Optional 10s close-up of the chip (coin beside it for scale), then pull back to the Model Y: 'Fix a small chip now, or wait till it cracks?' Only if he really has a chip; otherwise adjust the wording.",
+      "premium_target": "A verified Tesla owner or road-trip creator posting I-70 or winter driving clips (add his own take, never a bare one-liner).",
+      "math_flag": "No our-own math. Ranges are CostCheckr's cited shop and NuVision estimates.",
+      "framework_body": "$45 to $150 to fix a rock chip. $650 to $1,600 for a new Model Y windshield once you add camera calibration. I-70 has given me {how many} chips this winter. {photo of the chip on my windshield} Fix it now, run it through insurance, or ride it till it cracks?",
+      "status": "ready",
+      "checkedAt": "2026-12-30",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-cash-vs-finance-car-dec-2026",
+      "title": "Pay cash for the car, or finance it",
+      "topic": "Side-by-side debate (everyday owner-debate): pay cash vs finance your next car, EV or gas",
+      "angle": "A household money choice every EV and gas buyer faces: empty savings to skip interest, or take the loan and keep cash on hand. Brian fills in how he actually paid.",
+      "bullets": [
+        "Average US monthly car loan payment: $773 new, $551 used, for loans originated Q3 2026 (Experian data via NerdWallet, updated Dec 7, 2026).",
+        "Average rate: 6.36% new, 11.16% used. Average loan amount: $43,898 new, $28,358 used (same source).",
+        "Average term: 69.26 months new, 68.02 months used (same source).",
+        "Brian's own payment method is left as a blank."
+      ],
+      "body": "$773 a month. That's the average US payment on a new car loan. My confession: {how I paid for my Model Y, and why}. {photo of my Model Y} EV or gas, pay cash for your next car, or finance it and keep your savings?",
+      "links": [
+        "https://www.nerdwallet.com/auto-loans/learn/average-monthly-car-payment"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener and a car-payment question EV and gas drivers both have an answer to.",
+      "pixel": "Optional 10s beside the Model Y: '$773 a month is the average new car payment. Pay cash, or take the loan?'",
+      "premium_target": "A verified EV or car creator discussing what owners pay each month (add his own take).",
+      "math_flag": "No our-own math. All figures Experian via NerdWallet.",
+      "framework_body": "$773 a month. That's the average US payment on a new car loan. My confession: {how I paid for my Model Y, and why}. {photo of my Model Y} EV or gas, pay cash for your next car, or finance it and keep your savings?",
+      "status": "ready",
+      "checkedAt": "2026-12-30",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-quote-sawyer-door-handles-dec-2026",
+      "title": "Quote post: flush door handles or plain pull handles",
+      "topic": "Daily quote post on a big EV creator (@SawyerMerritt): flush vs plain pull door handles, everyday use",
+      "angle": "Quote @SawyerMerritt's fresh post on Tesla door handles and turn it into an everyday owner debate: do flush handles work for you and your passengers, or would you rather grab a plain handle? About daily use, not the investigation.",
+      "bullets": [
+        "Post to quote: https://x.com/SawyerMerritt/status/2137934406232784980 (verified, about 1.17M followers, Dec 29, 2026, about 72,500 views at review).",
+        "Sawyer reports NHTSA widened its Tesla door handle probe to 3.7 million vehicles (from 174k) and moved it to engineering analysis.",
+        "In China, Tesla said it would add labels for emergency mechanical releases and an OTA update to lower windows after a crash. Sawyer's view that NHTSA will likely accept similar US fixes is his opinion, not fact.",
+        "Brian's draft doesn't retell the news or take a side on the probe. His opinion of the handles is a blank."
+      ],
+      "body": "My Model Y has flush door handles. My confession: {what I really think of them}. {photo of my Model Y door handle} EV or gas, any passenger should be able to open a door. Keep flush handles, or go back to plain pull handles?",
+      "links": [
+        "https://x.com/SawyerMerritt/status/2137934406232784980"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "A daily-use part, his own take and photo, and a two-sided question in front of a large verified EV audience.",
+      "pixel": "Optional 10s clip opening the Model Y driver door: 'Flush handles or a plain handle you can grab?'",
+      "premium_target": "This is the quote target: @SawyerMerritt.",
+      "math_flag": "No our-own math.",
+      "framework_body": "My Model Y has flush door handles. My confession: {what I really think of them}. {photo of my Model Y door handle} EV or gas, any passenger should be able to open a door. Keep flush handles, or go back to plain pull handles?",
+      "status": "ready",
+      "checkedAt": "2026-12-30",
+      "window": "Brian picks"
+    }
+  ]
+}
