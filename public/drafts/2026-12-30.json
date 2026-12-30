@@ -2,33 +2,34 @@
   "date": "2026-12-30",
   "label": "Wed Dec 30, 2026 - 3 lane drafts (Growth Plan, owner-debate + quote post)",
   "growth_bets": [
-    "D1 rock chip (MAIN): $45 vs up to $1,600, a close-up of a real chip, and a 3-way choice. Same blunt everyday owner-debate shape as the Dec 26 spare tire post (8,783 views vs 66 median), and every driver, EV or gas, has a chip story.",
+    "D1 extended warranty (MAIN): $60 a month or $2,880 over four years vs saving for repairs, a photo of his car, and a two-sided choice. Every driver, EV or gas, faces this choice when a factory warranty ends.",
     "D3 quote post on @SawyerMerritt (about 1.17M followers, about 72,500 views on the post at review): his own door handle photo and a simple flush vs pull question gives that audience an easy reason to reply or repost, aiming at verified Home Timeline impressions."
   ],
-  "held": "Growth plan + Dec 29 rules: exactly 3 drafts, originals + 1 quote post, no news as main. Side-by-side debate: D1 MAIN rock chip fix vs ride it out (D2 cash vs finance is a second). D3 daily quote post on @SawyerMerritt. Grok Bot dip: NO today. Pack review (5:55 AM) replaced tire rotation (repeat) and AMG GT charging quote (repeated live charging posts). Live rescan Dec 29 00:00 through Dec 30 ~6:35 AM MT: 500 kW Superchargers, Q4 stalls + IONNA, Utah EV fee, VW ID. Up all avoided; two new morning replies only. CoS Dec 30 pack checked, zero overlap. Window = Brian picks.",
+  "held": "Growth plan + Dec 29 rules: exactly 3 drafts, originals + 1 quote post, no news as main. Side-by-side debate: D1 MAIN extended warranty vs save for repairs (D2 cash vs finance is a second). D3 daily quote post on @SawyerMerritt. Grok Bot dip: NO today. Pack review (5:55 AM) replaced tire rotation (repeat) and AMG GT charging quote (repeated live charging posts). Live rescan Dec 29 00:00 through Dec 30 ~6:35 AM MT: 500 kW Superchargers, Q4 stalls + IONNA, Utah EV fee, VW ID. Up all avoided; two new morning replies only. CoS Dec 30 pack checked, zero overlap. Window = Brian picks. Replaced D1 on Dec 30 at Brian's request because he has no rock chips.",
   "drafts": [
     {
-      "id": "ready-rock-chip-fix-or-ride-dec-2026",
-      "title": "Rock chip: fix it now or ride it out",
-      "topic": "Side-by-side debate (MAIN, everyday owner-debate): fix a windshield rock chip now vs ride it out, EV and gas drivers",
-      "angle": "Winter driving means gravel and rock chips. A cheap repair now vs a big windshield bill later. Every driver, EV or gas, has a chip story.",
+      "id": "ready-extended-warranty-or-save-for-repairs-dec-2026",
+      "title": "Extended warranty: buy it or save for repairs",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): buy an extended warranty vs save the money for repairs, EV and gas drivers",
+      "angle": "Every factory warranty ends eventually. Pay a monthly fee for extra coverage or bank that money for repairs. Tesla's Model Y plan is the example, and the choice applies to every EV and gas owner.",
       "bullets": [
-        "Chip repair runs about $45 to $150 for the first chip at four glass shops with posted prices, $10 to $30 per extra chip (CostCheckr, Oct 9, 2026).",
-        "With comprehensive coverage, Progressive, GEICO and Travelers charge no deductible for a chip that can be repaired (same source).",
-        "Model Y windshield: NuVision Auto Glass estimates $650 to $1,600 with glass, labor and camera calibration; calibration alone $150 to $450 (CostCheckr, Dec 12, 2026). One glass company's estimate, not a Tesla price or national average.",
-        "Tesla's Windshield Protection Plan is $16 a month for a Model Y, including unlimited eligible chip repair (same source)."
+        "Tesla's US Extended Service Agreement is $60 a month for a Model Y, plus a deductible per covered visit (EV Speedy, Nov 29, 2026). Monthly prices vary by model: $50 Model 3, $125 Model S, $150 Model X.",
+        "$720 a year and $2,880 over 48 months, before tax and deductibles. EV Speedy lists these totals as its own math; $60 x 12 = $720 and $60 x 48 = $2,880.",
+        "The plan starts when the 4-year, 50,000-mile Basic warranty ends and covers mechanical breakdowns until 8 years or 100,000 miles, whichever comes first. It excludes wear items such as tires and brake pads; the high voltage battery and drive unit have their own warranties (same source).",
+        "Consumer Reports says an extended warranty can add $2,000 or more to a car's price, plus interest if financed (via Atlanta News First, Oct 30, 2026).",
+        "Replacement requested by Brian: he has no rock chips on his windshield. His own view on extended warranties is left as a blank."
       ],
-      "body": "$45 to $150 to fix a rock chip. $650 to $1,600 for a new Model Y windshield once you add camera calibration. I-70 has given me {how many} chips this winter. {photo of the chip on my windshield} Fix it now, run it through insurance, or ride it till it cracks?",
+      "body": "$60 a month. That's Tesla's extended warranty for a Model Y, or $2,880 over four years. My confession: {how I handle big repair bills}. {photo of my Model Y} EV or gas, pay for peace of mind or bank the cash and cover repairs yourself?",
       "links": [
-        "https://costcheckr.com/windshield-chip-repair-cost/",
-        "https://costcheckr.com/tesla-model-y-windshield-replacement-cost/"
+        "https://www.evspeedy.com/tesla-extended-warranty/",
+        "https://www.atlantanewsfirst.com/2026/10/30/no-tricks-just-contracts-what-ask-before-buying-an-extended-car-warranty/"
       ],
       "ocr": "Strong",
-      "ocr_why": "Dollar opener, a close-up photo of a real chip, and a 3-way question every driver can answer.",
-      "pixel": "Optional 10s close-up of the chip (coin beside it for scale), then pull back to the Model Y: 'Fix a small chip now, or wait till it cracks?' Only if he really has a chip; otherwise adjust the wording.",
-      "premium_target": "A verified Tesla owner or road-trip creator posting I-70 or winter driving clips (add his own take, never a bare one-liner).",
-      "math_flag": "No our-own math. Ranges are CostCheckr's cited shop and NuVision estimates.",
-      "framework_body": "$45 to $150 to fix a rock chip. $650 to $1,600 for a new Model Y windshield once you add camera calibration. I-70 has given me {how many} chips this winter. {photo of the chip on my windshield} Fix it now, run it through insurance, or ride it till it cracks?",
+      "ocr_why": "Dollar opener, a photo of his own car, and a money question every driver can answer whether they drive an EV or a gas car.",
+      "pixel": "Optional 10s clip beside the Model Y: '$60 a month for an extended warranty. Would you pay it, or save that money for repairs?'",
+      "premium_target": "A verified EV or car creator discussing long-term ownership costs or what happens after a factory warranty ends (add his own take, never a bare one-liner).",
+      "math_flag": "The $2,880 figure is 48 months x $60, before tax and deductibles. The full 48 months applies only if the car does not reach 100,000 miles first.",
+      "framework_body": "$60 a month. That's Tesla's extended warranty for a Model Y, or $2,880 over four years. My confession: {how I handle big repair bills}. {photo of my Model Y} EV or gas, pay for peace of mind or bank the cash and cover repairs yourself?",
       "status": "ready",
       "checkedAt": "2026-12-30",
       "window": "Brian picks"
