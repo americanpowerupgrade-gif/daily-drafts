@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-31",
+  "label": "Thu Dec 31, 2026 - 3 lane drafts (Growth Plan, owner-debate + quote post)",
+  "growth_bets": [
+    "D1 food in the car (MAIN): a $100 to $250 cleaning bill and a real photo of his seats. Families have firm rules about eating in the car, so this can pull replies and reposts from both EV and gas drivers.",
+    "D3 quote on @Motor1com car colors (about 43,000 views and 87 replies at review): his own Model Y and a $2,000 bold-paint question puts him in front of a general car audience that includes gas drivers, aiming at verified Home Timeline impressions."
+  ],
+  "held": "Growth plan + Dec 29 rules: exactly 3 drafts, originals + 1 quote post, no news as main. Side-by-side debates: D1 MAIN eating in the car vs banning food; D2 touchscreen vs physical buttons. D3 daily quote post on @Motor1com car colors. Grok Bot dip: NO today. Pack review (5:54 AM) replaced charging vs gas (repeat), floor liners (overlap), and Sawyer Merritt FSD quote. Live rescan Dec 30 00:00 through Dec 31 ~6:30 AM MT: Rivian Home Base, bidirectional + solar, Grok outage email avoided; only replies since. CoS Dec 31 pack checked, zero overlap. Window = Brian picks.",
+  "drafts": [
+    {
+      "id": "ready-eating-in-the-car-or-ban-food-dec-2026",
+      "title": "Eating in the car, or is food banned?",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): eating in the car vs banning food, EV and gas drivers",
+      "angle": "A household rule every car owner has: crumbs and spills are part of owning a car, or food stays outside. Both EV and gas drivers, including families with kids, have an answer.",
+      "bullets": [
+        "Professional interior car cleaning generally costs $100 to $250 for a sedan, crossover, or SUV in the US (ThePricer, updated Oct 11, 2026).",
+        "Deep cleaning with difficult stains or pet hair can cost $250 to $430 or more (same source).",
+        "Brian's own rule about food in the car stays a blank. Use a real photo of the seats as they are."
+      ],
+      "body": "$100 to $250 to get your car's interior professionally cleaned. My confession: {the honest truth about food in my Model Y}. {photo of my Model Y seats} Crumbs find a way into every seat. EV or gas, is eating in the car fine, or do you ban food?",
+      "links": [
+        "https://www.thepricer.org/how-much-does-interior-car-detailing-cost/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a real photo, and a small everyday rule both EV and gas drivers argue about.",
+      "pixel": "Optional 10s pan across the Model Y seats: 'Eating in the car, yes or no?'",
+      "premium_target": "None needed; let it stand as an original.",
+      "math_flag": "No own math. Cleaning range is from ThePricer.",
+      "framework_body": "$100 to $250 to get your car's interior professionally cleaned. My confession: {the honest truth about food in my Model Y}. {photo of my Model Y seats} Crumbs find a way into every seat. EV or gas, is eating in the car fine, or do you ban food?",
+      "status": "ready",
+      "checkedAt": "2026-12-31",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-touchscreen-or-physical-buttons-dec-2026",
+      "title": "Touchscreen controls or physical buttons?",
+      "topic": "Side-by-side debate: touchscreen controls vs physical buttons and knobs, EV and gas drivers",
+      "angle": "Every driver adjusts the heat or the volume. Some like a clean touchscreen, others want a knob they can find by feel. Older drivers and families use the same controls.",
+      "bullets": [
+        "Tesla's Model Y shows the cabin temperature at the bottom of the touchscreen; touching it opens the climate controls (GetTesla, Dec 21, 2026).",
+        "Auto Express reported Oct 12, 2026 that industry safety experts don't treat climate and media volume as time critical, while Euro NCAP emphasizes physical controls for some urgent driving functions.",
+        "Brian's opinion of the touchscreen controls stays a blank."
+      ],
+      "body": "My Model Y has its cabin temperature controls on the touchscreen. My confession: {how I really feel about those controls}. {photo of my Model Y dashboard while parked} EV or gas, would you rather have physical buttons and knobs, or keep it on the screen?",
+      "links": [
+        "https://gettesla.com/articles/tesla-climate-controls-explained-auto-defrost-and-heated-seats"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "A familiar part of the car and a clear two-sided question. No dollar opener because none fits naturally.",
+      "pixel": "Optional 10s parked in the driver's seat, pointing at the screen: 'Touchscreen, or bring back the knobs?'",
+      "premium_target": "None needed; let it stand as an original.",
+      "math_flag": "No own math.",
+      "framework_body": "My Model Y has its cabin temperature controls on the touchscreen. My confession: {how I really feel about those controls}. {photo of my Model Y dashboard while parked} EV or gas, would you rather have physical buttons and knobs, or keep it on the screen?",
+      "status": "ready",
+      "checkedAt": "2026-12-31",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-quote-motor1-car-colors-dec-2026",
+      "title": "Quote post: neutral color or pay extra for bold paint",
+      "topic": "Daily quote post on a verified auto publisher (@Motor1com): neutral colors vs paying extra for bold paint",
+      "angle": "Turn a fresh post about car colors into a money debate: save money with a plain color, or pay extra for a color you love.",
+      "bullets": [
+        "Quote this post: https://x.com/Motor1com/status/2138276325857316965 (verified Motor1, Dec 30, 2026; about 43,000 views, 87 replies at review).",
+        "Motor1 citing Edmunds: 80.5% of new cars sold in the US in 2026 were black, white, gray, or silver; dark blue and red were the only other colors above 1% share.",
+        "EV Speedy (June 3, 2026): on most 2026 US Model 3 and Model Y trims, Stealth Grey is free, Pearl White about $1,000, Diamond Black about $1,500, Quicksilver and Ultra Red about $2,000. Prices vary by trim and may have changed.",
+        "The color of Brian's Model Y and why he picked it stay a blank."
+      ],
+      "body": "$2,000 extra. That's about what Tesla charges for Quicksilver or Ultra Red on most 2026 Model Ys. My confession: {why I picked my Model Y's color}. {photo of my Model Y} EV or gas, pay extra for a bold color or save the money with a neutral one?",
+      "links": [
+        "https://x.com/Motor1com/status/2138276325857316965",
+        "https://www.evspeedy.com/color-tesla-popular-choices/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a photo of his own car, and an easy choice for any driver.",
+      "pixel": "Optional 10s beside the Model Y: 'Plain color or pay extra for something brighter?'",
+      "premium_target": "This is the quote target: @Motor1com (https://x.com/Motor1com/status/2138276325857316965).",
+      "math_flag": "No own math. $2,000 is EV Speedy's June 2026 figure; confirm in the Tesla configurator before posting.",
+      "framework_body": "$2,000 extra. That's about what Tesla charges for Quicksilver or Ultra Red on most 2026 Model Ys. My confession: {why I picked my Model Y's color}. {photo of my Model Y} EV or gas, pay extra for a bold color or save the money with a neutral one?",
+      "status": "ready",
+      "checkedAt": "2026-12-31",
+      "window": "Brian picks"
+    }
+  ]
+}
