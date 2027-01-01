@@ -1,0 +1,86 @@
+{
+  "date": "2027-01-01",
+  "label": "Fri Jan 1, 2027 - 3 lane drafts (Growth Plan, owner-debate + quote post)",
+  "growth_bets": [
+    "D1 glass roof vs solid roof (MAIN): a $30 to $60 shade price and a real photo looking up at his own roof. Anyone who has sat under a glass or solid roof on a sunny day has an opinion, so it can pull replies and reposts from both EV and gas drivers.",
+    "D3 quote on @DirtyTesLa (about 15,500 views at review): a plain 'should a car honk on its own' question puts him in front of a big verified Tesla audience, aiming at verified Home Timeline impressions."
+  ],
+  "held": "Growth plan + Dec 29 rules: exactly 3 drafts, originals + 1 quote post, no news as main. Side-by-side debates: D1 MAIN glass roof vs solid roof; D2 dash cam in every car vs overkill. D3 daily quote post on @DirtyTesLa automatic honking. Grok Bot dip: NO today. From the corrected Jan 1 pack (review fix replaced warm-up vs scrape and go). Live rescan through ~6:30 AM MT Jan 1: only a personal reply since Dec 31 11:39 PM MT; no overlap. CoS Jan 1 pack checked, zero overlap. Brian's own door-handle video topic avoided. Window = Brian picks.",
+  "drafts": [
+    {
+      "id": "ready-glass-roof-or-solid-roof-jan-2027",
+      "title": "Glass roof or solid roof?",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): glass roof vs solid roof, EV and gas drivers",
+      "angle": "A choice both EV and gas buyers see on many cars and SUVs: a big glass roof with an open view, or a plain solid roof that keeps the sun off. The debate is about the roof itself, not accessories.",
+      "bullets": [
+        "Clip-in sunshades for Tesla glass roofs cost about $30 to $60; ceramic roof tint runs about $300 to $800 or more installed (Tesla North America Guide, updated Dec 26, 2026).",
+        "The same guide says laminated roof glass blocks roughly 99% of UV, but some heat from direct sun still gets through.",
+        "Brian's opinion of his own roof stays a blank."
+      ],
+      "body": "$30 to $60 for a shade over a glass roof. My confession: {what I really think of the roof on my Model Y}. {photo of my Model Y roof from inside, while parked} Glass lets in a lot of sun. EV or gas, would you pick a glass roof or a solid one?",
+      "links": [
+        "https://tslna.com/en/tesla-glass-roof-heat-uv-tint-sunshade-guide/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a visible part of the car, and a two-sided choice for EV and gas drivers.",
+      "pixel": "Optional 10s parked inside the Model Y, tilting the camera up to the roof: 'Glass roof or solid roof?'",
+      "premium_target": "None needed; let it stand as an original.",
+      "math_flag": "No own math. Shade and tint prices are from the Tesla North America Guide.",
+      "framework_body": "$30 to $60 for a shade over a glass roof. My confession: {what I really think of the roof on my Model Y}. {photo of my Model Y roof from inside, while parked} Glass lets in a lot of sun. EV or gas, would you pick a glass roof or a solid one?",
+      "status": "ready",
+      "checkedAt": "2027-01-01",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-dash-cam-every-car-or-overkill-jan-2027",
+      "title": "Dash cam in every car, or overkill?",
+      "topic": "Side-by-side debate: dash cam in every car vs overkill, EV and gas drivers",
+      "angle": "Dash cams can show what happened in a crash, but some drivers don't want a camera recording every trip. Teslas record with their own cameras; most gas cars need an add-on.",
+      "bullets": [
+        "Best Buy Geek Squad dash cam install: $99.99 front, $149.99 front and rear (ProductBible, prices checked Nov 19, 2026). Installation only; the camera is sold separately. A hardwire kit adds $18 to $50 if not included.",
+        "Tesla Dashcam and Sentry Mode are included at no extra cost with no subscription; they need a USB drive of at least 64 GB (GetTesla, Jul 12, 2026).",
+        "Whether Brian actually uses Dashcam stays a blank."
+      ],
+      "body": "$99.99 to install a front dash cam at Best Buy, camera extra. Tesla builds cameras in. My confession: {whether I use mine}. {photo of my Model Y's Dashcam screen while parked} EV or gas, should every car have a dash cam, or is it overkill?",
+      "links": [
+        "https://productbible.com/blog/how-much-does-dash-cam-installation-cost",
+        "https://gettesla.com/articles/teslas-sentry-mode-and-dashcam-are-built-in-the-storage-is-not"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Clear dollar opener and a familiar choice about safety, cost, and privacy.",
+      "pixel": "Optional 10s parked in the Model Y, pointing at a car camera: 'Dash cam in every car, or overkill?'",
+      "premium_target": "None needed; let it stand as an original.",
+      "math_flag": "No own math. Install prices from ProductBible, Tesla details from GetTesla.",
+      "framework_body": "$99.99 to install a front dash cam at Best Buy, camera extra. Tesla builds cameras in. My confession: {whether I use mine}. {photo of my Model Y's Dashcam screen while parked} EV or gas, should every car have a dash cam, or is it overkill?",
+      "status": "ready",
+      "checkedAt": "2027-01-01",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-quote-dirtytesla-car-honk-on-its-own-jan-2027",
+      "title": "Quote post: should a car ever honk on its own?",
+      "topic": "Daily quote post on @DirtyTesLa (verified): automatic horn vs driver's call",
+      "angle": "An everyday question for every driver: should a car be able to honk by itself, or should the horn always be the driver's decision? The quoted post supplies the context; the text doesn't retell news or repeat his Dec 31 FSD update post.",
+      "bullets": [
+        "Quote: https://x.com/DirtyTesLa/status/2138753973947400352 (Dirty Tesla, verified, about 155,755 followers), posted Dec 31, 2026: 'FSD honking coming soon!!' About 15,510 views and 686 likes at review.",
+        "Automatic honking is described as coming soon, not available yet. Drive Tesla Canada reports it was not in the v15.2.1 release notes.",
+        "Brian's Dec 31 v15.1.6 to v15.2.1 post is not repeated here.",
+        "Brian's opinion on automatic honking stays a blank."
+      ],
+      "body": "A car horn can make a whole street jump. My confession: {whether I'd trust my Model Y to honk for me}. {photo of my Model Y steering wheel while parked} EV or gas, should a car ever honk on its own, or is the horn always the driver's call?",
+      "links": [
+        "https://x.com/DirtyTesLa/status/2138753973947400352",
+        "https://driveteslacanada.ca/news/tesla-fsd-auto-honk/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "A simple everyday question every EV and gas driver can answer, in front of a large Tesla audience. No dollar opener because none fits naturally.",
+      "pixel": "Optional 10s in the parked driver's seat: 'Would you let your car honk for you?'",
+      "premium_target": "@DirtyTesLa (this is the quote target).",
+      "math_flag": "No own math.",
+      "framework_body": "A car horn can make a whole street jump. My confession: {whether I'd trust my Model Y to honk for me}. {photo of my Model Y steering wheel while parked} EV or gas, should a car ever honk on its own, or is the horn always the driver's call?",
+      "status": "ready",
+      "checkedAt": "2027-01-01",
+      "window": "Brian picks"
+    }
+  ]
+}
