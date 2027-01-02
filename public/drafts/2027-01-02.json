@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-02",
+  "label": "Sat Jan 2, 2027 - 3 lane drafts (Growth Plan, owner-debate + quote post)",
+  "growth_bets": [
+    "D1 AAA vs built-in roadside (MAIN): a bill almost every driver pays or skips, same blunt owner-debate shape as the Dec 26 spare tire winner (dollar opener, confession blank, two-sided EV and gas question).",
+    "D3 quote on @SawyerMerritt (87K views at review): a plain 'is a car app a must-have' question puts Brian in front of a big verified Tesla audience, aiming at verified Home Timeline impressions."
+  ],
+  "held": "Growth plan + Dec 29 rules: exactly 3 drafts, originals + 1 quote post, no news as main. Side-by-side debates: D1 MAIN AAA vs built-in roadside; D2 keep it 10+ years vs trade every few. D3 daily quote post on @SawyerMerritt Tesla app tutorial. Grok Bot dip: NO today. From the corrected Jan 2 pack (review fix replaced the original D3). Live rescan through ~6:35 AM MT Jan 2: no new posts since his Jan 1 9:13 PM MT reply; followers 588. CoS Jan 2 pack checked, zero overlap. Door handles and glass roof avoided. Window = Brian picks.",
+  "drafts": [
+    {
+      "id": "ready-aaa-or-built-in-roadside-jan-2027",
+      "title": "Still pay for AAA, or trust the roadside your car came with?",
+      "topic": "Side-by-side debate (MAIN, everyday owner-debate): pay for AAA vs rely on built-in roadside, EV and gas drivers",
+      "angle": "Lots of newer cars, EV and gas, come with roadside help. Plenty of drivers still pay for AAA every year. Which side are you on?",
+      "bullets": [
+        "Basic AAA roadside costs $69 to $75 a year at three clubs that list standard dues: AAA Washington $75, AAA Central Penn $69, AAA Minneapolis $73 (WealthVieu, updated Dec 22, 2026). Dues vary by club.",
+        "Tesla Roadside covers a warrantable breakdown (tow up to 500 miles to the nearest Service Center) and flat tires (up to 50 miles when repaired through Tesla), per Tesla's US page as summarized by TSL Check.",
+        "Out of range (battery run flat): Tesla says it can assist but it is not a financially covered service. That is the hook.",
+        "Whether Brian pays for AAA stays a blank."
+      ],
+      "body": "$69 to $75 a year for basic AAA roadside at a few clubs. My Model Y has Tesla Roadside, but Tesla won't pay to tow it if I run the battery flat. My confession: {whether I still pay for AAA}. {photo of my Model Y parked with the hazards on} EV or gas, is AAA still worth it?",
+      "links": [
+        "https://wealthvieu.com/auto/car-costs/is-aaa-worth-it/",
+        "https://tslcheck.com/guides/tesla-roadside-assistance-how-to-request-what-it-covers/",
+        "https://www.tesla.com/support/roadside-assistance"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Dollar opener, a bill almost every driver pays or skips, and a clear two-sided question. 55+ land: not getting stranded, not paying twice.",
+      "pixel": "Optional 10s by the parked car: 'Do you still pay for AAA if your car has roadside built in?'",
+      "premium_target": "None needed; let it stand as an original.",
+      "math_flag": "No own math. AAA dues from WealthVieu; Tesla coverage from Tesla via TSL Check.",
+      "framework_body": "$69 to $75 a year for basic AAA roadside at a few clubs. My Model Y has Tesla Roadside, but Tesla won't pay to tow it if I run the battery flat. My confession: {whether I still pay for AAA}. {photo of my Model Y parked with the hazards on} EV or gas, is AAA still worth it?",
+      "status": "ready",
+      "checkedAt": "2027-01-02",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-keep-it-or-trade-it-jan-2027",
+      "title": "Drive it till the wheels fall off, or trade every few years?",
+      "topic": "Side-by-side debate: keep a car 10+ years vs trade every few years, EV and gas drivers",
+      "angle": "New cars averaged about $51K in November 2026, so buying one is a big expense. Keep it for 10+ years, or trade when the next one comes out?",
+      "bullets": [
+        "Kelley Blue Book average new-vehicle transaction price, November 2026: $51,091 (KBB, released Dec 9, 2026).",
+        "Optional context only: S&P Global Mobility's May 2025 report put the average US light vehicle at 12.8 years old (older figure, not in the body).",
+        "Same report: battery EVs in operation average only 3.7 years old, since most are new.",
+        "How long Brian keeps cars stays a blank."
+      ],
+      "body": "$51,091. That's what the average new car buyer paid in November. My confession: {how long I usually keep a car}. {photo of my Model Y's odometer while parked} EV or gas, do you drive it till the wheels fall off or trade in every few years?",
+      "links": [
+        "https://www.kbb.com/car-news/average-new-car-price-stays-over-51000/"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "Big familiar number, a habit both EV and gas drivers defend, no right answer. 55+ land: paying off a car and keeping it.",
+      "pixel": "Optional 10s in the driver's seat, parked: 'Keep it 15 years or trade every 3? Where do you land?'",
+      "premium_target": "None needed; let it stand as an original.",
+      "math_flag": "No own math. Price from KBB.",
+      "framework_body": "$51,091. That's what the average new car buyer paid in November. My confession: {how long I usually keep a car}. {photo of my Model Y's odometer while parked} EV or gas, do you drive it till the wheels fall off or trade in every few years?",
+      "status": "ready",
+      "checkedAt": "2027-01-02",
+      "window": "Brian picks"
+    },
+    {
+      "id": "ready-quote-sawyer-tesla-app-tutorial-jan-2027",
+      "title": "Quote @SawyerMerritt: is your car's app a must-have?",
+      "topic": "Daily quote post on a verified EV creator: car app must-have vs one more thing to fuss with",
+      "angle": "Sawyer Merritt shared Tesla's new app tutorial. Brian names the one feature he'd teach a new owner first, then asks EV and gas drivers whether a car app is essential.",
+      "bullets": [
+        "Quote this post: https://x.com/SawyerMerritt/status/2139123112612651176 (Sawyer Merritt, verified, about 1.17M followers, posted Jan 1, 2027, 3:14 PM MT).",
+        "Full text: 'Tesla has released a new tutorial of its app.' About a 2:34 video; contents not reviewed.",
+        "At review: 87,184 views, 1,460 likes, 117 reposts, 284 bookmarks.",
+        "Which app feature Brian uses most stays a blank."
+      ],
+      "body": "If I made my own Tesla app tutorial, I'd start with {the feature I use most and why}. {photo of my phone beside my Model Y while parked} EV or gas, is a car app a must-have, or just another thing to fuss with?",
+      "links": [
+        "https://x.com/SawyerMerritt/status/2139123112612651176"
+      ],
+      "ocr": "Strong",
+      "ocr_why": "First-person opener tied to a big verified post and a simple question any driver can answer. 55+ land: does another phone app make owning a car easier or add hassle.",
+      "pixel": "Skip; it's a quote post. Photo: phone beside parked Model Y, screen turned away, plate out of frame.",
+      "premium_target": "@SawyerMerritt post above (quote).",
+      "math_flag": "No own math.",
+      "framework_body": "If I made my own Tesla app tutorial, I'd start with {the feature I use most and why}. {photo of my phone beside my Model Y while parked} EV or gas, is a car app a must-have, or just another thing to fuss with?",
+      "status": "ready",
+      "checkedAt": "2027-01-02",
+      "window": "Brian picks"
+    }
+  ]
+}
